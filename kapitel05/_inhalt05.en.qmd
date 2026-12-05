@@ -1,0 +1,219 @@
+```{python}
+from fsfig import *
+L = 'en'
+```
+
+<!-- SCAFFOLD: outline of chapter 5 with placeholders. Replace every slide marked "Placeholder" with content and
+     keep the German version (_inhalt05.de.qmd) identical slide by slide. Conventions: AGENTS.md. -->
+
+## Learning objectives
+
+::: {.lernziele .zweispaltig}
+In this chapter you will learn:
+
+- [<span class="nr">5.1</span>Structuring a talk](#sec-aufbau)
+- [<span class="nr">5.2</span>Designing slides](#sec-folien)
+- [<span class="nr">5.3</span>Presenting and answering questions](#sec-vortragen)
+- [<span class="nr">5.4</span>Presenting with AI](#sec-kipraes)
+:::
+
+## 5.1 Structuring a talk {#sec-aufbau .unterkapitel}
+
+One key message, one story
+
+## A talk is not a paper {#sec-vortrag-paper}
+
+- Placeholder: differences between paper and talk (audience, time, depth)
+- Placeholder: **one key message** the audience takes home
+- Placeholder: what to leave out?
+
+::: {.vertiefung}
+Placeholder: explanation of the difference between a written paper and a talk.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## Structure of a conference talk {#sec-aufbau-vortrag}
+
+- Placeholder: opening (motivation, problem)
+- Placeholder: gap and contribution
+- Placeholder: approach and results
+- Placeholder: conclusion with key message
+- Placeholder: timing, e.g. for 15 minutes
+
+::: {.vertiefung}
+Placeholder: explanation of the structure, link to the introduction funnel from chapter 3.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## Presenting and judging a paper {#sec-paper-bewerten}
+
+- Placeholder: talk about **someone else's** paper (seminar phase)
+- Placeholder: comparing a good and a poor paper – criteria from chapters 2 and 4
+- Placeholder: criticising fairly: the work, not the authors
+
+::: {.vertiefung}
+Placeholder: explanation of the seminar-phase assignment.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## 5.2 Designing slides {#sec-folien .unterkapitel}
+
+Figures instead of walls of text
+
+## One message per slide {#sec-botschaft}
+
+- Placeholder: slide title as a statement rather than a keyword
+- Placeholder: little text, large font
+- Placeholder: structure and orientation (outline, progress)
+
+::: {.vertiefung}
+Placeholder: explanation of slide design.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## Showing figures and results {#sec-abb-vortrag}
+
+- Placeholder: simplify figures for the talk
+- Placeholder: build them up step by step
+- Placeholder: credit sources of other people's figures
+
+::: {.vertiefung}
+Placeholder: explanation, link to the figure rules from chapter 3.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## Interactive: placeholder for the widget {#sec-widget}
+
+::: {.nl-aufgabe}
+**Task:** Placeholder – the widget for this chapter is still open (slide check or talk timer).
+:::
+
+::: {.vertiefung}
+Placeholder: explanation of the widget.
+:::
+
+## 5.3 Presenting and answering questions {#sec-vortragen .unterkapitel}
+
+Speaking, time, discussion
+
+## Presenting {#sec-sprechen}
+
+- Placeholder: rehearse, time yourself
+- Placeholder: speak freely, eye contact, pace
+- Placeholder: nervousness
+
+::: {.vertiefung}
+Placeholder: explanation of presenting.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## Questions and discussion {#sec-fragen}
+
+- Placeholder: prepare for questions (backup slides)
+- Placeholder: listen, repeat, answer briefly
+- Placeholder: role of the session chair (conference day)
+
+::: {.vertiefung}
+Placeholder: explanation of questions and discussion.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## Pitch and poster {#sec-pitch}
+
+- Placeholder: three-minute pitch (halfway mark)
+- Placeholder: poster as an alternative to a talk
+
+::: {.vertiefung}
+Placeholder: explanation of short formats.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## Giving and receiving feedback {#sec-feedback}
+
+- Placeholder: feedback form of the seminar phase (content · slides · delivery)
+- Placeholder: specific, descriptive, constructive
+
+::: {.vertiefung}
+Placeholder: explanation of peer feedback.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## 5.4 Presenting with AI {#sec-kipraes .unterkapitel}
+
+Drafts, rehearsal, limits
+
+## What AI is good for in presenting {#sec-kinutzen-praes}
+
+- Placeholder: outline and slide drafts from your own paper
+- Placeholder: rehearsal with AI feedback on timing and clarity
+- Placeholder: having likely audience questions predicted
+
+::: {.vertiefung}
+Placeholder: explanation with example instructions.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## Limits and obligations {#sec-kigrenzen-praes}
+
+- Placeholder: you are responsible for content and claims
+- Placeholder: AI-generated images – rules from chapter 1
+- Placeholder: figures from papers need a source
+- Placeholder: do not upload other people's unpublished content
+
+::: {.vertiefung}
+Placeholder: explanation of limits; check current policies before writing.
+
+**Self-check**
+
+1. Placeholder question?
+:::
+
+## Chapter 5 at a glance
+
+- Placeholder: one key message, a clear story
+- Placeholder: one message per slide
+- Placeholder: rehearse, keep time, prepare for questions
+- Placeholder: AI for drafts and feedback – responsibility stays with you
+
+::: {.vertiefung}
+**Self-check** – can you …
+
+1. Placeholder question?
+:::
+
+## References {.quellen .scrollable}
+
+::: {#refs}
+:::
+
+Placeholder: add sources for chapter 5 to `literatur.bib` and cite them with `@key`.

@@ -33,6 +33,23 @@
   .fakten { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
   .fakten span { font-size: 14px; background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.22); border-radius: 20px; padding: 6px 14px; backdrop-filter: blur(4px); }
 
+
+  /* ---------- Ablauf ---------- */
+  .ablauf-intro { margin: -6px 0 16px; color: var(--grau); font-size: 15px; max-width: 60em; }
+  .ablauf { list-style: none; margin: 0; padding: 0; position: relative; }
+  .ablauf::before { content: ""; position: absolute; left: 21px; top: 10px; bottom: 10px; width: 2px; background: linear-gradient(var(--blau), var(--lila)); opacity: .35; }
+  .schritt { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 16px; margin: 0 0 12px; }
+  .schritt .marke { width: 44px; height: 44px; border-radius: 12px; background: var(--fb); color: #fff; font-weight: 800; font-size: 17px;
+    display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(16,40,60,.15); position: relative; z-index: 1; }
+  .inhalt-schritt { background: #fff; border: 1px solid var(--rand); border-left: 4px solid var(--fb); border-radius: 12px; padding: 12px 16px; }
+  .kopf-schritt { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .phase { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--fb); }
+  .dauer { font-size: 12px; color: var(--grau); background: var(--hell); border-radius: 10px; padding: 1px 8px; }
+  .schritt h4 { margin: 4px 0 4px; font-size: 17px; }
+  .schritt p { margin: 0 0 4px; font-size: 14.5px; color: var(--grau); }
+  .schritt p a { font-weight: 600; }
+  .schritt .ergebnis { color: var(--ink); font-size: 14px; }
+
   /* ---------- Kacheln ---------- */
   main { max-width: 1180px; margin: -34px auto 0; padding: 0 28px 40px; position: relative; }
   .gitter { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 20px; }
@@ -200,6 +217,86 @@
 <main>
   <div class="gitter" id="gitter"></div>
 
+  <section class="abschnitt" id="ablauf">
+    <h3 data-de="Ablauf des Fachseminars" data-en="Course of the seminar">Ablauf des Fachseminars</h3>
+    <p class="ablauf-intro" data-de="Das Seminar ist aufgebaut wie eine wissenschaftliche Konferenz im Kleinen: vom Lesen und Beurteilen fremder Arbeiten über das Begutachten bis zum eigenen Paper und Vortrag. Die Dauern sind Richtwerte."
+       data-en="The seminar is organised like a small scientific conference: from reading and judging other people's work and reviewing to your own paper and talk. Durations are guidelines.">Das Seminar ist aufgebaut wie eine wissenschaftliche Konferenz im Kleinen: vom Lesen und Beurteilen fremder Arbeiten über das Begutachten bis zum eigenen Paper und Vortrag. Die Dauern sind Richtwerte.</p>
+    <ol class="ablauf">
+      <li class="schritt" style="--fb:#2F6FDF">
+        <div class="marke">1</div>
+        <div class="inhalt-schritt">
+          <div class="kopf-schritt"><span class="phase" data-de="Vorlesung" data-en="Lectures">Vorlesung</span><span class="dauer" data-de="ca. 4 Termine" data-en="approx. 4 sessions">ca. 4 Termine</span></div>
+          <h4 data-de="Grundlagen des wissenschaftlichen Arbeitens" data-en="Foundations of academic work">Grundlagen des wissenschaftlichen Arbeitens</h4>
+          <p data-de="&lt;a href=&#x27;kapitel01/kapitel01.html&#x27;&gt;Kap. 1 Wissenschaft und Publizieren&lt;/a&gt; · &lt;a href=&#x27;kapitel02/kapitel02.html&#x27;&gt;Kap. 2 Literaturrecherche und Lesen&lt;/a&gt; · &lt;a href=&#x27;kapitel04/kapitel04.html&#x27;&gt;Kap. 4 Begutachten&lt;/a&gt; · Wissenschaftlich präsentieren &lt;i&gt;(in Vorbereitung)&lt;/i&gt;" data-en="&lt;a href=&#x27;kapitel01/kapitel01.en.html&#x27;&gt;Ch. 1 Science and publishing&lt;/a&gt; · &lt;a href=&#x27;kapitel02/kapitel02.en.html&#x27;&gt;Ch. 2 Literature search and reading&lt;/a&gt; · &lt;a href=&#x27;kapitel04/kapitel04.en.html&#x27;&gt;Ch. 4 Reviewing&lt;/a&gt; · Scientific presenting &lt;i&gt;(in preparation)&lt;/i&gt;"><a href='kapitel01/kapitel01.html'>Kap. 1 Wissenschaft und Publizieren</a> · <a href='kapitel02/kapitel02.html'>Kap. 2 Literaturrecherche und Lesen</a> · <a href='kapitel04/kapitel04.html'>Kap. 4 Begutachten</a> · Wissenschaftlich präsentieren <i>(in Vorbereitung)</i></p>
+          <p class="ergebnis"><span data-de="📌 Ergebnis:" data-en="📌 Outcome:">📌 Ergebnis:</span> <span data-de="Kriterien, um Papers zu finden und zu beurteilen" data-en="Criteria for finding and judging papers">Kriterien, um Papers zu finden und zu beurteilen</span></p>
+        </div>
+      </li>
+      <li class="schritt" style="--fb:#00B0F0">
+        <div class="marke">2</div>
+        <div class="inhalt-schritt">
+          <div class="kopf-schritt"><span class="phase" data-de="Themenfindung" data-en="Choosing a topic">Themenfindung</span><span class="dauer" data-de="ca. 2 Wochen" data-en="approx. 2 weeks">ca. 2 Wochen</span></div>
+          <h4 data-de="Hausarbeitsthema festlegen" data-en="Define the term paper topic">Hausarbeitsthema festlegen</h4>
+          <p data-de="Thema eingrenzen, Ziel in einem Satz, 4–6 Schlüsselwörter, erste Recherche. Zum Thema je ein &lt;b&gt;gutes&lt;/b&gt; und ein &lt;b&gt;schlechtes&lt;/b&gt; Paper auswählen." data-en="Narrow down the topic, aim in one sentence, 4–6 keywords, first search. Choose one &lt;b&gt;good&lt;/b&gt; and one &lt;b&gt;poor&lt;/b&gt; paper on the topic.">Thema eingrenzen, Ziel in einem Satz, 4–6 Schlüsselwörter, erste Recherche. Zum Thema je ein <b>gutes</b> und ein <b>schlechtes</b> Paper auswählen.</p>
+          <p class="ergebnis"><span data-de="📌 Ergebnis:" data-en="📌 Outcome:">📌 Ergebnis:</span> <span data-de="Themenblatt mit Zielsatz, Schlüsselwörtern und den zwei Papers" data-en="Topic sheet with aim, keywords and the two papers">Themenblatt mit Zielsatz, Schlüsselwörtern und den zwei Papers</span></p>
+        </div>
+      </li>
+      <li class="schritt" style="--fb:#6A4FC8">
+        <div class="marke">3</div>
+        <div class="inhalt-schritt">
+          <div class="kopf-schritt"><span class="phase" data-de="Seminar" data-en="Seminar">Seminar</span><span class="dauer" data-de="ca. 6 Termine" data-en="approx. 6 sessions">ca. 6 Termine</span></div>
+          <h4 data-de="Gutes und schlechtes Paper präsentieren" data-en="Present a good and a poor paper">Gutes und schlechtes Paper präsentieren</h4>
+          <p data-de="Jede Person stellt beide Papers vor und begründet ihr Urteil mit den Kriterien aus Kapitel 2 und 4 (ca. 15 Min. Vortrag, 10 Min. Diskussion). Alle lesen das gute Paper vorher quer und geben einen kurzen Steckbrief ab. Zwei Kommilitoninnen oder Kommilitonen geben Feedback zum Vortrag." data-en="Everyone presents both papers and justifies their judgement with the criteria from chapters 2 and 4 (approx. 15 min talk, 10 min discussion). Everyone skims the good paper beforehand and submits a short profile. Two fellow students give feedback on the talk.">Jede Person stellt beide Papers vor und begründet ihr Urteil mit den Kriterien aus Kapitel 2 und 4 (ca. 15 Min. Vortrag, 10 Min. Diskussion). Alle lesen das gute Paper vorher quer und geben einen kurzen Steckbrief ab. Zwei Kommilitoninnen oder Kommilitonen geben Feedback zum Vortrag.</p>
+          <p class="ergebnis"><span data-de="📌 Ergebnis:" data-en="📌 Outcome:">📌 Ergebnis:</span> <span data-de="Vortrag · Steckbriefe · Feedbackbögen" data-en="Talk · paper profiles · feedback forms">Vortrag · Steckbriefe · Feedbackbögen</span></p>
+        </div>
+      </li>
+      <li class="schritt" style="--fb:#E67E22">
+        <div class="marke">4</div>
+        <div class="inhalt-schritt">
+          <div class="kopf-schritt"><span class="phase" data-de="Review" data-en="Review">Review</span><span class="dauer" data-de="ca. 3–4 Wochen" data-en="approx. 3–4 weeks">ca. 3–4 Wochen</span></div>
+          <h4 data-de="Begutachten wie ein Programmkomitee" data-en="Reviewing like a programme committee">Begutachten wie ein Programmkomitee</h4>
+          <p data-de="Je drei Studierende begutachten dasselbe bereitgestellte Paper unabhängig voneinander. Anschließend vergleichen die drei ihre Gutachten in einer Komiteesitzung und einigen sich auf eine gemeinsame Empfehlung." data-en="Three students each review the same provided paper independently. The three then compare their reviews in a committee meeting and agree on a joint recommendation.">Je drei Studierende begutachten dasselbe bereitgestellte Paper unabhängig voneinander. Anschließend vergleichen die drei ihre Gutachten in einer Komiteesitzung und einigen sich auf eine gemeinsame Empfehlung.</p>
+          <p class="ergebnis"><span data-de="📌 Ergebnis:" data-en="📌 Outcome:">📌 Ergebnis:</span> <span data-de="Gutachten · gemeinsames Meta-Review" data-en="Review · joint meta-review">Gutachten · gemeinsames Meta-Review</span></p>
+        </div>
+      </li>
+      <li class="schritt" style="--fb:#1f9d6b">
+        <div class="marke">5</div>
+        <div class="inhalt-schritt">
+          <div class="kopf-schritt"><span class="phase" data-de="Schreiben" data-en="Writing">Schreiben</span><span class="dauer" data-de="ca. 10 Wochen" data-en="approx. 10 weeks">ca. 10 Wochen</span></div>
+          <h4 data-de="Das eigene Paper schreiben" data-en="Writing your own paper">Das eigene Paper schreiben</h4>
+          <p data-de="Auftakt mit &lt;a href=&#x27;kapitel03/kapitel03.html&#x27;&gt;Kap. 3 Wissenschaftlich schreiben&lt;/a&gt;. Paper in der IEEE-Vorlage, Sprechstunden nach Bedarf." data-en="Kick-off with &lt;a href=&#x27;kapitel03/kapitel03.en.html&#x27;&gt;Ch. 3 Scientific writing&lt;/a&gt;. Paper in the IEEE template, consultations as needed.">Auftakt mit <a href='kapitel03/kapitel03.html'>Kap. 3 Wissenschaftlich schreiben</a>. Paper in der IEEE-Vorlage, Sprechstunden nach Bedarf.</p>
+          <p class="ergebnis"><span data-de="📌 Ergebnis:" data-en="📌 Outcome:">📌 Ergebnis:</span> <span data-de="Entwurf in der Vorlage des Zielorts" data-en="Draft in the venue template">Entwurf in der Vorlage des Zielorts</span></p>
+        </div>
+      </li>
+      <li class="schritt" style="--fb:#1f9d6b">
+        <div class="marke">6</div>
+        <div class="inhalt-schritt">
+          <div class="kopf-schritt"><span class="phase" data-de="Bergfest" data-en="Halfway mark">Bergfest</span><span class="dauer" data-de="Mitte der Schreibphase" data-en="middle of the writing phase">Mitte der Schreibphase</span></div>
+          <h4 data-de="Pitch: Inhaltsverzeichnis und Abstract" data-en="Pitch: table of contents and abstract">Pitch: Inhaltsverzeichnis und Abstract</h4>
+          <p data-de="Inhaltsverzeichnis und Abstract sind fertig. Jede Person stellt ihr Paper in drei Minuten vor und erhält Rückmeldung." data-en="Table of contents and abstract are finished. Everyone pitches their paper in three minutes and receives feedback.">Inhaltsverzeichnis und Abstract sind fertig. Jede Person stellt ihr Paper in drei Minuten vor und erhält Rückmeldung.</p>
+          <p class="ergebnis"><span data-de="📌 Ergebnis:" data-en="📌 Outcome:">📌 Ergebnis:</span> <span data-de="Inhaltsverzeichnis · Abstract · vorläufiges Literaturverzeichnis" data-en="Table of contents · abstract · preliminary references">Inhaltsverzeichnis · Abstract · vorläufiges Literaturverzeichnis</span></p>
+        </div>
+      </li>
+      <li class="schritt" style="--fb:#13202b">
+        <div class="marke">7</div>
+        <div class="inhalt-schritt">
+          <div class="kopf-schritt"><span class="phase" data-de="Abgabe" data-en="Submission">Abgabe</span><span class="dauer" data-de="vor dem Konferenztag" data-en="before the conference day">vor dem Konferenztag</span></div>
+          <h4 data-de="Finale Fassung (camera-ready)" data-en="Final version (camera-ready)">Finale Fassung (camera-ready)</h4>
+          <p data-de="Hinweise aus dem Bergfest einarbeiten und das fertige Paper mit einer Erklärung zur KI-Nutzung abgeben – wie die druckfertige Fassung vor einer echten Konferenz." data-en="Incorporate feedback from the halfway pitch and submit the finished paper with a statement on AI use – like the camera-ready version before a real conference.">Hinweise aus dem Bergfest einarbeiten und das fertige Paper mit einer Erklärung zur KI-Nutzung abgeben – wie die druckfertige Fassung vor einer echten Konferenz.</p>
+          <p class="ergebnis"><span data-de="📌 Ergebnis:" data-en="📌 Outcome:">📌 Ergebnis:</span> <span data-de="Finales Paper · Erklärung zur KI-Nutzung" data-en="Final paper · statement on AI use">Finales Paper · Erklärung zur KI-Nutzung</span></p>
+        </div>
+      </li>
+      <li class="schritt" style="--fb:#6A4FC8">
+        <div class="marke">8</div>
+        <div class="inhalt-schritt">
+          <div class="kopf-schritt"><span class="phase" data-de="Konferenztag" data-en="Conference day">Konferenztag</span><span class="dauer" data-de="Ende der Vorlesungszeit" data-en="end of the lecture period">Ende der Vorlesungszeit</span></div>
+          <h4 data-de="Die eigene Arbeit vorstellen" data-en="Presenting your own work">Die eigene Arbeit vorstellen</h4>
+          <p data-de="Wie auf einer echten Konferenz: Die fertigen Papers werden in thematischen Sessions mit Session Chair vorgestellt, mit Fragen aus dem Publikum und Diskussion." data-en="As at a real conference: the finished papers are presented in thematic sessions with a session chair, with questions from the audience and discussion.">Wie auf einer echten Konferenz: Die fertigen Papers werden in thematischen Sessions mit Session Chair vorgestellt, mit Fragen aus dem Publikum und Diskussion.</p>
+          <p class="ergebnis"><span data-de="📌 Ergebnis:" data-en="📌 Outcome:">📌 Ergebnis:</span> <span data-de="Konferenzvortrag zum eigenen Paper" data-en="Conference talk on your own paper">Konferenzvortrag zum eigenen Paper</span></p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
   <section class="abschnitt">
     <h3 data-de="So arbeiten Sie mit den Folien" data-en="How to use the slides">So arbeiten Sie mit den Folien</h3>
     <div class="tipps">
@@ -272,6 +369,9 @@ const KAP = [
     tde: 'Wie Peer Review funktioniert, ein Gutachten schreiben, auf Gutachten antworten – und warum fremde Manuskripte nicht in öffentliche KI-Dienste gehören.',
     ten: 'How peer review works, writing a review, responding to reviews – and why other people\'s manuscripts do not belong in public AI services.',
     chips: [['4', 'Unterkapitel', 'sections'], ['Widget:', 'Programmkomitee', 'programme committee']] },
+  { nr: 5,  icon: 'ziel',   de: 'Wissenschaftlich präsentieren', en: 'Scientific Presentation', dir: 'kapitel05', fertig: false,
+    tde: 'Einen Vortrag aufbauen, Folien gestalten, vortragen und Fragen beantworten – und Präsentieren mit KI.',
+    ten: 'Structuring a talk, designing slides, presenting and answering questions – and presenting with AI.' },
 ];
 
 let LANG = (navigator.language || 'de').startsWith('de') ? 'de' : 'en';

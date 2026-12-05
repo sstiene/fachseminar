@@ -131,6 +131,8 @@ loss_example(L, figsize=(10, 3.1))
   `abstract` (ch. 3, abstract.js: assign sentences of a fictitious abstract to context/gap/approach/result/significance),
   `komitee` (ch. 4, komitee.js: three reviews with score and confidence → weighted mean and decision).
   Built into widgets.js and available too: `aktivierung`, `perceptron`, `optimierer`.
+- Chapter 5 (Scientific Presentation) is a scaffold: every slide marked "Platzhalter"/"Placeholder" still needs content; its widget
+  is not decided yet (ideas: slide check or talk timer). The tile on index.html stays `fertig: false` until the chapter is done.
 - Widget CSS goes into `hsos.scss` (slides) **and**, without the `.reveal` prefix, into `skript.css` (study notes).
 - **YouTube videos** only as two-click embeds (privacy: nothing is loaded from Google before the click):
   `::: {.yt-video data-video="ID" data-title="…" data-kanal="channel, year" data-dauer="3 min" data-inhalt="summary for the AI tutor"}`

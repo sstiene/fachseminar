@@ -1,0 +1,221 @@
+```{python}
+from fsfig import *
+L = 'de'
+```
+
+<!-- GERÜST: Gliederung von Kapitel 5 mit Platzhaltern. Jede Folie mit „Platzhalter“ wird durch Inhalt ersetzt,
+     die englische Fassung (_inhalt05.en.qmd) Folie für Folie gleich halten. Konventionen: AGENTS.md.
+     Geplantes Widget (noch offen): Folien-Check (typische Fehler auf einer Beispielfolie anklicken)
+     oder Zeitplaner für einen 15-Minuten-Vortrag – Datei kapitel05/<name>.js, in widgets.html eintragen. -->
+
+## Lernziele
+
+::: {.lernziele .zweispaltig}
+In diesem Kapitel lernen Sie:
+
+- [<span class="nr">5.1</span>Einen Vortrag aufbauen](#sec-aufbau)
+- [<span class="nr">5.2</span>Folien gestalten](#sec-folien)
+- [<span class="nr">5.3</span>Vortragen und Fragen beantworten](#sec-vortragen)
+- [<span class="nr">5.4</span>Präsentieren mit KI](#sec-kipraes)
+:::
+
+## 5.1 Einen Vortrag aufbauen {#sec-aufbau .unterkapitel}
+
+Eine Kernaussage, eine Geschichte
+
+## Vortrag ist nicht Paper {#sec-vortrag-paper}
+
+- Platzhalter: Unterschiede zwischen Paper und Vortrag (Publikum, Zeit, Tiefe)
+- Platzhalter: **eine Kernaussage**, die das Publikum mitnimmt
+- Platzhalter: Was weglassen?
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zum Unterschied zwischen geschriebenem Paper und Vortrag.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## Aufbau eines Konferenzvortrags {#sec-aufbau-vortrag}
+
+- Platzhalter: Einstieg (Motivation, Problem)
+- Platzhalter: Lücke und Beitrag
+- Platzhalter: Ansatz und Ergebnisse
+- Platzhalter: Fazit mit Kernaussage
+- Platzhalter: Zeitplanung, z. B. für 15 Minuten
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zum Aufbau, Bezug zum Trichter der Einleitung aus Kapitel 3.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## Ein Paper vorstellen und bewerten {#sec-paper-bewerten}
+
+- Platzhalter: Vortrag über ein **fremdes** Paper (Seminarphase)
+- Platzhalter: gutes und schlechtes Paper vergleichen – Kriterien aus Kapitel 2 und 4
+- Platzhalter: fair kritisieren: die Arbeit, nicht die Autoren
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zur Aufgabe der Seminarphase.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## 5.2 Folien gestalten {#sec-folien .unterkapitel}
+
+Abbildungen statt Textwüsten
+
+## Eine Botschaft pro Folie {#sec-botschaft}
+
+- Platzhalter: Folientitel als Aussage statt als Stichwort
+- Platzhalter: wenig Text, große Schrift
+- Platzhalter: Struktur und Orientierung (Gliederung, Fortschritt)
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zur Foliengestaltung.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## Abbildungen und Ergebnisse zeigen {#sec-abb-vortrag}
+
+- Platzhalter: Abbildungen für den Vortrag vereinfachen
+- Platzhalter: schrittweise aufbauen
+- Platzhalter: Quellen fremder Abbildungen angeben
+
+::: {.vertiefung}
+Platzhalter: Erklärtext, Bezug zu den Abbildungsregeln aus Kapitel 3.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## Interaktiv: Platzhalter für das Widget {#sec-widget}
+
+::: {.nl-aufgabe}
+**Aufgabe:** Platzhalter – das Widget zu diesem Kapitel ist noch offen (Folien-Check oder Zeitplaner).
+:::
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zum Widget.
+:::
+
+## 5.3 Vortragen und Fragen beantworten {#sec-vortragen .unterkapitel}
+
+Sprechen, Zeit, Diskussion
+
+## Vortragen {#sec-sprechen}
+
+- Platzhalter: üben, Zeit messen
+- Platzhalter: frei sprechen, Blickkontakt, Tempo
+- Platzhalter: Nervosität
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zum Vortragen.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## Fragen und Diskussion {#sec-fragen}
+
+- Platzhalter: Fragen vorbereiten (Backup-Folien)
+- Platzhalter: zuhören, wiederholen, kurz antworten
+- Platzhalter: Rolle des Session Chairs (Konferenztag)
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zu Fragen und Diskussion.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## Pitch und Poster {#sec-pitch}
+
+- Platzhalter: Pitch in drei Minuten (Bergfest)
+- Platzhalter: Poster als Alternative zum Vortrag
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zu Kurzformaten.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## Feedback geben und nehmen {#sec-feedback}
+
+- Platzhalter: Feedbackbogen der Seminarphase (Inhalt · Folien · Vortrag)
+- Platzhalter: konkret, beschreibend, konstruktiv
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zum Peer-Feedback.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## 5.4 Präsentieren mit KI {#sec-kipraes .unterkapitel}
+
+Entwürfe, Probevortrag, Grenzen
+
+## Wofür KI beim Präsentieren taugt {#sec-kinutzen-praes}
+
+- Platzhalter: Gliederung und Folienentwürfe aus dem eigenen Paper
+- Platzhalter: Probevortrag mit KI-Feedback zu Zeit und Verständlichkeit
+- Platzhalter: mögliche Fragen aus dem Publikum vorhersagen lassen
+
+::: {.vertiefung}
+Platzhalter: Erklärtext mit Beispielaufträgen.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## Grenzen und Pflichten {#sec-kigrenzen-praes}
+
+- Platzhalter: Inhalt und Aussagen verantworten Sie
+- Platzhalter: KI-generierte Bilder – Regeln aus Kapitel 1
+- Platzhalter: Abbildungen aus Papers brauchen eine Quelle
+- Platzhalter: keine fremden, unveröffentlichten Inhalte hochladen
+
+::: {.vertiefung}
+Platzhalter: Erklärtext zu Grenzen; aktuelle Richtlinien vor dem Ausformulieren prüfen.
+
+**Zur Selbstkontrolle**
+
+1. Platzhalter-Frage?
+:::
+
+## Kapitel 5 auf einen Blick
+
+- Platzhalter: eine Kernaussage, klare Geschichte
+- Platzhalter: eine Botschaft pro Folie
+- Platzhalter: üben, Zeit einhalten, Fragen vorbereiten
+- Platzhalter: KI für Entwürfe und Feedback – Verantwortung bleibt bei Ihnen
+
+::: {.vertiefung}
+**Zur Selbstkontrolle** – können Sie …
+
+1. Platzhalter-Frage?
+:::
+
+## Quellen {.quellen .scrollable}
+
+::: {#refs}
+:::
+
+Platzhalter: Quellen zu Kapitel 5 in `literatur.bib` ergänzen und mit `@key` zitieren.
