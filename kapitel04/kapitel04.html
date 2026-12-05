@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<script src="kapitel04_files/libs/clipboard/clipboard.min.js"></script>
+<script src="kapitel04_files/libs/quarto-html/tabby.min.js"></script>
+<script src="kapitel04_files/libs/quarto-html/popper.min.js"></script>
+<script src="kapitel04_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="kapitel04_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="kapitel04_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="kapitel04_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
+
+  <meta name="author" content="Prof.&nbsp;Dr.&nbsp;Stefan Stiene · Hochschule Osnabrück">
+  <title>Kapitel 4 · Begutachten und Antworten</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="kapitel04_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="kapitel04_files/libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="kapitel04_files/libs/revealjs/dist/theme/quarto-6cea7cacd6d1f5f3b36ead3e09593da4.css">
+  <link href="kapitel04_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="kapitel04_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="kapitel04_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="kapitel04_files/libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="kapitel04_files/libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="kapitel04_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Kapitel 4 · Begutachten und Antworten</h1>
+  <p class="subtitle">Fachseminar: Wissenschaftliches Arbeiten</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Prof.&nbsp;Dr.&nbsp;Stefan Stiene · Hochschule Osnabrück
+</div>
+</div>
+</div>
+
+</section>
+<section id="lernziele" class="slide level2">
+<h2>Lernziele</h2>
+<div class="lernziele zweispaltig">
+<p>In diesem Kapitel lernen Sie:</p>
+<ul>
+<li><a href="#/sec-review"><span class="nr">4.1</span>Wie Peer Review funktioniert</a></li>
+<li><a href="#/sec-gutachten"><span class="nr">4.2</span>Ein Gutachten schreiben</a></li>
+<li><a href="#/sec-rebuttal"><span class="nr">4.3</span>Auf Gutachten antworten</a></li>
+<li><a href="#/sec-kireview"><span class="nr">4.4</span>KI in der Begutachtung</a></li>
+</ul>
+</div>
+</section>
+<section id="sec-review" class="slide level2 unterkapitel">
+<h2>4.1 Wie Peer Review funktioniert</h2>
+<p>Rollen, Formen, Grenzen</p>
+</section>
+<section id="sec-ablauf" class="slide level2">
+<h2>Ablauf und Rollen</h2>
+
+<img data-src="kapitel04_files/figure-revealjs/cell-3-output-1.svg" class="quarto-figure quarto-figure-center r-stretch"><ul>
+<li><strong>Programmkomitee</strong> bzw. Herausgeber: wählen Gutachter, entscheiden</li>
+<li><strong>Area Chair</strong> / Meta-Reviewer: fasst zusammen, moderiert Diskussion</li>
+<li><strong>Gutachter</strong>: bewerten unabhängig, mit <strong>Score</strong> und <strong>Konfidenz</strong></li>
+</ul>
+<div class="vertiefung">
+<p>Bei einer Konferenz wird nach der Einreichungsfrist jedes Paper mehreren Gutachterinnen und Gutachtern zugeteilt – oft nachdem diese angegeben haben, welche Papers sie gern begutachten würden (Bidding). Sie haben einige Wochen Zeit für ihr Gutachten, das neben dem Text meist einen <strong>Score</strong> (etwa von −3 bis +3 oder von „strong reject“ bis „strong accept“) und eine <strong>Konfidenz</strong> enthält: Wie gut kennt sich die Person mit dem Thema aus? Bei vielen Konferenzen folgt eine kurze Rebuttal-Phase, in der die Autorinnen und Autoren auf die Gutachten antworten, danach diskutiert das Programmkomitee.</p>
+<p>Größere Konferenzen setzen zusätzlich <strong>Area Chairs</strong> ein, die die Gutachten zu einem Paper zusammenfassen, Widersprüche klären und eine Empfehlung (Meta-Review) abgeben. Bei Zeitschriften übernimmt die Herausgeberin diese Rolle; dort sind mehrere Überarbeitungsrunden üblich. Der dargestellte Zeitplan ist schematisch, aber typisch für große Konferenzen der Informatik.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Wozu dient die Angabe der Konfidenz in einem Gutachten?</li>
+<li>Welche Aufgabe hat ein Area Chair?</li>
+</ol>
+</div>
+</section>
+<section id="sec-formen" class="slide level2">
+<h2>Formen des Peer Review</h2>
+<table class="table-striped caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Form</th>
+<th>Wer kennt wen?</th>
+<th>Vorteil</th>
+<th>Nachteil</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Single-blind</td>
+<td>Autoren kennen Gutachter nicht</td>
+<td>verbreitet, einfach</td>
+<td>Vorurteile gegenüber Autoren möglich</td>
+</tr>
+<tr class="even">
+<td>Double-blind</td>
+<td>gegenseitig anonym</td>
+<td>weniger Voreingenommenheit</td>
+<td>Anonymität oft schwer zu wahren</td>
+</tr>
+<tr class="odd">
+<td>Open</td>
+<td>Namen und/oder Gutachten öffentlich</td>
+<td>Transparenz, Verantwortung</td>
+<td>Gutachter evtl. zurückhaltender</td>
+</tr>
+<tr class="even">
+<td>Post-Publication</td>
+<td>Kommentare nach Veröffentlichung</td>
+<td>laufende Prüfung</td>
+<td>unsystematisch</td>
+</tr>
+</tbody>
+</table>
+<div class="vertiefung">
+<p>Beim <strong>Single-blind</strong>-Verfahren kennen die Gutachter die Namen der Autorinnen, aber nicht umgekehrt – das ist bei vielen Zeitschriften üblich. Beim <strong>Double-blind</strong>-Verfahren sind beide Seiten anonym; das soll Voreingenommenheit gegenüber bekannten oder unbekannten Gruppen verringern und ist bei vielen Informatik-Konferenzen Standard. Für Sie als Autorin heißt das: keine Namen, keine Danksagung mit Förderkennzeichen und keine Selbstzitate in der ersten Person in der Einreichung.</p>
+<p>Beim <strong>offenen</strong> Peer Review werden Namen und/oder Gutachten veröffentlicht – auf OpenReview sind etwa die Gutachten der ICLR öffentlich einsehbar. Das schafft Transparenz und macht Gutachter verantwortlich für ihren Ton, kann aber dazu führen, dass Kritik vorsichtiger formuliert wird. <strong>Post-Publication Review</strong> bezeichnet Kommentare und Diskussionen nach der Veröffentlichung, etwa in Foren oder Kommentarfunktionen von Zeitschriften <span class="citation" data-cites="sainani">(<a href="#/quellen" role="doc-biblioref" onclick="">Sainani, o.&nbsp;J.</a>)</span>.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Was müssen Sie bei einer double-blind Einreichung beachten?</li>
+<li>Nennen Sie je einen Vor- und Nachteil des offenen Peer Review.</li>
+</ol>
+</div>
+</section>
+<section id="sec-verlaesslich" class="slide level2">
+<h2>Wie verlässlich ist Peer Review?</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div id="297daa35" class="cell" data-execution_count="3">
+<div class="cell-output cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="kapitel04_files/figure-revealjs/cell-4-output-1.svg" class="quarto-figure quarto-figure-center"></p>
+</figure>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:50%;">
+<p>NeurIPS 2014: 10 % der Papers von <strong>zwei unabhängigen Komitees</strong> begutachtet</p>
+<ul>
+<li>gut darin, <strong>schwache Papers</strong> zu erkennen</li>
+<li>schwach darin, <strong>die besten</strong> zu erkennen</li>
+<li>etwa <strong>50 %</strong> der Streuung der Scores subjektiv <span class="citation" data-cites="cortes2021">(<a href="#/quellen" role="doc-biblioref" onclick="">Cortes und Lawrence 2021</a>)</span></li>
+</ul>
+</div></div>
+<div class="quelle">
+<p>Werte nach <span class="citation" data-cites="pineau2020"><span class="nocase">Pineau u.&nbsp;a.</span> (<a href="#/quellen" role="doc-biblioref" onclick="">2020</a>)</span> und <span class="citation" data-cites="cortes2021">Cortes und Lawrence (<a href="#/quellen" role="doc-biblioref" onclick="">2021</a>)</span></p>
+</div>
+<div class="vertiefung">
+<p>Bei der NeurIPS-Konferenz 2014 wurden zehn Prozent der Einreichungen zufällig ausgewählt und von zwei unabhängigen Programmkomitees begutachtet. Die Komitees waren sich bei 25,9 Prozent dieser Papers uneinig; von der Liste der angenommenen Papers wäre bei einer Wiederholung mehr als die Hälfte (57 Prozent) anders ausgefallen <span class="citation" data-cites="pineau2020">(<a href="#/quellen" role="doc-biblioref" onclick=""><span class="nocase">Pineau u.&nbsp;a.</span> 2020</a>)</span>. Cortes und Lawrence kamen bei der Nachuntersuchung zu dem Schluss, dass etwa die Hälfte der Streuung der Gutachterbewertungen subjektiv war und dass das Verfahren gut schwache Papers aussortierte, aber schlecht die besten erkannte <span class="citation" data-cites="cortes2021">(<a href="#/quellen" role="doc-biblioref" onclick="">Cortes und Lawrence 2021</a>)</span>.</p>
+<p>Was bedeutet das für Sie? Eine Ablehnung ist kein endgültiges Urteil über die Qualität Ihrer Arbeit – überarbeiten und an anderer Stelle einreichen ist normal. Gleichzeitig zeigt das Experiment, wie wichtig sorgfältige, gut begründete Gutachten sind: Je klarer ein Gutachten argumentiert, desto besser kann das Komitee Widersprüche auflösen.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Wie war das NeurIPS-Experiment 2014 aufgebaut, und was kam heraus?</li>
+<li>Welche zwei Folgerungen ziehen Sie daraus als Autorin und als Gutachter?</li>
+</ol>
+<p><strong>Weiterlernen</strong></p>
+<ul>
+<li>📖 <a href="https://arxiv.org/abs/2109.09774">Cortes &amp; Lawrence (2021): Inconsistency in Conference Peer Review</a> – frei</li>
+</ul>
+</div>
+</section>
+<section id="sec-gutachten" class="slide level2 unterkapitel">
+<h2>4.2 Ein Gutachten schreiben</h2>
+<p>Haltung, Lesedurchgänge, Aufbau</p>
+</section>
+<section id="sec-haltung" class="slide level2">
+<h2>Die richtige Haltung</h2>
+<p><strong>Objektiv · konstruktiv · präzise · höflich · ehrlich</strong></p>
+<table class="table-striped caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>statt</th>
+<th>besser</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>„Tabelle 5 ist völlig irrelevant und zeigt mangelndes Statistikverständnis.“</td>
+<td>„Tabelle 5 enthält Informationen, die für die Aussage nicht nötig sind; zudem ist der Korrelationskoeffizient hier ggf. ungeeignet. Bitte prüfen.“</td>
+</tr>
+<tr class="even">
+<td>„Das Paper ist schlecht geschrieben.“</td>
+<td>„Die Darstellung ließe sich verbessern, z. B. ist in Abschnitt 3 unklar, …“</td>
+</tr>
+</tbody>
+</table>
+<p>Die <strong>Arbeit</strong> kritisieren, nicht die Autoren.</p>
+<div class="quelle">
+<p>Beispiele frei nach <span class="citation" data-cites="sainani">Sainani (<a href="#/quellen" role="doc-biblioref" onclick="">o.&nbsp;J.</a>)</span></p>
+</div>
+<div class="vertiefung">
+<p>Ein gutes Gutachten ist objektiv, konstruktiv, präzise, höflich und ehrlich. Sainani gibt dafür einen hilfreichen Gedanken mit: Stellen Sie sich vor, am anderen Ende sitzt eine Doktorandin, die die ganze Arbeit gemacht hat und deren Zuversicht und Karriere von Ihrer Kritik abhängen – der Ton zählt <span class="citation" data-cites="sainani">(<a href="#/quellen" role="doc-biblioref" onclick="">Sainani, o.&nbsp;J.</a>)</span>. Kritisieren Sie die Arbeit, nicht die Personen. Vermeiden Sie Verallgemeinerungen und nennen Sie konkrete Stellen. Formulieren Sie positiv, wo es geht, und belehren Sie nicht.</p>
+<p>Ehrlich heißt aber auch: Schwächen klar benennen. Ein freundliches Gutachten, das gravierende Mängel verschweigt, hilft weder den Autoren noch dem Komitee. Bourne und Korngreen empfehlen außerdem, nur Papers anzunehmen, die Sie fachlich beurteilen können, Interessenkonflikte offenzulegen und Fristen einzuhalten <span class="citation" data-cites="bourne2006">(<a href="#/quellen" role="doc-biblioref" onclick="">Bourne und Korngreen 2006</a>)</span>.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Formulieren Sie „Die Experimente sind unzureichend.“ konstruktiv und konkret um.</li>
+<li>Warum ist ein zu freundliches Gutachten ebenfalls ein schlechtes Gutachten?</li>
+</ol>
+<p><strong>Weiterlernen</strong></p>
+<ul>
+<li>📖 <a href="https://doi.org/10.1371/journal.pcbi.0020110">Bourne &amp; Korngreen (2006): Ten Simple Rules for Reviewers</a> – frei</li>
+</ul>
+</div>
+</section>
+<section id="sec-erster" class="slide level2">
+<h2>Erster Lesedurchgang: das große Ganze</h2>
+<ul>
+<li>Was ist die <strong>Forschungsfrage</strong>? Relevant und interessant?</li>
+<li>Wie <strong>neu</strong> ist der Beitrag gegenüber der Literatur?</li>
+<li>Passen die <strong>Schlussfolgerungen</strong> zu den Belegen?</li>
+<li>Gibt es <strong>gravierende Mängel</strong>? In der KI z. B.:
+<ul>
+<li>fehlende oder schwache <strong>Vergleichsverfahren</strong> (Baselines)</li>
+<li><strong>Datenleck</strong> zwischen Trainings- und Testdaten</li>
+<li>keine <strong>Ablation</strong>, keine Streuung über mehrere Läufe</li>
+<li>Behauptungen <strong>größer als die Belege</strong></li>
+</ul></li>
+</ul>
+<div class="vertiefung">
+<p>Lesen Sie das Paper zunächst als Ganzes, ähnlich dem zweiten Durchgang aus Kapitel 2. Leitfragen sind: Welche Frage behandelt die Arbeit, und ist sie relevant? Wie originell ist der Beitrag im Vergleich zur veröffentlichten Literatur? Ist das Paper verständlich geschrieben? Folgen die Schlussfolgerungen aus den gezeigten Belegen? Widerspricht die Arbeit dem Stand des Wissens – und wenn ja, sind die Belege stark genug <span class="citation" data-cites="wiley_review">(<a href="#/quellen" role="doc-biblioref" onclick="">Wiley, o.&nbsp;J.</a>)</span>?</p>
+<p>Vor allem suchen Sie nach <strong>gravierenden Mängeln</strong>, die die Kernaussage gefährden. In KI-Papers sind typisch: fehlende oder unfair eingestellte Vergleichsverfahren, Überschneidungen zwischen Trainings- und Testdaten, fehlende Ablationsstudien (Welcher Teil der Methode bewirkt die Verbesserung?), Ergebnisse aus nur einem Lauf ohne Angabe der Streuung und Behauptungen, die über das Gezeigte hinausgehen. Notieren Sie nach dem ersten Durchgang zwei Absätze: eine Zusammenfassung mit der Forschungsfrage und den Stärken sowie eine Einschätzung der Beiträge mit den größten Mängeln.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Nennen Sie vier typische gravierende Mängel in KI-Papers.</li>
+<li>Welche zwei Absätze schreiben Sie nach dem ersten Durchgang?</li>
+</ol>
+</div>
+</section>
+<section id="sec-zweiter" class="slide level2">
+<h2>Zweiter Lesedurchgang: Details</h2>
+<p>Nur nötig, wenn das Paper <strong>keine klare Ablehnung</strong> ist</p>
+<ul>
+<li>Spiegelt der <strong>Titel</strong> den Inhalt?</li>
+<li>Fasst der <strong>Abstract</strong> die Arbeit zugänglich zusammen?</li>
+<li>Passt jeder <strong>Abschnitt</strong> zu seiner Aufgabe (Kapitel 3)?</li>
+<li>Sind <strong>Abbildungen und Tabellen</strong> korrekt, nötig und beschriftet?</li>
+<li>Stimmen <strong>Zahlen, Einheiten</strong> und <strong>Referenzen</strong>?</li>
+<li>Ist die <strong>Länge</strong> angemessen, sind die Kernaussagen klar?</li>
+</ul>
+<div class="vertiefung">
+<p>Ist das Paper keine klare Ablehnung, folgt ein zweiter, genauerer Durchgang. Jetzt prüfen Sie, ob jeder Abschnitt seine Aufgabe erfüllt – genau die Kriterien aus Kapitel 3: Spiegelt der Titel das Thema, ist der Abstract eigenständig, benennt die Einleitung die Lücke, ist die Methode wiederholbar, trennen die Ergebnisse Messung und Deutung? Sie prüfen Abbildungen und Tabellen, Zahlen und Einheiten sowie die Literaturangaben: Fehlen wichtige Arbeiten, sind Zitate einseitig oder übertrieben?</p>
+<p>Notieren Sie Ihre Beobachtungen direkt mit Seitenzahl, Abschnitt oder Zeilennummer. So können die Autorinnen und Autoren jeden Punkt schnell finden – und Sie selbst behalten den Überblick, wenn Sie das Gutachten ausformulieren.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Wann können Sie auf den zweiten Durchgang verzichten?</li>
+<li>Warum sollten Sie Anmerkungen mit Seiten- oder Zeilenangabe notieren?</li>
+</ol>
+</div>
+</section>
+<section id="sec-aufbau-gutachten" class="slide level2">
+<h2>Aufbau eines Gutachtens</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>1 · Zusammenfassung</strong></p>
+<ul>
+<li>worum geht es, was ist der Beitrag?</li>
+<li>Einordnung in die Literatur</li>
+<li><strong>Stärken</strong> zuerst, dann Hauptkritik</li>
+</ul>
+<p><strong>2 · Wesentliche Punkte</strong> (major)</p>
+<ul>
+<li>gravierende Mängel und ihre Folgen</li>
+<li>fehlende Arbeiten, Ethik</li>
+<li>was <strong>genau</strong> zu ändern ist</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><strong>3 · Kleinere Punkte</strong> (minor)</p>
+<ul>
+<li>Unklarheiten, Zahlen, Einheiten</li>
+<li>Abbildungen, Referenzen, Sprache</li>
+</ul>
+<p><strong>4 · Empfehlung + Konfidenz</strong></p>
+<ul>
+<li>Accept / Minor / Major / Reject</li>
+<li>vertrauliche Hinweise ans Komitee getrennt</li>
+</ul>
+</div></div>
+<div class="vertiefung">
+<p>Oft gibt das Konferenzsystem eine Struktur vor; wenn nicht, bewährt sich diese. In der <strong>Zusammenfassung</strong> zeigen Sie, dass Sie das Paper verstanden haben: Worum geht es, was sind die Ergebnisse, wie ordnet sich die Arbeit in die Literatur ein, ist sie neu oder vor allem bestätigend? Beginnen Sie mit den Stärken – Autoren lesen ein Gutachten eher bis zum Ende, wenn es anerkennt, was gelungen ist –, übertreiben Sie das aber nicht, wenn Sie eine Ablehnung empfehlen.</p>
+<p>Unter <strong>wesentlichen Punkten</strong> stehen die gravierenden Mängel mit ihrer Auswirkung auf die Kernaussage, fehlende wichtige Arbeiten, Darstellungsprobleme, die eine Beurteilung erschweren, und mögliche ethische Probleme. Sagen Sie so genau wie möglich, was die Autoren ändern müssten. <strong>Kleinere Punkte</strong> betreffen mehrdeutige Formulierungen, Zahlen- und Einheitenfehler, Abbildungen und Referenzen. Zum Schluss geben Sie Ihre Empfehlung und Ihre Konfidenz an; Bedenken, die nur das Komitee sehen soll (etwa ein Verdacht auf Doppeleinreichung), gehören in die vertraulichen Kommentare <span class="citation" data-cites="wiley_review">(<a href="#/quellen" role="doc-biblioref" onclick="">Wiley, o.&nbsp;J.</a>)</span>.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Warum beginnt die Zusammenfassung mit den Stärken?</li>
+<li>Was gehört in die vertraulichen Kommentare an das Komitee?</li>
+</ol>
+</div>
+</section>
+<section id="sec-komitee" class="slide level2">
+<h2>Interaktiv: Im Programmkomitee</h2>
+<div class="nl-aufgabe">
+<p><strong>Aufgabe:</strong> Verändern Sie Scores, Konfidenzen und die Annahmeschwelle. Wann wird aus einem Grenzfall eine Annahme? Was sollte das Komitee tun, wenn sich die Gutachten stark widersprechen?</p>
+</div>
+<div class="nn-widget" data-widget="komitee">
+
+</div>
+<div class="vertiefung">
+<p>Das Widget verdichtet drei Gutachten zu einem konfidenzgewichteten Mittelwert und vergleicht ihn mit einer Annahmeschwelle. Das ist bewusst vereinfacht: Echte Komitees rechnen nicht nur, sie lesen die Begründungen, diskutieren und gewichten fundierte Kritik stärker als bloße Zahlen. Trotzdem zeigt das Spiel zwei wichtige Effekte: Ein einzelnes sehr sicheres, stark negatives Gutachten kann eine Annahme blockieren, und weit auseinanderliegende Scores verlangen eine Diskussion.</p>
+<p>Für Sie als Gutachter heißt das: Ihr Score allein überzeugt niemanden – Ihre Begründung schon. Und als Autorin sehen Sie, warum ein guter Antwortbrief gerade bei Grenzfällen den Ausschlag geben kann (Abschnitt 4.3). Im Seminar begutachten Sie die Papers Ihrer Kommilitoninnen und Kommilitonen auf genau diese Weise.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Warum gewichtet das Komitee Gutachten mit hoher Konfidenz stärker?</li>
+<li>Was sollte passieren, wenn ein Gutachten +3 und ein anderes −2 vergibt?</li>
+</ol>
+</div>
+</section>
+<section id="sec-rebuttal" class="slide level2 unterkapitel">
+<h2>4.3 Auf Gutachten antworten</h2>
+<p>Überarbeiten und überzeugen</p>
+</section>
+<section id="sec-verdichten" class="slide level2">
+<h2>Gutachten verdichten – in fünf Schritten</h2>
+<ol type="1">
+<li>Gutachten <strong>offen</strong> lesen</li>
+<li><strong>Abstand</strong> gewinnen – mindestens ein paar Stunden</li>
+<li>das eigene Paper im Licht der Gutachten <strong>neu lesen</strong></li>
+<li>Punkt für Punkt <strong>zustimmen oder begründet widersprechen</strong></li>
+<li>Paper <strong>verbessern</strong> und <strong>Antwortbrief</strong> schreiben</li>
+</ol>
+<p>Sie müssen nicht alles umsetzen – aber <strong>jede</strong> Ablehnung begründen.</p>
+<div class="vertiefung">
+<p>Kritik am eigenen Paper zu lesen, ist unangenehm – auch für erfahrene Forschende. Lesen Sie die Gutachten zunächst offen, ohne sofort zu antworten, und lassen Sie dann einige Stunden vergehen. Mit Abstand lesen Sie Ihr Paper erneut und fragen sich bei jedem Punkt: Hat die Gutachterin recht? Hat sie etwas missverstanden – und wenn ja, warum? Missverständnisse sind oft ein Hinweis, dass der Text an dieser Stelle unklar ist.</p>
+<p>Sie müssen nicht jeder Empfehlung folgen – es ist Ihr Paper, vertreten Sie es selbstbewusst. Aber Sie müssen jede Empfehlung ernst nehmen und begründen, warum Sie etwas nicht umsetzen. Aus Sicht des Programmkomitees zählt am Ende, ob die wesentlichen Kritikpunkte überzeugend ausgeräumt wurden.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Warum ist ein Missverständnis des Gutachters oft ein Hinweis auf ein Problem im Text?</li>
+<li>Was tun Sie mit einer Empfehlung, die Sie nicht umsetzen wollen?</li>
+</ol>
+</div>
+</section>
+<section id="sec-antwortbrief" class="slide level2">
+<h2>Der Antwortbrief</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Aufbau</strong></p>
+<ol type="1">
+<li>Dank und <strong>Zusammenfassung der Änderungen</strong></li>
+<li><strong>jeder Kommentar</strong> vollständig zitiert</li>
+<li>Antwort: was geändert wurde, <strong>wo</strong> (Seite, Abschnitt)</li>
+<li>neuer Text als Zitat</li>
+</ol>
+</div><div class="column" style="width:50%;">
+<p><strong>Ton und Haltung</strong></p>
+<ul>
+<li>höflich und respektvoll – <strong>immer</strong></li>
+<li>auf <strong>alle</strong> Punkte antworten</li>
+<li>Belege statt Behauptungen</li>
+<li>Änderungen im Paper <strong>auffindbar</strong> machen</li>
+</ul>
+</div></div>
+<div class="quelle">
+<p>nach <span class="citation" data-cites="noble2017">Noble (<a href="#/quellen" role="doc-biblioref" onclick="">2017</a>)</span></p>
+</div>
+<div class="vertiefung">
+<p>Der Antwortbrief (response letter, rebuttal) ist ein eigenständiges Dokument, das zusammen mit der überarbeiteten Fassung eingereicht wird. Noble empfiehlt, ihn mit einer kurzen Zusammenfassung der wichtigsten Änderungen zu beginnen – neue Analysen, neue Experimente, Punkte, die mehrere Gutachter angesprochen haben – und danach die vollständigen Gutachten mit Ihren Antworten Punkt für Punkt einzufügen <span class="citation" data-cites="noble2017">(<a href="#/quellen" role="doc-biblioref" onclick="">Noble 2017</a>)</span>. Zu jeder Antwort gehört, was Sie geändert haben und wo im Paper das zu finden ist, idealerweise mit dem neuen Text als Zitat.</p>
+<p>Bleiben Sie in jeder Antwort höflich und respektvoll – auch wenn Sie überzeugt sind, dass ein Gutachter Unrecht hat; Ihr Ziel ist, zu überzeugen, nicht zu gewinnen. Antworten Sie auf alle Punkte, auch die kleinen, und belegen Sie Widerspruch mit Argumenten, Daten oder Literatur. Bei Konferenzen mit kurzer Rebuttal-Phase ist der Platz oft begrenzt: Konzentrieren Sie sich dann auf die Punkte, die über die Entscheidung bestimmen.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Womit beginnt ein guter Antwortbrief?</li>
+<li>Wie gehen Sie mit einem Kommentar um, den Sie für falsch halten?</li>
+</ol>
+<p><strong>Weiterlernen</strong></p>
+<ul>
+<li>📖 <a href="https://doi.org/10.1371/journal.pcbi.1005730">Noble (2017): Ten simple rules for writing a response to reviewers</a> – frei</li>
+</ul>
+</div>
+</section>
+<section id="sec-kireview" class="slide level2 unterkapitel">
+<h2>4.4 KI in der Begutachtung</h2>
+<p>Vertraulichkeit zuerst</p>
+</section>
+<section id="sec-kiregeln-review" class="slide level2">
+<h2>Was in der Begutachtung gilt</h2>
+<table class="table-striped caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>erlaubt</th>
+<th>nicht erlaubt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>DFG</strong> (Anträge, 2026)</td>
+<td>Literatur recherchieren, eigene Notizen ausformulieren, Sprache – mit Offenlegung</td>
+<td>maßgebliche Teile erzeugen lassen; Inhalte in speichernde/trainierende Dienste</td>
+</tr>
+<tr class="even">
+<td><strong>IEEE</strong></td>
+<td>–</td>
+<td>Inhalte über öffentliche Plattformen verarbeiten</td>
+</tr>
+<tr class="odd">
+<td><strong>Elsevier</strong></td>
+<td>–</td>
+<td>Manuskript hochladen; KI zur Unterstützung der Begutachtung</td>
+</tr>
+<tr class="even">
+<td><strong>Springer Nature</strong></td>
+<td>–</td>
+<td>Manuskript hochladen</td>
+</tr>
+<tr class="odd">
+<td><strong>NeurIPS 2025</strong></td>
+<td>Konzepte nachschlagen, eigene Formulierung prüfen</td>
+<td>Paper oder Code mit einem LLM teilen</td>
+</tr>
+</tbody>
+</table>
+<div class="quelle">
+<p>nach <span class="citation" data-cites="dfg2026begutachtung">DFG (<a href="#/quellen" role="doc-biblioref" onclick="">2026</a>)</span>, <span class="citation" data-cites="ieee2025ai">IEEE (<a href="#/quellen" role="doc-biblioref" onclick="">2025</a>)</span>, <span class="citation" data-cites="elsevier2026ai">Elsevier (<a href="#/quellen" role="doc-biblioref" onclick="">2026</a>)</span>, <span class="citation" data-cites="springer2026ai">Springer Nature (<a href="#/quellen" role="doc-biblioref" onclick="">2026</a>)</span>, <span class="citation" data-cites="neurips2025llm">NeurIPS (<a href="#/quellen" role="doc-biblioref" onclick="">2025</a>)</span> (Stand Dez. 2026)</p>
+</div>
+<div class="vertiefung">
+<p>Für die Begutachtung gelten strengere Regeln als für das eigene Schreiben, weil Manuskripte und Anträge <strong>vertraulich</strong> sind. IEEE wertet es als Vertraulichkeitsbruch, Inhalte eines Manuskripts über eine öffentliche Plattform zu verarbeiten, um Text für ein Gutachten zu erzeugen <span class="citation" data-cites="ieee2025ai">(<a href="#/quellen" role="doc-biblioref" onclick="">IEEE 2025</a>)</span>. Elsevier untersagt Gutachtern, Manuskripte oder Teile davon in KI-Werkzeuge hochzuladen, und schließt KI-Unterstützung bei der Begutachtung aus <span class="citation" data-cites="elsevier2026ai">(<a href="#/quellen" role="doc-biblioref" onclick="">Elsevier 2026</a>)</span>; Springer Nature verbietet das Hochladen ebenfalls <span class="citation" data-cites="springer2026ai">(<a href="#/quellen" role="doc-biblioref" onclick="">Springer Nature 2026</a>)</span>. NeurIPS erlaubt, Konzepte nachzuschlagen oder die Formulierung eines Gutachtens zu prüfen, solange das Paper mit niemandem und mit keinem LLM geteilt wird <span class="citation" data-cites="neurips2025llm">(<a href="#/quellen" role="doc-biblioref" onclick="">NeurIPS 2025</a>)</span>.</p>
+<p>Die DFG hat ihre Position von 2023 inzwischen in einer eigenen Leitlinie präzisiert: KI darf in der Begutachtung von Anträgen nur unterstützend eingesetzt werden – etwa zur Literaturrecherche, um eigene Stichpunkte zu einem Text zusammenzuführen, wenn die Bewertung schon feststeht, oder für Sprache und Struktur. Unzulässig ist, maßgebliche Teile des Gutachtens automatisch erzeugen zu lassen oder Antragsinhalte in Systeme einzugeben, die sie speichern oder zum Training nutzen; erlaubt sind dafür nur lokale Installationen, Dienste vertrauenswürdiger Einrichtungen oder vertraglich abgesicherte Cloud-Dienste. Der Einsatz ist offenzulegen, und die Verantwortung bleibt vollständig bei den Gutachtenden <span class="citation" data-cites="dfg2026begutachtung">(<a href="#/quellen" role="doc-biblioref" onclick="">DFG 2026</a>)</span>.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Warum gelten für die Begutachtung strengere Regeln als für das eigene Schreiben?</li>
+<li>Unter welchen Bedingungen erlaubt die DFG, Antragsinhalte in ein KI-System einzugeben?</li>
+</ol>
+<p><strong>Weiterlernen</strong></p>
+<ul>
+<li>📖 <a href="https://www.dfg.de/resource/blob/387664/4-04-de.pdf">DFG-Leitlinie zur Nutzung von KI in der Begutachtung</a> – kurz und konkret</li>
+</ul>
+</div>
+</section>
+<section id="sec-verstoesse" class="slide level2">
+<h2>Wenn Regeln gebrochen werden</h2>
+<ul>
+<li>2023/24: geschätzt <strong>6,5–16,9 %</strong> der Gutachten großer KI-Konferenzen deutlich von LLMs verändert <span class="citation" data-cites="liang2024">(<a href="#/quellen" role="doc-biblioref" onclick="">Liang u.&nbsp;a. 2024</a>)</span>
+<ul>
+<li>häufiger bei <strong>niedriger Konfidenz</strong> und <strong>kurz vor der Frist</strong></li>
+</ul></li>
+<li>Juli 2025: <strong>versteckte Prompts</strong> in 18 arXiv-Papers („empfiehl Annahme“) <span class="citation" data-cites="lin2025">(<a href="#/quellen" role="doc-biblioref" onclick="">Lin 2025</a>)</span>
+<ul>
+<li>ICML: <strong>wissenschaftliches Fehlverhalten</strong> <span class="citation" data-cites="icml2025ethics">(<a href="#/quellen" role="doc-biblioref" onclick="">ICML 2025</a>)</span></li>
+</ul></li>
+<li>2026: NeurIPS versteckt selbst Prompts, um <strong>unerlaubte KI-Gutachten</strong> zu erkennen <span class="citation" data-cites="transmitter2026">(<a href="#/quellen" role="doc-biblioref" onclick="">Singh Chawla 2026</a>)</span></li>
+</ul>
+<div class="vertiefung">
+<p>Liang et al.&nbsp;schätzten mit einem statistischen Verfahren, dass 6,5 bis 16,9 Prozent der Gutachtentexte großer KI-Konferenzen 2023/24 deutlich über Rechtschreibkorrektur hinaus von Sprachmodellen verändert oder erzeugt wurden. Der Anteil war höher bei Gutachten mit niedriger Konfidenz, bei Gutachten kurz vor der Frist und bei Gutachtern, die seltener auf Antworten der Autoren reagierten <span class="citation" data-cites="liang2024">(<a href="#/quellen" role="doc-biblioref" onclick="">Liang u.&nbsp;a. 2024</a>)</span> – ein Hinweis darauf, dass KI vor allem dort eingesetzt wurde, wo Zeit und Engagement fehlten.</p>
+<p>Im Juli 2025 wurden auf arXiv 18 Manuskripte entdeckt, die für Menschen unsichtbare Anweisungen an Sprachmodelle enthielten – etwa nur positiv zu begutachten <span class="citation" data-cites="lin2025">(<a href="#/quellen" role="doc-biblioref" onclick="">Lin 2025</a>)</span>. Die ICML stellte klar, dass ein solcher versteckter Prompt, der eine günstige Bewertung erschleichen soll, wissenschaftliches Fehlverhalten ist, auch wenn Gutachter ohnehin keine LLMs benutzen dürfen <span class="citation" data-cites="icml2025ethics">(<a href="#/quellen" role="doc-biblioref" onclick="">ICML 2025</a>)</span>. Umgekehrt fügten die Organisatoren der NeurIPS 2026 selbst versteckte Prompts in die Papers ein, um Gutachter zu erkennen, die Manuskripte unerlaubt in Chatbots laden – was in der Community kontrovers diskutiert wurde <span class="citation" data-cites="transmitter2026">(<a href="#/quellen" role="doc-biblioref" onclick="">Singh Chawla 2026</a>)</span>.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>In welchen Situationen wurde KI laut Liang et al.&nbsp;besonders häufig für Gutachten genutzt?</li>
+<li>Warum ist ein versteckter Prompt in einem eigenen Paper Fehlverhalten?</li>
+</ol>
+</div>
+</section>
+<section id="sec-kifeedback" class="slide level2">
+<h2>KI als Feedback, nicht als Gutachter</h2>
+<ul>
+<li>ICLR 2025: KI-Agent gibt Gutachtern <strong>optionales Feedback</strong> zu vagen oder unprofessionellen Kommentaren <span class="citation" data-cites="iclrblog2024">(<a href="#/quellen" role="doc-biblioref" onclick="">Zou 2024</a>)</span>
+<ul>
+<li><strong>26,6 %</strong> überarbeiteten ihr Gutachten, im Mittel <strong>+80 Wörter</strong>, informativer <span class="citation" data-cites="iclrblog2025 thakkar2025">(<a href="#/quellen" role="doc-biblioref" onclick="">Zou und Thakkar 2025</a>; <a href="#/quellen" role="doc-biblioref" onclick=""><span class="nocase">Thakkar u.&nbsp;a.</span> 2025</a>)</span></li>
+</ul></li>
+<li>Die KI <strong>schreibt keine Gutachten</strong> und entscheidet nicht</li>
+<li>Für Sie: KI-Feedback zum <strong>eigenen Paper vor der Einreichung</strong> – mit Diensten, deren Datenschutz Sie kennen</li>
+<li>Fremde Manuskripte: <strong>nur in erlaubten, vertraulichen Umgebungen</strong></li>
+</ul>
+<div class="vertiefung">
+<p>Dass KI die Begutachtung auch verbessern kann, zeigt ein großes Experiment bei der ICLR 2025: Ein System aus mehreren Sprachmodellen gab Gutachtern optionales Feedback, wenn Kommentare vage waren, Inhalte des Papers übersahen oder unprofessionell formuliert waren. Das System schrieb keine Gutachten und veränderte nichts selbst; das Feedback sahen nur die Gutachter und die Programmleitung <span class="citation" data-cites="iclrblog2024">(<a href="#/quellen" role="doc-biblioref" onclick="">Zou 2024</a>)</span>. Rund 27 Prozent der Gutachter, die Feedback erhielten, überarbeiteten ihr Gutachten, das im Mittel um etwa 80 Wörter länger und nach Einschätzung unabhängiger Forschender informativer wurde <span class="citation" data-cites="iclrblog2025 thakkar2025">(<a href="#/quellen" role="doc-biblioref" onclick="">Zou und Thakkar 2025</a>; <a href="#/quellen" role="doc-biblioref" onclick=""><span class="nocase">Thakkar u.&nbsp;a.</span> 2025</a>)</span>.</p>
+<p>Für Sie ergibt sich daraus eine klare Linie: KI ist als Feedback-Werkzeug wertvoll – für Ihr eigenes Paper vor der Einreichung („Lies mein Paper wie ein kritischer Gutachter“) und für die Formulierung Ihrer eigenen Kritik, ohne fremde Inhalte preiszugeben. Das Urteil über fremde Arbeit bleibt Ihre Aufgabe. Fremde Manuskripte gehören nur in Umgebungen, die der Veranstalter ausdrücklich erlaubt – im Seminar klären wir, welche das sind.</p>
+<p><strong>Zur Selbstkontrolle</strong></p>
+<ol type="1">
+<li>Was tat der Feedback-Agent bei der ICLR 2025, und was tat er ausdrücklich nicht?</li>
+<li>Wie können Sie KI-Feedback für Ihr eigenes Paper regelkonform nutzen?</li>
+</ol>
+<p><strong>Weiterlernen</strong></p>
+<ul>
+<li>🌐 <a href="https://blog.iclr.cc/2025/04/15/leveraging-llm-feedback-to-enhance-review-quality/">ICLR-Blog: Leveraging LLM feedback to enhance review quality</a></li>
+</ul>
+</div>
+</section>
+<section id="kapitel-4-auf-einen-blick" class="slide level2">
+<h2>Kapitel 4 auf einen Blick</h2>
+<ul>
+<li>Peer Review: <strong>Rollen</strong>, Score + Konfidenz, single-/double-blind/open – <strong>nicht unfehlbar</strong></li>
+<li>Gutachten: <strong>objektiv, konstruktiv, präzise, höflich, ehrlich</strong>; Zusammenfassung · major · minor · Empfehlung</li>
+<li>Antwortbrief: <strong>jeder Punkt</strong>, Änderungen <strong>auffindbar</strong>, Ablehnungen <strong>begründet</strong></li>
+<li><strong>KI</strong>: fremde Manuskripte sind <strong>vertraulich</strong>; KI als Feedback ja, als Gutachter nein</li>
+</ul>
+<div class="vertiefung">
+<p><strong>Zur Selbstkontrolle</strong> – können Sie …</p>
+<ol type="1">
+<li>Ablauf und Rollen einer Konferenzbegutachtung beschreiben?</li>
+<li>ein Gutachten mit Zusammenfassung, wesentlichen und kleineren Punkten verfassen?</li>
+<li>einen Antwortbrief nach den Regeln von Noble aufbauen?</li>
+<li>erklären, warum Sie ein fremdes Manuskript nicht in einen öffentlichen Chatbot laden dürfen?</li>
+</ol>
+</div>
+</section>
+<section id="quellen" class="slide level2 quellen scrollable smaller">
+<h2>Quellen</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bourne2006" class="csl-entry" role="listitem">
+Bourne, Philip E., und Alon Korngreen. 2006. <span>„Ten Simple Rules for Reviewers“</span>. <em>PLoS Computational Biology</em> 2 (9): e110. <a href="https://doi.org/10.1371/journal.pcbi.0020110">https://doi.org/10.1371/journal.pcbi.0020110</a>.
+</div>
+<div id="ref-cortes2021" class="csl-entry" role="listitem">
+Cortes, Corinna, und Neil D. Lawrence. 2021. <em>Inconsistency in Conference Peer Review: Revisiting the 2014 <span>NeurIPS</span> Experiment</em>. arXiv:2109.09774. <a href="https://arxiv.org/abs/2109.09774">https://arxiv.org/abs/2109.09774</a>.
+</div>
+<div id="ref-dfg2026begutachtung" class="csl-entry" role="listitem">
+DFG. 2026. <em>Leitlinie zur Nutzung von Künstlicher Intelligenz in der Begutachtung</em>. <a href="https://www.dfg.de/resource/blob/387664/4-04-de.pdf">https://www.dfg.de/resource/blob/387664/4-04-de.pdf</a>.
+</div>
+<div id="ref-elsevier2026ai" class="csl-entry" role="listitem">
+Elsevier. 2026. <em>Generative <span>AI</span> policies for journals</em>. <a href="https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals">https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals</a>.
+</div>
+<div id="ref-icml2025ethics" class="csl-entry" role="listitem">
+ICML. 2025. <em><span>ICML</span> 2025 Publication Ethics – Statement about subversive hidden <span>LLM</span> prompts</em>. <a href="https://icml.cc/Conferences/2025/PublicationEthics">https://icml.cc/Conferences/2025/PublicationEthics</a>.
+</div>
+<div id="ref-ieee2025ai" class="csl-entry" role="listitem">
+IEEE. 2025. <em>Submission and Peer Review Policies – Guidelines for Artificial Intelligence (<span>AI</span>)-Generated Content</em>. <a href="https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/">https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/</a>.
+</div>
+<div id="ref-liang2024" class="csl-entry" role="listitem">
+Liang, Weixin, Zachary Izzo, Yaohui Zhang, u.&nbsp;a. 2024. <span>„Monitoring <span>AI</span>-Modified Content at Scale: A Case Study on the Impact of <span>ChatGPT</span> on <span>AI</span> Conference Peer Reviews“</span>. <em>Proceedings of the 41st International Conference on Machine Learning</em>, PMLR, Bd. 235: 29575–620. <a href="https://proceedings.mlr.press/v235/liang24b">https://proceedings.mlr.press/v235/liang24b</a>.
+</div>
+<div id="ref-lin2025" class="csl-entry" role="listitem">
+Lin, Zhicheng. 2025. <em>Hidden Prompts in Manuscripts Exploit <span>AI</span>-Assisted Peer Review</em>. arXiv:2507.06185. <a href="https://arxiv.org/abs/2507.06185">https://arxiv.org/abs/2507.06185</a>.
+</div>
+<div id="ref-neurips2025llm" class="csl-entry" role="listitem">
+NeurIPS. 2025. <em><span>NeurIPS</span> 2025 Policy on the Use of Large Language Models</em>. <a href="https://neurips.cc/Conferences/2025/LLM">https://neurips.cc/Conferences/2025/LLM</a>.
+</div>
+<div id="ref-noble2017" class="csl-entry" role="listitem">
+Noble, William Stafford. 2017. <span>„Ten simple rules for writing a response to reviewers“</span>. <em>PLoS Computational Biology</em> 13 (10): e1005730. <a href="https://doi.org/10.1371/journal.pcbi.1005730">https://doi.org/10.1371/journal.pcbi.1005730</a>.
+</div>
+<div id="ref-pineau2020" class="csl-entry" role="listitem">
+<span class="nocase">Pineau, Joelle u.&nbsp;a.</span> 2020. <em>Improving Reproducibility in Machine Learning Research (A Report from the <span>NeurIPS</span> 2019 Reproducibility Program)</em>. arXiv:2003.12206. <a href="https://arxiv.org/abs/2003.12206">https://arxiv.org/abs/2003.12206</a>.
+</div>
+<div id="ref-sainani" class="csl-entry" role="listitem">
+Sainani, Kristin. o.&nbsp;J. <em>Writing in the Sciences</em>. Online-Kurs, Stanford University (Coursera). <a href="https://www.coursera.org/learn/sciwrite">https://www.coursera.org/learn/sciwrite</a>.
+</div>
+<div id="ref-transmitter2026" class="csl-entry" role="listitem">
+Singh Chawla, Dalmeet. 2026. <em>Scientists decry conference’s use of hidden prompts to snare <span>AI</span> peer reviews</em>. The Transmitter. <a href="https://www.thetransmitter.org/publishing/scientists-decry-conferences-use-of-hidden-prompts-to-snare-ai-peer-reviews/">https://www.thetransmitter.org/publishing/scientists-decry-conferences-use-of-hidden-prompts-to-snare-ai-peer-reviews/</a>.
+</div>
+<div id="ref-springer2026ai" class="csl-entry" role="listitem">
+Springer Nature. 2026. <em>Editorial policies: Artificial Intelligence (<span>AI</span>)</em>. <a href="https://www.springer.com/de/editorial-policies/artificial-intelligence--ai-/25428500">https://www.springer.com/de/editorial-policies/artificial-intelligence--ai-/25428500</a>.
+</div>
+<div id="ref-thakkar2025" class="csl-entry" role="listitem">
+<span class="nocase">Thakkar, Nitya u.&nbsp;a.</span> 2025. <em>Can <span>LLM</span> feedback enhance review quality? A randomized study of 20K reviews at <span>ICLR</span> 2025</em>. arXiv:2504.09737. <a href="https://arxiv.org/abs/2504.09737">https://arxiv.org/abs/2504.09737</a>.
+</div>
+<div id="ref-wiley_review" class="csl-entry" role="listitem">
+Wiley. o.&nbsp;J. <em>Step by step guide to reviewing a manuscript</em>. <a href="https://authorservices.wiley.com/Reviewers/journal-reviewers/how-to-perform-a-peer-review/step-by-step-guide-to-reviewing-a-manuscript.html">https://authorservices.wiley.com/Reviewers/journal-reviewers/how-to-perform-a-peer-review/step-by-step-guide-to-reviewing-a-manuscript.html</a>.
+</div>
+<div id="ref-iclrblog2024" class="csl-entry" role="listitem">
+Zou, James. 2024. <em>Assisting <span>ICLR</span> 2025 reviewers with feedback</em>. ICLR Blog. <a href="https://blog.iclr.cc/2024/10/09/iclr2025-assisting-reviewers/">https://blog.iclr.cc/2024/10/09/iclr2025-assisting-reviewers/</a>.
+</div>
+<div id="ref-iclrblog2025" class="csl-entry" role="listitem">
+Zou, James, und Nitya Thakkar. 2025. <em>Leveraging <span>LLM</span> feedback to enhance review quality</em>. ICLR Blog. <a href="https://blog.iclr.cc/2025/04/15/leveraging-llm-feedback-to-enhance-review-quality/">https://blog.iclr.cc/2025/04/15/leveraging-llm-feedback-to-enhance-review-quality/</a>.
+</div>
+</div>
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<p><img src="bilder/hs-logo.png" class="slide-logo"></p>
+<div class="footer footer-default">
+<p>Prof.&nbsp;Dr.&nbsp;Stefan Stiene · <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a> · <a href="kapitel04.en.html">English version</a> · <a href="kapitel04-skript.html">📖 Lernskript</a></p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="kapitel04_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="kapitel04_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="kapitel04_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="kapitel04_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="kapitel04_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="kapitel04_files/libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="kapitel04_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="kapitel04_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="kapitel04_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="kapitel04_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="kapitel04_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\">\u003ckbd>b\u003c/kbd> Toggle Chalkboard\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"6\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\">\u003ckbd>c\u003c/kbd> Toggle Notes Canvas\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"7\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\">\u003ckbd>d\u003c/kbd> Download Drawings\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"8\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu","numbers":true},
+'chalkboard': {"buttons":true,"theme":"whiteboard"},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'none',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1280,
+
+        height: 720,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'libs/mathjax/tex-svg-full.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script src="komitee.js"></script>
+    <script src="../kurs.js"></script>
+    <script src="widgets.js"></script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Kopiert");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Kopiert");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+              if (!link.classList.contains('no-external-icon')) {
+              }
+            }
+          }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>

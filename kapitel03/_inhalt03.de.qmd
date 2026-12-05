@@ -1,0 +1,409 @@
+```{python}
+from fsfig import *
+L = 'de'
+```
+
+## Lernziele
+
+::: {.lernziele .zweispaltig}
+In diesem Kapitel lernen Sie:
+
+- [<span class="nr">3.1</span>Aufbau eines Papers](#sec-aufbau)
+- [<span class="nr">3.2</span>Klar schreiben](#sec-klar)
+- [<span class="nr">3.3</span>Abbildungen, Zitieren, Plagiat](#sec-abbzit)
+- [<span class="nr">3.4</span>Schreiben mit KI](#sec-kischreiben)
+:::
+
+## 3.1 Aufbau eines Papers {#sec-aufbau .unterkapitel}
+
+Eine feste Form, die Leser führt
+
+## IMRaD und die IEEE-Struktur {#sec-imrad}
+
+:::: {.columns}
+::: {.column width="50%"}
+1. Abstract
+2. Introduction
+3. Related Work
+4. Method
+5. Experiments / Results
+6. Discussion
+7. Conclusion
+8. Acknowledgments · References
+:::
+::: {.column width="50%"}
+```{python}
+#| fig-align: center
+sanduhr(L, figsize=(5.6, 4.2))
+```
+:::
+::::
+
+::: {.quelle}
+Gliederung nach @ieeestructure
+:::
+
+::: {.vertiefung}
+Fast alle naturwissenschaftlich-technischen Papers folgen dem Schema **IMRaD**: Introduction, Methods, Results and Discussion. Der IEEE Author Center empfiehlt für Konferenzbeiträge eine sehr ähnliche Gliederung mit Abstract, Einleitung, verwandten Arbeiten, Methode, Experimenten bzw. Ergebnissen, Fazit und Danksagung [@ieeestructure]. Dieselbe Struktur trägt auch Bachelor- und Masterarbeiten. Die feste Form ist kein Selbstzweck: Erfahrene Leserinnen wissen, wo sie welche Information finden, und können ein Paper gezielt lesen (Kapitel 2).
+
+Das Bild der **Sanduhr** beschreibt den Fluss: Die Einleitung beginnt breit (Warum ist das Thema wichtig?) und wird immer spezifischer bis zur eigenen Fragestellung. Methode und Ergebnisse sind der schmale, präzise Teil. Die Diskussion weitet den Blick wieder: Was bedeuten die Ergebnisse über das eigene Experiment hinaus, wo liegen Grenzen, was folgt daraus?
+
+**Zur Selbstkontrolle**
+
+1. Wofür steht IMRaD, und welche Abschnitte ergänzt die IEEE-Struktur?
+2. Erklären Sie das Bild der Sanduhr.
+
+**Weiterlernen**
+
+- 🌐 [IEEE Author Center: Structure your paper](https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/structure-your-paper/)
+- 🌐 [IEEE Template Selector](https://template-selector.ieee.org/) – offizielle Vorlagen (LaTeX, Word, Overleaf)
+:::
+
+## In welcher Reihenfolge schreiben? {#sec-reihenfolge}
+
+1. **Abbildungen und Tabellen** – sie tragen die Geschichte
+2. **Ergebnisse**
+3. **Methode**
+4. **Einleitung**
+5. **Diskussion** und Fazit
+6. **Abstract** und Titel – zuletzt
+
+Vorlage von Anfang an nutzen (z. B. IEEE-Vorlage in Overleaf)
+
+::: {.quelle}
+Reihenfolge nach @sainani
+:::
+
+::: {.vertiefung}
+Gelesen wird ein Paper von vorn nach hinten – geschrieben wird es besser in einer anderen Reihenfolge. Sainani empfiehlt, mit den **Abbildungen und Tabellen** zu beginnen, weil sie die eigentliche Geschichte erzählen: Viele Leser und Gutachter schauen nach Titel und Abstract zuerst auf die Abbildungen [@sainani]. Aus ihnen ergeben sich die **Ergebnisse**, dann beschreiben Sie die **Methode**, mit der Sie dorthin gekommen sind. Erst wenn klar ist, was Sie gezeigt haben, schreiben Sie die **Einleitung**, die genau auf diesen Beitrag hinführt, und die **Diskussion**. **Abstract** und Titel entstehen zuletzt, wenn das Paper steht.
+
+Arbeiten Sie von Anfang an in der Vorlage des Zielorts, etwa der IEEE-Konferenzvorlage in LaTeX oder Overleaf. So merken Sie früh, ob Sie das Seitenlimit einhalten, und vermeiden mühsames Umformatieren kurz vor der Deadline. Im Seminar arbeiten Sie in der Gruppe – verteilen Sie Abschnitte, aber legen Sie gemeinsam fest, welche Abbildungen die Geschichte tragen.
+
+**Zur Selbstkontrolle**
+
+1. Warum beginnen Sie mit den Abbildungen statt mit der Einleitung?
+2. Welche Vorteile hat es, früh in der Vorlage des Zielorts zu schreiben?
+:::
+
+## Der Abstract {#sec-abstract}
+
+- **Wichtigster Teil**: Die meisten lesen nur ihn
+- **Eigenständig** verständlich, keine Abkürzungen ohne Erklärung
+- Aufbau in wenigen Sätzen:
+  - **Kontext** · **Lücke** · **Ansatz** · **Ergebnis** (mit Zahl) · **Bedeutung**
+- Zuletzt schreiben – aber **nicht** aus dem Text zusammenkopieren
+- Länge nach Vorgabe (oft 150–250 Wörter)
+
+::: {.vertiefung}
+Der Abstract ist der wichtigste Abschnitt Ihres Papers: Die meisten Menschen lesen nur ihn, um zu entscheiden, ob sich das ganze Paper lohnt. Er muss deshalb für sich allein verständlich sein – ohne Verweise auf Abbildungen, ohne unerklärte Abkürzungen – und Lust auf mehr machen. Ein guter Abstract macht nach dem ersten Satz klar, worum es geht, nennt nach dem zweiten die Lücke oder das Problem, beschreibt dann den eigenen Ansatz, nennt das wichtigste Ergebnis möglichst mit einer Zahl im Vergleich zum Stand der Technik und endet mit der Bedeutung.
+
+Schreiben Sie den Abstract zuletzt, aber kopieren Sie nicht einfach Sätze aus dem Text zusammen – das ergibt selten einen flüssigen, eigenständigen Text. Ein schlechter Abstract beschreibt dagegen nur, was „in diesem Paper diskutiert wird“, ohne ein Ergebnis zu nennen. Im Seminar reichen Sie Ihren Abstract früh ein und überarbeiten ihn nach Rückmeldungen mehrfach.
+
+**Zur Selbstkontrolle**
+
+1. Aus welchen fünf Bausteinen besteht ein guter Abstract?
+2. Woran erkennen Sie einen schlechten Abstract?
+:::
+
+## Interaktiv: Abstract-Baukasten {#sec-baukasten}
+
+::: {.nl-aufgabe}
+**Aufgabe:** Ordnen Sie jedem Satz seine Funktion zu und prüfen Sie Ihre Lösung. Lesen Sie den Abstract dann in der richtigen Reihenfolge: Welcher Satz trägt die wichtigste Information?
+:::
+
+::: {.nn-widget data-widget="abstract"}
+:::
+
+::: {.vertiefung}
+Der Abstract im Widget ist erfunden, folgt aber dem typischen Muster: Ein Satz Kontext, ein Satz Lücke, ein oder zwei Sätze zum Ansatz, ein Satz Ergebnis mit konkreter Zahl und Vergleich, ein Satz Bedeutung. Am meisten Information trägt meist der Ergebnissatz – deshalb sollte er möglichst konkret sein: Was wurde gemessen, unter welchen Bedingungen, im Vergleich zu was?
+
+Nutzen Sie dieses Muster als Prüfraster für Ihren eigenen Abstract: Markieren Sie die Sätze nach ihrer Funktion. Fehlt eine Funktion – meist die Lücke oder ein konkretes Ergebnis –, wissen Sie, wo Sie nachbessern müssen.
+
+**Zur Selbstkontrolle**
+
+1. Welche Funktion fehlt in Abstracts am häufigsten?
+2. Prüfen Sie Ihren eigenen Abstract-Entwurf mit dem Raster.
+:::
+
+## Die Einleitung als Trichter {#sec-einleitung}
+
+:::: {.columns}
+::: {.column width="50%"}
+```{python}
+#| fig-align: center
+trichter(L, figsize=(5.8, 4.2))
+```
+:::
+::: {.column width="50%"}
+- Erst klar sein: **Was ist mein Ergebnis?**
+- Breit beginnen, schnell **eng werden**
+- Die **Lücke** ausdrücklich benennen
+- Beiträge als **Liste** – überprüfbar formuliert
+:::
+::::
+
+::: {.vertiefung}
+Bevor Sie die Einleitung schreiben, müssen Sie wissen, was Ihre Forschung und Ihre Ergebnisse sind – sonst führt die Einleitung ins Leere. Ihr Aufbau gleicht einem Trichter: Sie beginnen mit der Motivation (Warum ist das Thema wichtig, etwa für eine nachhaltigere Landwirtschaft?), geben einen kurzen Überblick über den Stand der Forschung, benennen die Lücke, die Ihr Paper schließt, beschreiben Ihren Ansatz und kündigen Ihre Beiträge an.
+
+Die Beiträge stehen in vielen Informatik-Papers als kurze Liste am Ende der Einleitung („Our contributions are: …“). Formulieren Sie sie überprüfbar – nicht „wir untersuchen Unkrauterkennung“, sondern „wir vergleichen drei Detektoren auf einem öffentlichen Datensatz und zeigen …“. Gutachter vergleichen diese Liste später mit dem, was das Paper tatsächlich zeigt.
+
+**Zur Selbstkontrolle**
+
+1. Aus welchen fünf Schritten besteht der Trichter einer Einleitung?
+2. Formulieren Sie einen überprüfbaren Beitrag für Ihr Seminarpaper.
+:::
+
+## Verwandte Arbeiten {#sec-related}
+
+Was zählt als verwandte Arbeit?
+
+- **andere Methode** für dasselbe Problem
+- **dieselbe Methode** für ein anderes Problem
+- **ähnliche Methode** für ein ähnliches Problem
+
+So schreiben Sie den Abschnitt:
+
+- nach **Konzepten oder Methoden** ordnen, nicht nach Autoren
+- **Grenzen** bisheriger Arbeiten benennen
+- die **eigene Arbeit** darin verorten
+
+::: {.vertiefung}
+Der Abschnitt zu verwandten Arbeiten zeigt, dass Sie das Feld und den Stand der Technik kennen – einschließlich der einflussreichen Arbeiten. Verwandt sind Arbeiten, die dasselbe Problem mit einer anderen Methode lösen, die Ihre Methode auf ein anderes Problem anwenden oder ein ähnliches Problem mit einer ähnlichen Methode angehen. Ordnen Sie die Arbeiten nach Konzepten oder Methoden – die Konzeptmatrix aus Kapitel 2 liefert dafür die Struktur.
+
+Vermeiden Sie reine Aufzählungen („Müller et al. machten X. Chen et al. machten Y.“). Fassen Sie stattdessen zusammen, vergleichen Sie und bewerten Sie: Welche Ansätze gibt es, was leisten sie, wo stoßen sie an Grenzen? Am Ende jedes Absatzes oder des Abschnitts machen Sie deutlich, wie sich Ihre Arbeit davon unterscheidet und warum es einen neuen Ansatz braucht.
+
+**Zur Selbstkontrolle**
+
+1. Nennen Sie die drei Arten verwandter Arbeiten.
+2. Warum ist eine reine Aufzählung von Arbeiten schwach?
+:::
+
+## Methode, Ergebnisse, Diskussion, Fazit {#sec-mrdf}
+
+| Abschnitt | Kernfrage | Typischer Fehler |
+|---|---|---|
+| Methode | Kann jemand die Arbeit **wiederholen**? | wichtige Parameter fehlen |
+| Ergebnisse | Was wurde **gemessen**? | Interpretation mit Daten vermischt |
+| Diskussion | Was **bedeutet** es, wo sind die **Grenzen**? | Ergebnisse übertrieben |
+| Fazit | Was ist die **Kernaussage**, was kommt als Nächstes? | neue Ergebnisse im Fazit |
+| Danksagung | Wer hat geholfen, wer **gefördert**? | Förderkennzeichen vergessen |
+
+: {.striped}
+
+::: {.vertiefung}
+Die **Methode** beschreibt Fragestellung, Vorgehen, Begriffe und Gleichungen so genau, dass andere die Arbeit wiederholen können: Datensätze, Parameter, Hardware, Software-Versionen. Die **Ergebnisse** zeigen, was Sie erreicht haben – sachlich, mit Abbildungen und Tabellen. In der **Diskussion** interpretieren Sie die Ergebnisse, vergleichen sie mit der Literatur, benennen Einschränkungen und vermeiden Übertreibungen. Ob Ergebnisse und Diskussion getrennte Abschnitte sind, hängt vom Ort ab; wichtig ist, dass Leser erkennen, was gemessen und was gedeutet ist.
+
+Das **Fazit** fasst die zentralen Erkenntnisse zusammen, nennt Folgerungen für das Feld sowie Stärken und Schwächen und schlägt künftige Arbeiten vor – ohne neue Ergebnisse einzuführen. In der **Danksagung** nennen Sie Personen, die geholfen haben, aber keine Autorinnen sind, und die Förderung mit Förderkennzeichen; bei IEEE gehört hierhin auch die Angabe zu KI-erzeugten Inhalten (Kapitel 1). Im **Literaturverzeichnis** stehen nur Arbeiten, die Ihre Arbeit direkt stützen.
+
+**Zur Selbstkontrolle**
+
+1. Woran erkennen Sie, ob ein Methodenabschnitt ausführlich genug ist?
+2. Warum gehören keine neuen Ergebnisse ins Fazit?
+:::
+
+## 3.2 Klar schreiben {#sec-klar .unterkapitel}
+
+Gutes Schreiben ist lernbar
+
+## Klarheit vor Eleganz {#sec-klarheit}
+
+| vorher | nachher |
+|---|---|
+| It is important to note that the robot was able to successfully complete the task in a majority of cases. | The robot completed the task in most runs. |
+| An evaluation of the system was performed by us. | We evaluated the system. |
+| The camera provides an improvement of the detection. | The camera improves detection. |
+
+: {.striped}
+
+**Füllwörter streichen · Aktiv · starke Verben statt Substantivierungen**
+
+::: {.quelle}
+Prinzipien nach @sainani, eigene Beispiele
+:::
+
+::: {.vertiefung}
+Gutes wissenschaftliches Schreiben ist keine Frage von Talent, sondern von etwas zu sagen haben, klarem Denken und wenigen lernbaren Regeln [@sainani]. Die wichtigsten: **Streichen Sie Füllwörter** und leere Wendungen („it is important to note that“, „in order to“, „a majority of“). **Schreiben Sie aktiv**, wo es geht: „We evaluated the system“ ist kürzer und klarer als „An evaluation of the system was performed“ – und in der Informatik ist „we“ üblich. **Verwenden Sie starke Verben** statt Substantivierungen: „improves“ statt „provides an improvement of“.
+
+Lösen Sie sich bewusst von „akademischen“ Schreibgewohnheiten, die Texte nur kompliziert klingen lassen. Ein guter Test: Lesen Sie den Satz laut. Würden Sie ihn einer Kollegin so erklären? Sainani empfiehlt außerdem, über die eigene Forschung zu sprechen, bevor man darüber schreibt, und nicht auf Inspiration zu warten – Schreiben ist für alle schwer und wird durch Überarbeiten gut.
+
+**Zur Selbstkontrolle**
+
+1. Kürzen Sie: „Due to the fact that the sensor is sensitive to light, it is the case that results vary.“
+2. Warum ist aktive Formulierung in technischen Texten meist besser?
+
+**Weiterlernen**
+
+- ▶ [Sainani: Writing in the Sciences (Coursera)](https://www.coursera.org/learn/sciwrite) – kostenloser Online-Kurs, ca. 8 Module
+:::
+
+## Absätze und Übergänge {#sec-absaetze}
+
+- **Ein Absatz = eine Aussage**, eingeleitet durch einen **Themensatz**
+- **Bekanntes vorn, Neues hinten** im Satz [@gopen1990]
+- **Übergänge** schaffen:
+  - Wörter oder Synonyme wiederaufnehmen
+  - Verweiswörter (*this*, *these results*)
+  - Reihenfolge (*first*, *second*) und Konnektoren (*however*, *therefore*)
+
+::: {.vertiefung}
+Leser verstehen einen Text leichter, wenn jeder Absatz genau eine Aussage hat, die der erste Satz ankündigt (Themensatz); die folgenden Sätze begründen, belegen oder veranschaulichen sie. Gopen und Swan zeigen, dass Leser bestimmte Informationen an bestimmten Stellen im Satz erwarten: Am Satzanfang steht, was bereits bekannt ist und den Bezug herstellt, am Satzende die neue, wichtige Information – die „Betonungsposition“ [@gopen1990]. Wer das beachtet, erzeugt Texte, die sich logisch lesen.
+
+Übergänge zwischen Sätzen schaffen Sie, indem Sie ein Wort oder ein Synonym aus dem vorigen Satz wiederaufnehmen, Verweiswörter wie *this approach* nutzen, Reihenfolgen markieren oder Konnektoren für Gegensatz (*however*), Folge (*therefore*) und Ergänzung (*moreover*) setzen. Sparsam eingesetzt, führen sie Leser durch das Argument; zu viele Konnektoren wirken dagegen aufgesetzt.
+
+**Zur Selbstkontrolle**
+
+1. Was gehört an den Satzanfang, was ans Satzende?
+2. Nennen Sie drei Möglichkeiten, zwei Sätze miteinander zu verknüpfen.
+:::
+
+## Typische Fehler im akademischen Englisch {#sec-fehler}
+
+| Fehlertyp | falsch | richtig |
+|---|---|---|
+| Wortform | robust and reliability | robust and reliable |
+| Zeitform | Since 2015 many groups developed … | Since 2015, many groups have developed … |
+| Singular/Plural | one of the most common sensor | one of the most common sensors |
+| Artikel | results show that robot … | results show that the robot … |
+| Wortstellung | In the field drives the robot … | The robot drives … in the field |
+| Falsche Freunde | actual (= aktuell), eventually (= eventuell) | current, possibly |
+
+: {.striped}
+
+::: {.quelle}
+Fehlertypen nach @bailey2015, eigene Beispiele
+:::
+
+::: {.vertiefung}
+Bailey ordnet die häufigsten Fehler in studentischen Texten nach Typen: Wortform, Zeichensetzung, Zeitform, Wortschatz, Rechtschreibung, Singular und Plural, Stil, fehlende Wörter und Wortstellung [@bailey2015]. Für deutschsprachige Schreibende kommen typische Muster hinzu: das Present Perfect bei Zeiträumen bis heute („since 2015 … have developed“), fehlende Artikel, die deutsche Verbstellung und „falsche Freunde“ wie *actual* (bedeutet „tatsächlich“, nicht „aktuell“) oder *eventually* („schließlich“, nicht „eventuell“).
+
+Wissenschaftliches Englisch ist stärker standardisiert als Alltagssprache und hat feste Wortverbindungen (Kollokationen: *conduct an experiment*, *draw a conclusion*). Am besten lernen Sie sie, indem Sie viele gute Papers Ihres Fachs lesen und Formulierungen sammeln. Zweisprachige Beispielsätze in Wörterbüchern wie Linguee zeigen, wie ein Ausdruck im Kontext verwendet wird; Rechtschreib- und Grammatikprüfungen helfen bei den mechanischen Fehlern – zu KI-Werkzeugen mehr in Abschnitt 3.4.
+
+**Zur Selbstkontrolle**
+
+1. Warum heißt es „since 2015 … have developed“ und nicht „developed“?
+2. Wie lernen Sie die typischen Kollokationen Ihres Fachs?
+
+**Weiterlernen**
+
+- 🌐 [Linguee](https://www.linguee.de/) – zweisprachige Beispielsätze aus echten Texten
+:::
+
+## 3.3 Abbildungen, Zitieren, Plagiat {#sec-abbzit .unterkapitel}
+
+Was andere sehen – und wem was gehört
+
+## Abbildungen und Tabellen {#sec-abbildungen}
+
+```{python}
+#| fig-align: center
+diagramm_vorher_nachher(L, figsize=(11, 3.6))
+```
+
+Für sich verständlich · so wenige wie nötig · keine Daten doppelt · **Vektorgrafik** (PDF, SVG, TikZ)
+
+::: {.quelle}
+Beispielwerte
+:::
+
+::: {.vertiefung}
+Abbildungen und Tabellen sind das Fundament Ihrer Geschichte: Herausgeberinnen, Gutachter und Leser schauen oft zuerst – und manchmal nur – auf Titel, Abstract und Abbildungen. Jede Abbildung muss deshalb für sich verständlich sein: aussagekräftige Bildunterschrift, beschriftete Achsen mit Einheiten, lesbare Schrift. Verwenden Sie so wenige Abbildungen wie nötig und zeigen Sie dieselben Daten nicht zugleich als Abbildung und Tabelle [@sainani].
+
+Das Beispiel zeigt dieselben Beispielwerte zweimal. Links: knallige Farben ohne Bedeutung, Schraffur, dichtes Gitter, eine Achse, die bei 0,75 beginnt und kleine Unterschiede riesig erscheinen lässt, keine Achsenbeschriftung, eine überflüssige Legende. Rechts: Achse ab null, Einheit, Werte an den Balken, Farbe nur zur Hervorhebung des eigenen Ansatzes. Binden Sie Grafiken als Vektorgrafik ein (PDF oder SVG) oder erzeugen Sie sie direkt in LaTeX mit TikZ – dann bleiben sie in jeder Vergrößerung scharf.
+
+**Zur Selbstkontrolle**
+
+1. Nennen Sie vier Schwächen der linken Abbildung.
+2. Wann ist eine Tabelle besser als eine Abbildung?
+:::
+
+## Zitieren und Plagiat {#sec-plagiat}
+
+- **Zitieren**, wann immer Sie Gedanken, Daten, Abbildungen anderer nutzen
+- **Paraphrasieren** heißt: verstehen und **mit eigenen Worten** neu formulieren
+- Wörtliche Übernahmen **kennzeichnen**
+- **Selbstplagiat**: eigene veröffentlichte Texte/Daten nicht als neu ausgeben
+- **Mehrfacheinreichung** ist unzulässig
+- Plagiat ist **wissenschaftliches Fehlverhalten**
+
+::: {.vertiefung}
+Plagiat bedeutet, fremde Texte, Ideen, Daten oder Abbildungen als eigene auszugeben. Dazu zählt nicht nur das Kopieren ganzer Absätze, sondern auch das leichte Umformulieren oder Umstellen fremder Sätze ohne Quellenangabe. Echtes Paraphrasieren gelingt nur, wenn Sie den Inhalt verstanden haben: Schreiben Sie aus dem Gedächtnis, ziehen Sie eigene Schlüsse und übernehmen Sie nicht die Satzstruktur des Originals [@sainani]. Auch dann geben Sie die Quelle an.
+
+**Selbstplagiat** liegt vor, wenn Sie eigene, bereits veröffentlichte Texte oder Daten ohne Hinweis wiederverwenden oder dieselbe Arbeit bei mehreren Stellen einreichen; Verlage wie IEEE verlangen, frühere ähnliche Veröffentlichungen offenzulegen [@ieee2025ai]. Verlage prüfen Einreichungen routinemäßig mit Software auf Textübereinstimmungen. Plagiate gelten als wissenschaftliches Fehlverhalten und können zur Ablehnung, zum Zurückziehen eines Artikels oder zur Aberkennung eines Abschlusses führen.
+
+**Zur Selbstkontrolle**
+
+1. Warum ist leichtes Umformulieren ohne Quellenangabe trotzdem Plagiat?
+2. Was ist Selbstplagiat, und wie vermeiden Sie es?
+
+**Weiterlernen**
+
+- 🌐 [Kodex „Leitlinien zur Sicherung guter wissenschaftlicher Praxis“ (DFG)](https://wissenschaftliche-integritaet.de/) – verbindlicher Rahmen in Deutschland
+:::
+
+## 3.4 Schreiben mit KI {#sec-kischreiben .unterkapitel}
+
+Werkzeug für Sprache und Feedback – nicht für Gedanken
+
+## Wofür KI beim Schreiben taugt {#sec-kinutzen}
+
+- **Sprachpolitur** eigener Texte: Grammatik, Stil, Kürze
+- **Feedback** wie von einem kritischen Leser: Wo ist die Lücke unklar?
+- **Übersetzen** eigener Entwürfe – danach selbst prüfen
+- **LaTeX, Tabellen, Abbildungscode** schneller erstellen
+- **Gegenlesen** auf Konsistenz von Begriffen und Abkürzungen
+
+::: {.vertiefung}
+Sprachmodelle sind starke Werkzeuge für die Überarbeitung: Sie korrigieren Grammatik und Rechtschreibung, schlagen kürzere Formulierungen vor und helfen besonders Nicht-Muttersprachlern, flüssiges wissenschaftliches Englisch zu schreiben. Noch nützlicher ist oft das **Feedback**: Lassen Sie ein Modell Ihre Einleitung lesen wie ein kritischer Gutachter – ist die Lücke klar, passen die Beiträge zu den Ergebnissen, wo verliert der Text den Leser? Solche Hinweise ersetzen kein menschliches Feedback, liefern aber schnell eine erste Runde.
+
+Gute Aufträge sind eng und überprüfbar, etwa: „Verbessere Grammatik und Klarheit dieses Absatzes, ändere keine fachlichen Aussagen und liste jede Änderung auf.“ Oder: „Lies diese Einleitung als Gutachter und nenne die drei größten Unklarheiten, ohne den Text umzuschreiben.“ Für LaTeX, Tabellen und Plot-Code sparen Werkzeuge viel Zeit. Beachten Sie bei allem die Regeln aus Kapitel 1: Reine Sprachkorrektur muss meist nicht angegeben werden, KI-erzeugte Inhalte schon.
+
+**Zur Selbstkontrolle**
+
+1. Formulieren Sie einen engen Auftrag, mit dem ein Modell Ihren Abstract sprachlich verbessert.
+2. Warum ist Feedback oft nützlicher als das Umschreiben durch KI?
+:::
+
+## Grenzen und Pflichten {#sec-kigrenzen}
+
+- **Inhalt ist Ihrer**: Fragestellung, Argument, Ergebnisse, Bewertung
+- KI **erfindet** Fakten und Quellen – alles prüfen
+- **Offenlegen** nach den Regeln des Zielorts bzw. der Prüfungsordnung
+- **KI-Detektoren** sind unzuverlässig [@weberwulff2023] – Ehrlichkeit statt Tarnung
+- Generischer **KI-Stil** fällt auf und schwächt den Text [@liang2024]
+
+::: {.vertiefung}
+Die Grenze verläuft dort, wo KI die eigentliche wissenschaftliche Leistung übernimmt: die Fragestellung, das Argument, die Auswahl und Bewertung der Literatur, die Interpretation der Ergebnisse. Diese Leistung wird in Seminar- und Abschlussarbeiten geprüft, und für sie tragen Sie die Verantwortung. Sprachmodelle erfinden zudem Fakten und Quellen und können subtile fachliche Fehler einbauen – deshalb prüfen Sie jeden übernommenen Satz. Wie der Einsatz offenzulegen ist, regeln für Publikationen die Richtlinien des Zielorts (Kapitel 1) und für Prüfungsleistungen Ihre Prüfungsordnung bzw. die Eigenständigkeitserklärung Ihrer Hochschule.
+
+Versuchen Sie nicht, KI-Nutzung zu verschleiern. Detektoren für KI-Text sind nachweislich weder genau noch zuverlässig [@weberwulff2023] – entscheidend ist ohnehin nicht die Erkennung, sondern Ihre Ehrlichkeit. Ein inhaltliches Argument kommt hinzu: Liang et al. fanden in Gutachten großer KI-Konferenzen nach 2023 einen sprunghaften Anstieg typischer Modell-Adjektive wie *commendable* oder *meticulous* [@liang2024]. Solcher generischer Stil macht Texte austauschbar. Ihr Paper gewinnt, wenn es präzise sagt, was Sie gezeigt haben.
+
+**Zur Selbstkontrolle**
+
+1. Welche Teile eines Papers sollten Sie nicht an KI abgeben, und warum?
+2. Warum ist es sinnlos, KI-Nutzung vor Detektoren verbergen zu wollen?
+
+**Weiterlernen**
+
+- 📖 [Weber-Wulff et al. (2023): Testing of detection tools for AI-generated text](https://doi.org/10.1007/s40979-023-00146-z) – frei
+:::
+
+## Kapitel 3 auf einen Blick
+
+- **IMRaD** als Sanduhr; Abbildungen zuerst, **Abstract zuletzt**
+- **Abstract** = Kontext · Lücke · Ansatz · Ergebnis · Bedeutung
+- **Klar** schreiben: kürzen, aktiv, starke Verben; ein Absatz – eine Aussage
+- **Zitieren** statt plagiieren; Abbildungen für sich verständlich
+- **KI** für Sprache und Feedback – Inhalt, Prüfung und Offenlegung bleiben bei Ihnen
+
+::: {.vertiefung}
+**Zur Selbstkontrolle** – können Sie …
+
+1. die Abschnitte eines Papers und ihre Kernfragen nennen?
+2. einen Abstract nach den fünf Bausteinen prüfen?
+3. einen umständlichen Satz nach den Regeln von Sainani kürzen?
+4. erklären, wofür Sie KI beim Schreiben einsetzen dürfen und wo die Grenze liegt?
+:::
+
+## Quellen {.quellen .scrollable}
+
+::: {#refs}
+:::

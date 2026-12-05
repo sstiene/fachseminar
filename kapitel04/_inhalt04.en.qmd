@@ -1,0 +1,403 @@
+```{python}
+from fsfig import *
+L = 'en'
+```
+
+## Learning objectives
+
+::: {.lernziele .zweispaltig}
+In this chapter you will learn:
+
+- [<span class="nr">4.1</span>How peer review works](#sec-review)
+- [<span class="nr">4.2</span>Writing a review](#sec-gutachten)
+- [<span class="nr">4.3</span>Responding to reviews](#sec-rebuttal)
+- [<span class="nr">4.4</span>AI in peer review](#sec-kireview)
+:::
+
+## 4.1 How peer review works {#sec-review .unterkapitel}
+
+Roles, forms, limits
+
+## Process and roles {#sec-ablauf}
+
+```{python}
+#| fig-align: center
+review_zeitplan(L, figsize=(11, 2.9))
+```
+
+- **Programme committee** or editor: selects reviewers, decides
+- **Area chair** / meta-reviewer: summarises, moderates discussion
+- **Reviewers**: assess independently, with a **score** and **confidence**
+
+::: {.vertiefung}
+At a conference, each paper is assigned to several reviewers after the submission deadline – often after they have indicated which papers they would like to review (bidding). They have a few weeks for their review, which besides the text usually contains a **score** (for example from −3 to +3 or from "strong reject" to "strong accept") and a **confidence**: how well does the person know the topic? Many conferences have a short rebuttal phase in which the authors respond to the reviews, after which the programme committee discusses.
+
+Larger conferences also use **area chairs**, who summarise the reviews of a paper, resolve contradictions and give a recommendation (meta-review). At journals the editor takes on this role; several rounds of revision are common there. The timeline shown is schematic but typical of large computer science conferences.
+
+**Self-check**
+
+1. What is the purpose of stating your confidence in a review?
+2. What is the task of an area chair?
+:::
+
+## Forms of peer review {#sec-formen}
+
+| Form | Who knows whom? | Advantage | Disadvantage |
+|---|---|---|---|
+| Single-blind | authors do not know reviewers | widespread, simple | bias towards authors possible |
+| Double-blind | mutually anonymous | less bias | anonymity often hard to maintain |
+| Open | names and/or reviews public | transparency, accountability | reviewers may be more reserved |
+| Post-publication | comments after publication | ongoing scrutiny | unsystematic |
+
+: {.striped}
+
+::: {.vertiefung}
+In **single-blind** review, reviewers know the authors' names but not vice versa – common at many journals. In **double-blind** review, both sides are anonymous; this is meant to reduce bias towards well-known or unknown groups and is standard at many computer science conferences. For you as an author this means: no names, no acknowledgments with grant numbers and no first-person self-citations in the submission.
+
+In **open** peer review, names and/or reviews are published – on OpenReview, for example, ICLR reviews are publicly visible. This creates transparency and makes reviewers accountable for their tone, but can lead to criticism being phrased more cautiously. **Post-publication review** refers to comments and discussions after publication, for example in forums or journal comment sections [@sainani].
+
+**Self-check**
+
+1. What do you need to consider for a double-blind submission?
+2. Name one advantage and one disadvantage of open peer review.
+:::
+
+## How reliable is peer review? {#sec-verlaesslich}
+
+:::: {.columns}
+::: {.column width="50%"}
+```{python}
+#| fig-align: center
+neurips_konsistenz(L, figsize=(6.4, 3.6))
+```
+:::
+::: {.column width="50%"}
+NeurIPS 2014: 10% of papers reviewed by **two independent committees**
+
+- good at identifying **poor papers**
+- poor at identifying **the best ones**
+- about **50%** of score variation subjective [@cortes2021]
+:::
+::::
+
+::: {.quelle}
+Values after @pineau2020 and @cortes2021
+:::
+
+::: {.vertiefung}
+At the NeurIPS 2014 conference, ten percent of submissions were randomly selected and reviewed by two independent programme committees. The committees disagreed on 25.9 percent of these papers; more than half (57 percent) of the list of accepted papers would have turned out differently in a rerun [@pineau2020]. In their follow-up study, Cortes and Lawrence concluded that about half of the variation in reviewer scores was subjective, and that the process was good at weeding out poor papers but poor at identifying the best ones [@cortes2021].
+
+What does this mean for you? A rejection is not a final verdict on the quality of your work – revising and submitting elsewhere is normal. At the same time, the experiment shows how important careful, well-reasoned reviews are: the more clearly a review argues, the better the committee can resolve contradictions.
+
+**Self-check**
+
+1. How was the 2014 NeurIPS experiment set up, and what did it find?
+2. Which two conclusions do you draw from it as an author and as a reviewer?
+
+**Further learning**
+
+- 📖 [Cortes & Lawrence (2021): Inconsistency in Conference Peer Review](https://arxiv.org/abs/2109.09774) – open access
+:::
+
+## 4.2 Writing a review {#sec-gutachten .unterkapitel}
+
+Attitude, reading passes, structure
+
+## The right attitude {#sec-haltung}
+
+**Objective · constructive · precise · polite · honest**
+
+| instead of | better |
+|---|---|
+| "Table 5 is completely irrelevant and reveals a lack of statistical understanding." | "Table 5 contains information not needed for the argument; also, the correlation coefficient may not be appropriate here. Please check." |
+| "The paper is poorly written." | "The presentation could be improved; for example, in section 3 it is unclear …" |
+
+: {.striped}
+
+Criticise the **work**, not the authors.
+
+::: {.quelle}
+Examples freely after @sainani
+:::
+
+::: {.vertiefung}
+A good review is objective, constructive, precise, polite and honest. Sainani offers a helpful thought: imagine that at the other end sits a doctoral student who did all the work and whose confidence and career depend on your critique – tone matters [@sainani]. Criticise the work, not the people. Avoid generalisations and point to specific places. Phrase things positively where possible and do not lecture.
+
+Honest also means naming weaknesses clearly. A friendly review that conceals serious flaws helps neither the authors nor the committee. Bourne and Korngreen also recommend accepting only papers you can judge competently, disclosing conflicts of interest and meeting deadlines [@bourne2006].
+
+**Self-check**
+
+1. Rephrase "The experiments are insufficient." constructively and concretely.
+2. Why is a review that is too friendly also a bad review?
+
+**Further learning**
+
+- 📖 [Bourne & Korngreen (2006): Ten Simple Rules for Reviewers](https://doi.org/10.1371/journal.pcbi.0020110) – open access
+:::
+
+## First reading pass: the big picture {#sec-erster}
+
+- What is the **research question**? Relevant and interesting?
+- How **novel** is the contribution compared with the literature?
+- Do the **conclusions** follow from the evidence?
+- Are there **major flaws**? In AI, for example:
+  - missing or weak **baselines**
+  - **data leakage** between training and test data
+  - no **ablation**, no variance over several runs
+  - claims **bigger than the evidence**
+
+::: {.vertiefung}
+First read the paper as a whole, similar to the second pass from chapter 2. Guiding questions are: which question does the work address, and is it relevant? How original is the contribution compared with the published literature? Is the paper clearly written? Do the conclusions follow from the evidence shown? Does the work contradict the current consensus – and if so, is the evidence strong enough [@wiley_review]?
+
+Above all, look for **major flaws** that endanger the core claim. Typical in AI papers are: missing or unfairly tuned baselines, overlap between training and test data, missing ablation studies (which part of the method causes the improvement?), results from a single run without variance, and claims that go beyond what is shown. After the first pass, note two paragraphs: a summary with the research question and the strengths, and an assessment of the contributions with the biggest flaws.
+
+**Self-check**
+
+1. Name four typical major flaws in AI papers.
+2. Which two paragraphs do you write after the first pass?
+:::
+
+## Second reading pass: details {#sec-zweiter}
+
+Only needed if the paper is **not a clear reject**
+
+- Does the **title** reflect the content?
+- Does the **abstract** summarise the work accessibly?
+- Does every **section** fulfil its purpose (chapter 3)?
+- Are **figures and tables** correct, necessary and labelled?
+- Are **numbers, units** and **references** right?
+- Is the **length** appropriate, are the key messages clear?
+
+::: {.vertiefung}
+If the paper is not a clear reject, a second, more detailed pass follows. Now you check whether each section does its job – exactly the criteria from chapter 3: does the title reflect the topic, is the abstract self-contained, does the introduction name the gap, is the method repeatable, do the results separate measurement from interpretation? You check figures and tables, numbers and units, and the references: is important work missing, are citations one-sided or excessive?
+
+Note your observations directly with page number, section or line number. That way the authors can find every point quickly – and you keep track yourself when writing up the review.
+
+**Self-check**
+
+1. When can you skip the second pass?
+2. Why should you note comments with page or line numbers?
+:::
+
+## Structure of a review {#sec-aufbau-gutachten}
+
+:::: {.columns}
+::: {.column width="50%"}
+**1 · Summary**
+
+- what is it about, what is the contribution?
+- position in the literature
+- **strengths** first, then main criticism
+
+**2 · Major issues**
+
+- serious flaws and their consequences
+- missing work, ethics
+- what **exactly** needs to change
+:::
+::: {.column width="50%"}
+**3 · Minor issues**
+
+- ambiguities, numbers, units
+- figures, references, language
+
+**4 · Recommendation + confidence**
+
+- accept / minor / major / reject
+- confidential notes to the committee separately
+:::
+::::
+
+::: {.vertiefung}
+The conference system often prescribes a structure; if not, this one works well. In the **summary** you show that you have understood the paper: what is it about, what are the results, how does the work fit into the literature, is it novel or mainly confirmatory? Start with the strengths – authors are more likely to read a review to the end if it acknowledges what works – but do not overdo it if you recommend rejection.
+
+**Major issues** list the serious flaws with their impact on the core claim, missing important work, presentation problems that hinder assessment and possible ethical issues. Say as precisely as possible what the authors would need to change. **Minor issues** concern ambiguous phrasing, numerical and unit errors, figures and references. Finally, give your recommendation and confidence; concerns only the committee should see (such as a suspected duplicate submission) belong in the confidential comments [@wiley_review].
+
+**Self-check**
+
+1. Why does the summary start with the strengths?
+2. What belongs in the confidential comments to the committee?
+:::
+
+## Interactive: in the programme committee {#sec-komitee}
+
+::: {.nl-aufgabe}
+**Task:** Change the scores, confidences and acceptance threshold. When does a borderline case become an accept? What should the committee do when the reviews strongly contradict each other?
+:::
+
+::: {.nn-widget data-widget="komitee"}
+:::
+
+::: {.vertiefung}
+The widget condenses three reviews into a confidence-weighted mean and compares it with an acceptance threshold. This is deliberately simplified: real committees do not just calculate, they read the reasoning, discuss and weight well-founded criticism more than mere numbers. Still, the game shows two important effects: a single very confident, strongly negative review can block acceptance, and widely diverging scores call for a discussion.
+
+For you as a reviewer this means: your score alone convinces nobody – your reasoning does. And as an author you see why a good response letter can tip the balance, especially in borderline cases (section 4.3). In the seminar you review your fellow students' papers in exactly this way.
+
+**Self-check**
+
+1. Why does the committee give more weight to reviews with high confidence?
+2. What should happen if one review gives +3 and another −2?
+:::
+
+## 4.3 Responding to reviews {#sec-rebuttal .unterkapitel}
+
+Revise and convince
+
+## Condensing reviews – in five steps {#sec-verdichten}
+
+1. Read the reviews **with an open mind**
+2. Gain **distance** – at least a few hours
+3. **Reread** your paper in the light of the reviews
+4. Point by point: **agree or disagree with reasons**
+5. **Improve** the paper and write the **response letter**
+
+You do not have to implement everything – but justify **every** refusal.
+
+::: {.vertiefung}
+Reading criticism of your own paper is unpleasant – even for experienced researchers. First read the reviews with an open mind, without answering straight away, and then let a few hours pass. With some distance, reread your paper and ask yourself for each point: is the reviewer right? Did they misunderstand something – and if so, why? Misunderstandings often indicate that the text is unclear at that point.
+
+You do not have to follow every recommendation – it is your paper, defend it confidently. But you must take every recommendation seriously and explain why you do not implement something. From the programme committee's point of view, what counts in the end is whether the major criticisms have been convincingly addressed.
+
+**Self-check**
+
+1. Why is a reviewer's misunderstanding often a sign of a problem in the text?
+2. What do you do with a recommendation you do not want to implement?
+:::
+
+## The response letter {#sec-antwortbrief}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Structure**
+
+1. Thanks and **summary of changes**
+2. **every comment** quoted in full
+3. Response: what was changed, **where** (page, section)
+4. new text as a quotation
+:::
+::: {.column width="50%"}
+**Tone and attitude**
+
+- polite and respectful – **always**
+- respond to **all** points
+- evidence instead of assertions
+- make changes in the paper **easy to find**
+:::
+::::
+
+::: {.quelle}
+after @noble2017
+:::
+
+::: {.vertiefung}
+The response letter (rebuttal) is a separate document submitted together with the revised version. Noble recommends starting it with a short summary of the most important changes – new analyses, new experiments, points raised by several reviewers – followed by the complete reviews with your responses interleaved point by point [@noble2017]. Each response should state what you changed and where in the paper it can be found, ideally with the new text as a quotation.
+
+Stay polite and respectful in every response – even if you are convinced a reviewer is wrong; your goal is to convince, not to win. Respond to all points, including the small ones, and support disagreement with arguments, data or literature. At conferences with a short rebuttal phase, space is often limited: then focus on the points that determine the decision.
+
+**Self-check**
+
+1. What does a good response letter start with?
+2. How do you deal with a comment you think is wrong?
+
+**Further learning**
+
+- 📖 [Noble (2017): Ten simple rules for writing a response to reviewers](https://doi.org/10.1371/journal.pcbi.1005730) – open access
+:::
+
+## 4.4 AI in peer review {#sec-kireview .unterkapitel}
+
+Confidentiality first
+
+## What applies in reviewing {#sec-kiregeln-review}
+
+| | allowed | not allowed |
+|---|---|---|
+| **DFG** (proposals, 2026) | literature search, writing up own notes, language – with disclosure | generating substantial parts; content in storing/training services |
+| **IEEE** | – | processing content via public platforms |
+| **Elsevier** | – | uploading the manuscript; AI to assist the review |
+| **Springer Nature** | – | uploading the manuscript |
+| **NeurIPS 2025** | looking up concepts, checking own phrasing | sharing paper or code with an LLM |
+
+: {.striped}
+
+::: {.quelle}
+after @dfg2026begutachtung, @ieee2025ai, @elsevier2026ai, @springer2026ai, @neurips2025llm (as of Dec 2026)
+:::
+
+::: {.vertiefung}
+Stricter rules apply to reviewing than to your own writing because manuscripts and proposals are **confidential**. IEEE considers it a breach of confidentiality to process the content of a manuscript through a public platform to generate text for a review [@ieee2025ai]. Elsevier prohibits reviewers from uploading manuscripts or parts of them into AI tools and rules out AI assistance in reviewing [@elsevier2026ai]; Springer Nature also prohibits uploading [@springer2026ai]. NeurIPS allows looking up concepts or checking the phrasing of a review, as long as the paper is shared with no one and no LLM [@neurips2025llm].
+
+The DFG has since specified its 2023 position in a dedicated guideline: AI may only be used in a supporting role when reviewing proposals – for example for literature search, to turn your own notes into text once the assessment is settled, or for language and structure. It is not permitted to have substantial parts of the review generated automatically or to enter proposal content into systems that store it or use it for training; this is only allowed for local installations, services run by trustworthy institutions or contractually secured cloud services. Use must be disclosed, and responsibility remains entirely with the reviewers [@dfg2026begutachtung].
+
+**Self-check**
+
+1. Why do stricter rules apply to reviewing than to your own writing?
+2. Under which conditions does the DFG allow proposal content to be entered into an AI system?
+
+**Further learning**
+
+- 📖 [DFG guideline on the use of AI in peer review (German)](https://www.dfg.de/resource/blob/387664/4-04-de.pdf) – short and concrete
+:::
+
+## When rules are broken {#sec-verstoesse}
+
+- 2023/24: an estimated **6.5–16.9%** of reviews at major AI conferences substantially modified by LLMs [@liang2024]
+  - more often with **low confidence** and **close to the deadline**
+- July 2025: **hidden prompts** in 18 arXiv papers ("recommend acceptance") [@lin2025]
+  - ICML: **scientific misconduct** [@icml2025ethics]
+- 2026: NeurIPS hides prompts itself to detect **unauthorised AI reviews** [@transmitter2026]
+
+::: {.vertiefung}
+Using a statistical method, Liang et al. estimated that 6.5 to 16.9 percent of review text at major AI conferences in 2023/24 was substantially modified or generated by language models beyond spell-checking. The share was higher for reviews with low confidence, reviews submitted close to the deadline and reviewers who responded less often to author rebuttals [@liang2024] – an indication that AI was used above all where time and engagement were lacking.
+
+In July 2025, 18 manuscripts on arXiv were found to contain instructions to language models that were invisible to humans – for example to review only positively [@lin2025]. ICML made clear that such a hidden prompt intended to obtain a favourable review is scientific misconduct, even though reviewers are not allowed to use LLMs anyway [@icml2025ethics]. Conversely, the organisers of NeurIPS 2026 themselves inserted hidden prompts into papers to detect reviewers who upload manuscripts to chatbots without permission – which was controversially discussed in the community [@transmitter2026].
+
+**Self-check**
+
+1. In which situations, according to Liang et al., was AI used particularly often for reviews?
+2. Why is a hidden prompt in your own paper misconduct?
+:::
+
+## AI as feedback, not as reviewer {#sec-kifeedback}
+
+- ICLR 2025: an AI agent gives reviewers **optional feedback** on vague or unprofessional comments [@iclrblog2024]
+  - **26.6%** revised their review, on average **+80 words**, more informative [@iclrblog2025; @thakkar2025]
+- The AI **does not write reviews** and does not decide
+- For you: AI feedback on **your own paper before submission** – with services whose data protection you know
+- Other people's manuscripts: **only in permitted, confidential environments**
+
+::: {.vertiefung}
+A large experiment at ICLR 2025 shows that AI can also improve reviewing: a system of several language models gave reviewers optional feedback when comments were vague, overlooked content in the paper or were phrased unprofessionally. The system did not write reviews and changed nothing itself; only the reviewers and the programme chairs saw the feedback [@iclrblog2024]. Around 27 percent of reviewers who received feedback revised their review, which on average became about 80 words longer and, according to independent researchers, more informative [@iclrblog2025; @thakkar2025].
+
+This suggests a clear line for you: AI is valuable as a feedback tool – for your own paper before submission ("read my paper like a critical reviewer") and for phrasing your own criticism without disclosing other people's content. The judgement on other people's work remains your task. Other people's manuscripts belong only in environments the organiser explicitly allows – in the seminar we will clarify which ones these are.
+
+**Self-check**
+
+1. What did the feedback agent at ICLR 2025 do, and what did it explicitly not do?
+2. How can you use AI feedback on your own paper in line with the rules?
+
+**Further learning**
+
+- 🌐 [ICLR blog: Leveraging LLM feedback to enhance review quality](https://blog.iclr.cc/2025/04/15/leveraging-llm-feedback-to-enhance-review-quality/)
+:::
+
+## Chapter 4 at a glance
+
+- Peer review: **roles**, score + confidence, single-/double-blind/open – **not infallible**
+- Reviews: **objective, constructive, precise, polite, honest**; summary · major · minor · recommendation
+- Response letter: **every point**, changes **easy to find**, refusals **justified**
+- **AI**: other people's manuscripts are **confidential**; AI as feedback yes, as reviewer no
+
+::: {.vertiefung}
+**Self-check** – can you …
+
+1. describe the process and roles of conference reviewing?
+2. write a review with summary, major and minor issues?
+3. structure a response letter following Noble's rules?
+4. explain why you must not upload someone else's manuscript to a public chatbot?
+:::
+
+## References {.quellen .scrollable}
+
+::: {#refs}
+:::

@@ -1,0 +1,421 @@
+```{python}
+from fsfig import *
+L = 'en'
+```
+
+## Learning objectives
+
+::: {.lernziele .zweispaltig}
+In this chapter you will learn:
+
+- [<span class="nr">2.1</span>From question to search strategy](#sec-frage)
+- [<span class="nr">2.2</span>Searching and snowballing](#sec-suchen)
+- [<span class="nr">2.3</span>Reading, assessing, managing](#sec-lesen)
+- [<span class="nr">2.4</span>AI-assisted literature search](#sec-kirecherche)
+:::
+
+## 2.1 From question to search strategy {#sec-frage .unterkapitel}
+
+Think first, then search
+
+## Why search the literature? {#sec-warum}
+
+- get to know the **state of knowledge**
+- avoid repeating what **others have already done**
+- find **gaps** and open problems
+- justify your **method** and theoretical framework
+- show how your own work **fits in** and what it adds
+
+::: {.vertiefung}
+Literature search is the systematic approach to finding the literature relevant to a research question. It stands at the beginning of every project – and accompanies it to the end. You get to know the current state of knowledge, make sure your idea has not long been published, and discover open problems your work can address. At the same time, the literature provides methods, datasets and evaluation criteria that you adopt or deliberately choose differently.
+
+In the finished paper, the related work section shows your readers how your work relates to existing research and what new insight it provides. Reviewers scrutinise exactly this section: if important work is missing, the whole paper appears less credible.
+
+**Self-check**
+
+1. Name three reasons why a literature search comes at the start of a project.
+2. Why do reviewers pay particular attention to the related work section?
+:::
+
+## Research question and keywords {#sec-frage-kw}
+
+:::: {.columns}
+::: {.column width="52%"}
+1. **Narrow the topic**: subject, context, aim
+2. **Aim in one sentence**: "The aim of this paper is …"
+3. Choose **4–6 keywords**
+4. Collect **synonyms and broader terms**
+5. **Refine** regularly
+:::
+::: {.column width="48%"}
+**Example (exercise from the seminar)**
+
+Which recent agricultural work builds on *Probabilistic Robotics* by S. Thrun?
+
+→ *probabilistic localization*, *agricultural robot*, *particle filter*, *field robot*, *SLAM*
+:::
+::::
+
+::: {.vertiefung}
+A good search starts with a clear question. Narrow down the topic: what is it about (subject), where (application context) and with what aim (overview, comparison, gap)? Write down the aim in one sentence and choose four to six keywords. Well-formulated aims are concrete and verifiable – following the SMART criteria (specific, measurable, achievable, relevant, time-bound).
+
+For each keyword collect synonyms, technical terms and broader terms – researchers from different communities often name the same thing differently ("field robot", "agricultural robot", "autonomous tractor"). Expect to refine your question after the first findings; that is not a mistake but part of the process. In the example, a classic textbook of robotics provides the starting point, and the question targets more recent work that builds on it – a typical task for forward search (section 2.2).
+
+**Self-check**
+
+1. Formulate the aim and keywords for your seminar topic.
+2. Why do you need synonyms for every keyword?
+:::
+
+## Building search queries {#sec-boolesch}
+
+| Operator | Effect | Example |
+|---|---|---|
+| `AND` | both terms | `weed AND detection` |
+| `OR` | at least one (synonyms) | `"field robot" OR "agricultural robot"` |
+| `NOT` | exclude | `localization NOT indoor` |
+| `"…"` | exact phrase | `"particle filter"` |
+| `*` | word stem | `robot*` → robot, robots, robotic |
+
+: {.striped}
+
+Keep a **search log**: database, date, query, hits, selection.
+
+::: {.vertiefung}
+Databases understand Boolean operators: `AND` narrows the search, `OR` broadens it with synonyms, `NOT` excludes terms. Quotation marks force an exact phrase, the asterisk searches for word stems. A typical query combines synonym groups with `AND`: `("field robot" OR "agricultural robot") AND ("particle filter" OR "Monte Carlo localization")`. Many databases also let you search only in title and abstract or filter by year, document type and field. The exact syntax differs between databases – the help page is worth a look.
+
+Keep a **search log** from the start: in which database did you search when, with which query, how many hits were there and which did you select? This makes your search reproducible, avoids duplicate work and is mandatory for systematic reviews. If you use AI tools, they belong in the log too (section 2.4).
+
+**Self-check**
+
+1. Build a query with two synonym groups for your topic.
+2. What information belongs in a search log?
+:::
+
+## 2.2 Searching and snowballing {#sec-suchen .unterkapitel}
+
+Databases and the literature graph
+
+## Where to search? {#sec-wo}
+
+| Source | Strength | Note |
+|---|---|---|
+| **Google Scholar** | very broad, also finds grey literature | selection not transparent |
+| **Semantic Scholar** | free, citation graph, AI summaries | gaps for some publishers |
+| **IEEE Xplore**, **ACM DL** | core sources for engineering and CS | full text via university access |
+| **Scopus**, **Web of Science** | curated, good filters | licence via the library |
+| **dblp** | complete computer science bibliography | metadata only |
+| **arXiv** | latest preprints | not peer-reviewed |
+
+: {.striped}
+
+::: {.vertiefung}
+No database is complete, so combine several. **Google Scholar** is the broadest entry point and also finds theses and technical reports, but does not disclose how it selects and ranks hits. **Semantic Scholar** is free, shows citation relationships and offers AI-generated one-line summaries. **IEEE Xplore** and the **ACM Digital Library** are central for engineering and computer science; you usually get full texts through your university's access (on the campus network or via VPN). **Scopus** and **Web of Science** are curated, licensed databases with good filters and citation analyses.
+
+For computer science, **dblp** is particularly useful: a carefully maintained bibliography of computer science publications, ideal for finding all papers of an author or a conference and for getting clean BibTeX entries. **arXiv** delivers the latest work, often months before the peer-reviewed version – with the caveat from chapter 1.
+
+**Self-check**
+
+1. Why should you use at least two different databases?
+2. What is dblp particularly suited for?
+
+**Further learning**
+
+- 🌐 [dblp](https://dblp.org/) – computer science bibliography with BibTeX export
+- 🌐 [Semantic Scholar](https://www.semanticscholar.org/) – free search engine with citation graph
+:::
+
+## Literature is a graph {#sec-graph}
+
+```{python}
+#| fig-align: center
+schneeball(L, figsize=(10, 4.2))
+```
+
+Snowballing: **backward** via references, **forward** via citations [@wohlin2014]
+
+::: {.vertiefung}
+Papers cite older papers – together they form a directed graph. **Snowballing** uses this structure: starting from one or more good seed papers, you search **backward** through their reference lists (older foundations) and **forward** through the papers that cite the seed (newer developments). You repeat the step with the newly found relevant papers until no new relevant work turns up. Wohlin formulated guidelines for this and showed that snowballing as a first search strategy can be a good alternative to pure database searches [@wohlin2014].
+
+Tools such as Connected Papers, Litmaps, Inciteful or ResearchRabbit visualise this graph and suggest related work; forward search is offered by Google Scholar ("Cited by") and Semantic Scholar. Watson and Webster explicitly describe the literature as a graph of concepts and papers and recommend structuring reviews along it [@watson2020].
+
+**Self-check**
+
+1. What do you find with backward search, and what with forward search?
+2. When can you stop snowballing?
+
+**Further learning**
+
+- 🌐 [Connected Papers](https://www.connectedpapers.com/) – graph of similar work for a seed paper
+- 🌐 [Litmaps](https://www.litmaps.com/) – citation maps over time
+- 🌐 [Inciteful](https://inciteful.xyz/) – free citation graph with ranking
+:::
+
+## Interactive: searching in a balanced way {#sec-litgraph}
+
+::: {.nl-aufgabe}
+**Task:** Start at the highlighted paper. Expand the search backward and forward until all three topic strands are covered. When is the graph alone not enough?
+:::
+
+::: {.nn-widget data-widget="litgraph"}
+:::
+
+::: {.vertiefung}
+The graph contains 18 fictitious papers from three topic strands. If you only move on from the seed paper on field robot navigation, you quickly find many papers from that strand and some foundational work on localisation – but the strand on deep learning perception stays invisible for a long time because it is barely connected to the others. This is a typical mistake: an **unbalanced search** that covers only part of the relevant graph.
+
+The remedy is an additional **keyword search** on the missing aspect or a **second seed paper** from another community. In your own search, make sure that your sources cover all sub-aspects of your question, take different groups and methods into account and include both foundations and recent work.
+
+**Self-check**
+
+1. Why does a topic strand remain undiscovered with pure snowballing?
+2. Which two measures balance an unbalanced search?
+:::
+
+## Narrative or systematic? {#sec-systematisch}
+
+:::: {.columns}
+::: {.column width="45%"}
+- **Narrative review**: selection based on expertise, fast, open to challenge
+- **Systematic review**: predefined search, inclusion and exclusion criteria, documented selection [@page2021]
+- In the seminar: **documented search** with clear criteria
+:::
+::: {.column width="55%"}
+```{python}
+#| fig-align: center
+prisma_fluss(L, figsize=(7.2, 3.4))
+```
+:::
+::::
+
+::: {.quelle}
+Flow diagram based on PRISMA 2020 [@page2021], example values
+:::
+
+::: {.vertiefung}
+A **narrative review** selects the literature based on the authors' experience. This is fast and can be very readable, but it is open to challenge: readers cannot see why certain papers are missing. A **systematic review** defines in advance which databases are searched with which queries and by which criteria papers are included or excluded; every selection step is documented. The PRISMA 2020 reporting standard describes what information this includes and contains a flow diagram showing the number of papers at each step [@page2021].
+
+For a seminar paper, a full systematic review is usually too much effort. A good middle way: document your search (databases, queries, date), formulate a few clear inclusion and exclusion criteria (such as period, application area, peer-reviewed work) and add snowballing. The numbers in the diagram are invented example values; but they realistically show that in the end only a small share of hits is really relevant.
+
+**Self-check**
+
+1. What distinguishes a systematic review from a narrative one?
+2. Which three pieces of information make your seminar search reproducible?
+
+**Further learning**
+
+- 📖 [Page et al. (2021): The PRISMA 2020 statement](https://doi.org/10.1136/bmj.n71) – open access
+:::
+
+## 2.3 Reading, assessing, managing {#sec-lesen .unterkapitel}
+
+Many papers in little time
+
+## Reading in three passes {#sec-dreipass}
+
+```{python}
+#| fig-align: center
+drei_durchgaenge(L, figsize=(11, 3.0))
+```
+
+After the 1st pass you can answer the **five Cs**: category, context, correctness, contributions, clarity [@keshav2007]
+
+::: {.vertiefung}
+Keshav recommends not working through a paper from start to finish, but reading it in up to three passes [@keshav2007]. The **first pass** takes five to ten minutes: carefully read the title, abstract and introduction, skim the headings, read the conclusions and glance over the references for work you know. Afterwards you should be able to answer the five Cs: what type of paper is it (category)? Which work does it build on (context)? Do the assumptions seem valid (correctness)? What are the contributions? Is it well written (clarity)?
+
+You will put many papers aside after the first pass, for good reasons. In the **second pass** (up to about an hour) you read more carefully, look critically at figures and tables, note key points and open questions and mark references you still need to read. You only need the **third pass** for work that is central to your topic or that you are reviewing: you virtually re-implement the work, challenge every assumption and consider how you would have done it yourself.
+
+**Self-check**
+
+1. What do you read in the first pass, and how long does it take?
+2. For which papers is the third pass worthwhile?
+
+**Further learning**
+
+- 📖 [Keshav (2007): How to Read a Paper](https://doi.org/10.1145/1273445.1273458) – two pages, essential reading
+:::
+
+## Many papers in little time {#sec-viele}
+
+:::: {.columns}
+::: {.column width="48%"}
+**Group method** (e.g. "18 papers in 90 minutes")
+
+1. Split the papers, everyone reads in a 1st pass
+2. Profile: question · method · result · relevance
+3. **Cluster** together on a board
+4. Identify gaps and focal points
+:::
+::: {.column width="52%"}
+**Concept matrix** [@webster2002]
+
+| Paper | Concept A | Concept B | Concept C |
+|---|---|---|---|
+| Müller 2019 | ✓ | | ✓ |
+| Chen 2021 | ✓ | ✓ | |
+| Rossi 2023 | | ✓ | ✓ |
+
+: {.striped}
+:::
+::::
+
+::: {.vertiefung}
+In the seminar you get into a new field in a short time. A group method has proven effective: the group splits a larger number of papers, everyone reads their papers in a first pass and fills in a short profile – research question, method, main result, relevance to their own topic. The group then arranges the profiles by topic on a (digital) board. In one session this produces a first overview and makes visible where there is a lot of work and where there are gaps.
+
+For the analysis, Webster and Watson recommend a **concept matrix**: rows are papers, columns are the central concepts of your topic, and you mark which paper addresses which concept [@webster2002]. The matrix helps you structure a review by concepts instead of authors ("approach A is pursued by …" rather than "Müller did …, Chen did …") and shows gaps directly as empty columns. The example rows are fictitious.
+
+**Self-check**
+
+1. Which four pieces of information belong in a paper profile?
+2. Why is a concept-centric structure better than an author-centric one?
+:::
+
+## Assessing sources {#sec-bewerten}
+
+- **Peer-reviewed?** Journal/conference or preprint, blog, company website
+- **Venue**: respected community or unknown publisher?
+- **Evidence**: reproducible method, comparison with the state of the art
+- **Reproducibility**: code and data available?
+- **Recency** and **citations** – read citations in context
+- **Retracted?** · **Conflicts of interest?**
+
+::: {.vertiefung}
+Not every source is equally reliable. First check whether the work is peer-reviewed and has appeared at a reputable venue (chapter 1). Then the content: is the method described so that it can be followed? Is it compared with the state of the art, and are the comparisons fair? Are code and data available? In AI in particular, results often depend heavily on details of the implementation and the data.
+
+Citation counts show attention, not automatically quality: a paper can also be cited often because others contradict it. Tools such as scite show whether a work is cited supportively or critically. Also check whether a work has been retracted – publishers mark this on the article page, and the Retraction Watch database collects such cases. Finally, watch out for conflicts of interest, for example when a manufacturer evaluates its own product.
+
+**Self-check**
+
+1. Why is a high citation count alone no proof of quality?
+2. Name three questions to ask about an AI paper with very good results.
+
+**Further learning**
+
+- 🌐 [scite](https://scite.ai/) – shows how work is cited (supporting/contrasting)
+- 🌐 [Retraction Watch](https://retractionwatch.com/) – reports and database on retracted work
+:::
+
+## Managing literature {#sec-verwalten}
+
+- Use a **reference manager** from the start: Zotero, JabRef, Citavi …
+- **BibTeX** for LaTeX/Overleaf – entries from dblp or via DOI
+- **Notes** and profiles directly with the entry
+- **Shared library** for the group
+- Consistent **citation keys**: `authorYearKeyword`
+
+::: {.vertiefung}
+After twenty papers at the latest, you lose track without a system. A reference manager such as Zotero (free), JabRef (free, BibTeX-native) or Citavi (often via a university licence) stores metadata, PDFs and notes and generates bibliographies in any citation style. For LaTeX and Overleaf you export a BibTeX file; you get clean entries from dblp or via the DOI instead of typing them by hand.
+
+Set up a shared library for your seminar group so everyone works from the same state, and write your profiles as a note directly on the entry. A consistent scheme for citation keys (such as `keshav2007reading`) makes writing easier. Spot-check imported entries – automatic metadata often contain errors in capitalisation, conference names or page numbers.
+
+**Self-check**
+
+1. Why should you not type BibTeX entries by hand?
+2. What are the advantages of a shared library for the group?
+
+**Further learning**
+
+- 🌐 [Zotero](https://www.zotero.org/) – free reference manager with browser extension
+- 🌐 [JabRef](https://www.jabref.org/) – free reference manager for BibTeX
+:::
+
+## 2.4 AI-assisted literature search {#sec-kirecherche .unterkapitel}
+
+Find faster – but check everything
+
+## AI tools for literature search {#sec-kitools}
+
+| Type | Examples | Good for |
+|---|---|---|
+| Semantic search, questions to the literature | Semantic Scholar, Elicit, Consensus | getting started without exact keywords |
+| Research agents ("deep research") | Undermind, research agents of the major chatbots | broad search, report as a starting point |
+| Citation context | scite | How is a work cited? |
+| Literature maps | ResearchRabbit, Connected Papers, Litmaps | exploring the graph |
+
+: {.striped}
+
+::: {.quelle}
+Tools and features change quickly – as of Dec 2026
+:::
+
+::: {.vertiefung}
+There are now specialised AI tools for literature search. **Semantic search services** such as Elicit or Consensus understand questions in natural language and find papers even if they use different terms from yours; they draw on large literature databases such as Semantic Scholar and OpenAlex and can summarise the key findings of several papers in tables. **Research agents** search iteratively – with keywords, semantic search and citations – and deliver a report with sources. **scite** shows the context in which a work is cited, and **literature map** tools visualise the citation graph.
+
+These tools are particularly useful for quickly mapping an unfamiliar field and for finding work that a keyword search misses. But they do not replace your own documented search: their data basis is incomplete, their selection is not transparent, and summaries can shorten or distort statements. The tool landscape also changes quickly – so state the tool, version or date in your paper.
+
+**Self-check**
+
+1. Where do semantic search services help more than a keyword search?
+2. Why do they not replace a documented database search?
+
+**Further learning**
+
+- 🌐 [Elicit](https://elicit.com/) – semantic search and extraction from papers
+- 🌐 [OpenAlex](https://openalex.org/) – open database of scholarly works
+:::
+
+## Beware: fabricated sources {#sec-halluzination}
+
+- Chatbots **fabricate references** that look real
+- Study of 636 references: **55%** (GPT-3.5) and **18%** (GPT-4) completely fabricated [@walters2023]
+- Newer models are better – **none is error-free**
+- You are responsible for **every reference** [@neurips2025llm]
+- **Open and read every source** via DOI, publisher or database
+
+::: {.vertiefung}
+General-purpose chatbots generate text that sounds plausible – including references with realistic author names, titles and journals that do not exist. Walters and Wilder had ChatGPT write short literature reviews on 42 topics and checked all 636 references: 55 percent of the GPT-3.5 references and 18 percent of the GPT-4 references were completely fabricated; many real references also contained errors [@walters2023]. Later studies show lower but, depending on model and field, still considerable error rates.
+
+The consequence is simple: never adopt a reference that you have not found and read yourself via DOI, publisher page or a database. Conference policies make clear that authors are responsible for all references [@neurips2025llm]; non-existent references can lead to immediate rejection. Specialised search tools that only point to real database entries reduce the risk, but there too you must check whether the paper really says what the summary claims.
+
+**Self-check**
+
+1. Which fabrication rates did Walters and Wilder find for GPT-3.5 and GPT-4?
+2. How do you check whether a suggested reference exists and fits?
+
+**Further learning**
+
+- 📖 [Walters & Wilder (2023)](https://doi.org/10.1038/s41598-023-41032-5) – study on fabricated references, open access
+:::
+
+## A sensible workflow {#sec-kiworkflow}
+
+1. **Getting started**: AI explains terms, suggests keywords and seed papers
+2. **Searching**: databases + snowballing; AI search as an **additional** source
+3. **Checking**: open every paper in the original, read the claim yourself
+4. **Organising**: fill in the concept matrix yourself – AI may make suggestions
+5. **Documenting**: tools, date and queries go into the search log
+
+::: {.haken}
+- Do not upload unpublished data or other people's manuscripts to services whose terms of use you do not know.
+:::
+
+::: {.vertiefung}
+AI tools are most useful as a complement to a classic, documented approach. To get into an unfamiliar field, a language model can explain technical terms, suggest synonyms for your queries and name important foundational work – which you then verify in a database. The actual search runs via databases and snowballing; AI search services provide additional candidates. You open every paper you use in the original.
+
+Note a less obvious bias: language models tend to suggest well-known, frequently cited work. New or niche papers, which might be particularly interesting for a gap, easily get lost. You should also do the organising and assessing yourself – because that is exactly how you learn the field. And finally: do not upload unpublished data or other people's manuscripts to services whose terms of use you do not know; universities often offer their own AI services with data protection commitments.
+
+**Self-check**
+
+1. In which steps of the workflow is AI helpful, and in which should you work yourself?
+2. What bias arises if you rely on a language model for selection?
+:::
+
+## Chapter 2 at a glance
+
+- First **question and keywords**, then **Boolean search** with a search log
+- **Several databases** + **snowballing** backward and forward – watch the balance
+- **Three passes** when reading; **concept matrix** instead of a list of authors
+- **AI** finds faster – but **check every source yourself** and document its use
+
+::: {.vertiefung}
+**Self-check** – can you …
+
+1. build a query with synonym groups for your topic and log it?
+2. explain backward and forward search and recognise an unbalanced search?
+3. read a paper in a first pass and answer the five Cs?
+4. explain why you must not adopt a reference from a chatbot without checking it?
+:::
+
+## References {.quellen .scrollable}
+
+::: {#refs}
+:::

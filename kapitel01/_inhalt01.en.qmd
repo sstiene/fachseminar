@@ -1,0 +1,388 @@
+```{python}
+from fsfig import *
+L = 'en'
+```
+
+## Learning objectives
+
+::: {.lernziele .zweispaltig}
+In this chapter you will learn:
+
+- [<span class="nr">1.1</span>How science creates knowledge](#sec-wissenschaft)
+- [<span class="nr">1.2</span>Where and how research is published](#sec-publizieren)
+- [<span class="nr">1.3</span>Quality assurance and open access](#sec-qualitaet)
+- [<span class="nr">1.4</span>AI in the research process: rules and responsibility](#sec-kiregeln)
+:::
+
+## What you will learn in this seminar {#sec-ziele}
+
+After the seminar you can …
+
+- **quickly get into a new topic**
+- **search the literature systematically** and assess it
+- write a **scientific publication**
+- judge the **quality** of papers and write a **review**
+- respond to reviews and **present** your work
+- use **AI tools** responsibly along the way
+
+::: {.vertiefung}
+The seminar is organised like a small scientific conference: you define a topic, search the literature, submit an abstract and a paper, review your fellow students' papers, respond to the reviews of your own paper and present the results. The four chapters of this course follow exactly this path: chapter 1 explains how scientific publishing works, chapter 2 literature search, chapter 3 writing and chapter 4 reviewing.
+
+Why the effort? In artificial intelligence in particular, the state of the art changes fundamentally within a few years. If you can work your way into a new subfield on your own, assess sources and present your results convincingly, you remain capable of acting long after today's tools have been superseded. Since 2023 this includes generative AI tools – which is why every chapter ends with a section on what AI can do in that step and which rules apply.
+
+**Self-check**
+
+1. Which steps of a scientific conference do you go through in the seminar?
+2. Why is the ability to get into new topics especially important in AI?
+:::
+
+## 1.1 How science creates knowledge {#sec-wissenschaft .unterkapitel}
+
+Research as a conversation through publications
+
+## Standing on the shoulders of giants {#sec-riesen}
+
+- Research = **small, verifiable contributions** to existing knowledge
+- Knowledge only emerges once it is **published, checked and cited**
+- Every piece of work **builds on prior work** – and makes this visible
+- Publications are also **evidence of performance** for researchers
+
+::: {.vertiefung}
+"Standing on the shoulders of giants" describes how science grows: nobody reinvents a field from scratch. A research contribution extends existing knowledge at a small, clearly identified point – for example a better method for localising a field robot, a new dataset or a fair comparison of existing methods. For this contribution to become part of shared knowledge, it has to be published, and others must be able to check it, reproduce it and build on it.
+
+This leads to the basic rules that accompany you throughout the seminar: you show what you build on (citing), you describe your work precisely enough for others to repeat it (reproducibility), and you state what is new (contribution). Publications also serve as evidence of performance: in job applications, appointments and grant proposals, it matters where and how often someone has published and how often this work is cited.
+
+**Self-check**
+
+1. Why does a result only count as part of scientific knowledge once it has been published?
+2. Which three basic rules follow from this for your own paper?
+:::
+
+## What kind of contribution? {#sec-beitrag}
+
+| Type | Aim | Example from agricultural robotics |
+|---|---|---|
+| Method | new approach to a known problem | more robust row detection in maize |
+| Application | known method in a new setting | SLAM in an orchard instead of an office |
+| Benchmark | compare two or more approaches fairly | three weed detectors on one dataset |
+| Overview (survey) | structure the state of research | AI for autonomous farm machinery |
+| "Blind spot" | point out a neglected topic | safety of mixed human-robot teams |
+
+: {.striped}
+
+::: {.vertiefung}
+Before you write, you should know what kind of contribution your paper is meant to make – structure, experiments and evaluation criteria depend on it. A **method paper** has to show that the new approach is better than, or different in an important respect from, the state of the art. An **application paper** transfers a known method into a new setting and shows which adaptations were needed. A **benchmark** compares several approaches under identical conditions – fair experimental conditions and open data are crucial.
+
+In the seminar you will mostly write **overview, benchmark or blind-spot papers**, because they deliver new insight with reasonable effort: a good overview organises the literature by topic or method and reveals trends and gaps; a blind-spot paper argues that a topic has so far received too little attention. Formulate your aim early in one sentence ("The aim of this paper is …") and choose four to six keywords – you will sharpen both as your search progresses.
+
+**Self-check**
+
+1. What is a method paper judged by, and what is a benchmark judged by?
+2. Write one sentence "The aim of this paper is …" for your seminar topic.
+:::
+
+## The publication flood {#sec-flut}
+
+- **Millions** of peer-reviewed articles appear every year
+- The number grows by **about 5–6.5% per year** (2015–2020) [@stm2022]
+- Nobody can read everything → **strategy** instead of chance:
+  - search in a targeted way (chapter 2)
+  - read efficiently (chapter 2)
+  - write so that others **find and understand** your paper (chapter 3)
+
+::: {.vertiefung}
+According to the trade association of scientific publishers, the number of published articles grew by 5 to 6.5 percent per year on average between 2015 and 2020 [@stm2022]; for years now, several million peer-reviewed articles have appeared annually. For a single subfield such as agricultural robotics, this means that every year more relevant work appears than one person can read completely.
+
+The consequence is not resignation but method. You need a search strategy that reliably finds the important work, a reading technique that lets you decide within minutes whether a paper is relevant, and a system to manage what you find. Conversely, for your own texts: title and abstract decide whether anyone opens your paper at all. Generative AI makes the problem worse, by the way, because it speeds up writing – which makes the ability to recognise quality all the more important.
+
+**Self-check**
+
+1. Which three skills help against the publication flood?
+2. Why are title and abstract so important for the visibility of your paper?
+:::
+
+## 1.2 Where and how research is published {#sec-publizieren .unterkapitel}
+
+Journals, conferences, preprints
+
+## Types of publication {#sec-arten}
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Journal article**: detailed, several review rounds, months to years
+- **Conference paper** (InProceedings): shorter, fixed deadline, talk
+- **Workshop paper**: early ideas, smaller community
+- **Book chapter**, **thesis**, **technical report**
+- **Preprint**: freely published in advance, not yet reviewed
+:::
+::: {.column width="45%"}
+In computer science and robotics, **conferences** are often the most important venue – your first paper will probably be a conference paper.
+:::
+::::
+
+::: {.vertiefung}
+Publication types differ in length, speed and depth of review. **Journal articles** are usually longer, often go through several review rounds with revisions and are considered the most important form of publication in many disciplines. **Conference papers** have a fixed submission deadline, a page limit and a single review round, often with a short opportunity to respond (rebuttal); accepted papers are presented at the conference and published in the proceedings. In computer science, robotics and AI, major conferences are often at least as prestigious as journals. **Workshops** usually take place alongside a conference and are suited to early ideas.
+
+A common path is: first results at a workshop, more mature work at a conference, the complete work as a journal article. You must follow the rules on multiple publication: the same work must not be under review at two venues at the same time, and prior publications must be declared [@ieee2025ai]. In reference managers such as BibTeX, the types correspond to the entry types `@article`, `@inproceedings`, `@incollection`, `@phdthesis`/`@mastersthesis` and `@techreport`.
+
+**Self-check**
+
+1. How do journal articles and conference papers differ in the review process?
+2. What do you need to consider if you publish results first at a workshop and later in a journal?
+
+**Further learning**
+
+- 🌐 [IEEE Author Center: Policy on multiple submissions](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/) – rules on multiple submission and prior publication
+:::
+
+## Finding the right venue {#sec-ort}
+
+- Does the **topic** fit the call for papers?
+- **Visibility**: h5-index (Google Scholar Metrics), citations, well-known keynotes
+- **Selectivity**: number of submissions, acceptance rate
+- **Deadlines and format**: page limit, anonymised?
+- **Beware of "predatory" offers**: fees without real review → checklist *Think. Check. Submit.* [@thinkchecksubmit]
+
+::: {.vertiefung}
+Choosing the right venue is a strategic decision. A good first step is to ask where the papers you cite most often have appeared – that is where your paper will find the right readers. Google Scholar Metrics lists journals and conferences by **h5-index**: a venue has h5 = 50 if 50 of its articles from the last five years have each been cited at least 50 times. The h-index goes back to Hirsch, who originally proposed it for individual researchers [@hirsch2005]. The **acceptance rate** shows how selective a venue is; the number of submissions and the invited keynote speakers indicate the size and reputation of the community.
+
+Beware of unsolicited e-mail invitations: so-called **predatory publishers and conferences** imitate reputable venues, charge fees and offer hardly any real review. The Think. Check. Submit. initiative provides checklists to assess journals, books and conferences – for example: do you or your colleagues know the venue? Are the editorial board and fees transparent? Can the articles be found in well-known databases [@thinkchecksubmit]?
+
+**Self-check**
+
+1. What does an h5-index of 50 mean?
+2. Name three warning signs of a dubious conference.
+
+**Further learning**
+
+- 🌐 [Google Scholar Metrics: Top publications](https://scholar.google.com/citations?view_op=top_venues) – rankings by h5-index, also by field
+- 🌐 [Think. Check. Submit.](https://thinkchecksubmit.org/) – checklists against dubious offers
+:::
+
+## Call for papers and conference systems {#sec-cfp}
+
+:::: {.columns}
+::: {.column width="50%"}
+A **call for papers** contains:
+
+- topics of the conference
+- important dates (abstract, paper, camera-ready)
+- format: template, page count, anonymisation
+:::
+::: {.column width="50%"}
+**Conference systems** (e.g. EasyChair, PaperCept, OpenReview) manage:
+
+- submission and revision
+- reviewing and discussion
+- decision and registration
+:::
+::::
+
+::: {.vertiefung}
+Every conference publishes a **call for papers** (CfP). It names the desired topics, the dates – often an earlier abstract deadline, the paper deadline, the notification date and the deadline for the camera-ready version – and the formatting requirements: template (e.g. the IEEE conference template), page limit and whether the submission must be **anonymised** (double-blind). If you ignore the formatting requirements, you risk a rejection without any review of the content.
+
+Submission takes place via a conference system such as EasyChair, PaperCept or OpenReview. There you upload your paper, the reviewers submit their assessments and the programme committee makes the decision. On OpenReview the reviews of some conferences (such as ICLR) are later publicly visible – a good opportunity to read real reviews before you write one yourself (chapter 4). In the seminar we replay this process with our own small conference system.
+
+**Self-check**
+
+1. Which dates typically appear in a call for papers?
+2. What does "double-blind" mean for how you prepare your manuscript?
+
+**Further learning**
+
+- 🌐 [OpenReview](https://openreview.net/) – browse public reviews, e.g. of ICLR
+:::
+
+## 1.3 Quality assurance and open access {#sec-qualitaet .unterkapitel}
+
+Peer review, open access, preprints
+
+## Peer review at a glance {#sec-peerreview}
+
+```{python}
+#| fig-align: center
+publikationsweg(L, figsize=(11, 3.6))
+```
+
+Experts check novelty, correctness and presentation – details in **chapter 4**.
+
+::: {.vertiefung}
+Peer review (assessment by experts in the field) is the central quality assurance procedure of science. After submission, the editor or programme committee first checks formally whether the paper fits the venue and meets the requirements; if not, the paper is rejected without review (desk reject). Otherwise two to four experts assess the paper independently. On this basis a decision is made: accept, accept after (minor or major) revision, or reject.
+
+For a revision, the authors submit a new version together with a response letter that explains point by point how they have addressed the criticism. After acceptance comes the camera-ready version with names and affiliations. Peer review is not infallible – chapter 4 shows how differently independent groups of reviewers can judge – but it filters out gross errors and improves most papers considerably.
+
+**Self-check**
+
+1. What is a "desk reject", and how do you avoid it?
+2. Which decisions can a committee make after reviewing?
+:::
+
+## Open access: who pays, who reads? {#sec-openaccess}
+
+| Route | Where does the article appear? | Who pays? |
+|---|---|---|
+| **Gold** | open-access journal | usually an article processing charge (APC) |
+| **Hybrid** | subscription journal, single article free | APC on top of subscription |
+| **Green** | subscription journal + copy in a repository | nobody extra |
+| **Diamond** | free, no fees | sponsor (society, university) |
+| Closed | subscription only | readers via libraries |
+
+: {.striped}
+
+::: {.vertiefung}
+Scientific publishing is also a business: for a long time, libraries paid high subscription fees so that researchers could read results that had been produced with public funding. **Open access** reverses this: articles are freely readable by everyone. On the **gold route** the article appears in an open-access journal, usually financed by an article processing charge (APC) that can easily amount to several thousand euros. On the **green route** you additionally deposit a version of your article in a repository (for example your university's or arXiv) – whether this is allowed depends on the publishing agreement. **Diamond open access** charges neither readers nor authors; an institution bears the costs.
+
+In Germany, Projekt DEAL negotiates nationwide agreements with large publishers; an agreement with Elsevier was concluded in 2023 running until the end of 2028, and such agreements with Wiley and Springer Nature have existed since 2019 and 2020 respectively [@deal]. In practice this means: before submitting, ask your library whether the fees are covered by such an agreement or a publication fund.
+
+**Self-check**
+
+1. Explain the difference between gold and green open access.
+2. Why is open access also a question of how research is financed?
+:::
+
+## Preprints and visibility {#sec-preprints}
+
+- **Preprint servers** (e.g. arXiv): immediately visible, but **not reviewed**
+- Check first: does the **target venue allow** prior posting?
+- For double-blind venues: do not compromise anonymity
+- **ORCID**: unique identifier for researchers
+- **Publishing your thesis?** – clarify rights, restriction notice, NDA
+
+::: {.vertiefung}
+On **preprint servers** such as arXiv, researchers make their manuscripts freely available before or in parallel with review. This speeds up exchange enormously – in AI in particular, much work appears there first. For readers, however, it means that a preprint is **not peer-reviewed**. Treat it as preliminary and check whether a reviewed version has appeared later. As an author, check before uploading whether the target venue allows prior posting and how it handles anonymity.
+
+An **ORCID iD** links your publications to you unambiguously, even if names are identical or change; many publishers require it at submission. And: a good thesis can also become a paper – the lecturer's master's thesis is still one of his most cited contributions. But clarify beforehand whether you are allowed to publish the results, for example if the work was done at a company under a non-disclosure agreement.
+
+**Self-check**
+
+1. Why should you cite a preprint more cautiously than a peer-reviewed article?
+2. What do you need to clarify before publishing results from your thesis?
+
+**Further learning**
+
+- 🌐 [arXiv](https://arxiv.org/) – preprint server for computer science, physics, mathematics and more
+- 🌐 [ORCID](https://orcid.org/) – create a free researcher identifier
+:::
+
+## 1.4 AI in the research process: rules and responsibility {#sec-kiregeln .unterkapitel}
+
+What is allowed and what must be disclosed
+
+## Good research practice also applies with AI {#sec-gwp}
+
+- Using AI is **not ruled out** – it opens up opportunities [@dfg2023ki]
+- **Disclose**: which model, for what purpose, to what extent [@dfg2023ki]
+- **AI is not an author** – it cannot take responsibility [@cope2023ai]
+- **Responsibility** for content, data and sources remains with you
+- **Confidentiality**: other people's manuscripts and proposals do not belong in public AI services
+
+::: {.vertiefung}
+In September 2023 the German Research Foundation (DFG) issued guidelines on the use of generative models. Its principle: using such tools should not be ruled out because it offers considerable opportunities – but the rules of good research practice still apply. Researchers should disclose whether and which generative models they used, for what purpose and to what extent, including in grant proposals [@dfg2023ki].
+
+The Committee on Publication Ethics (COPE), to which most publishers belong, makes clear that AI tools cannot be listed as authors because they cannot take responsibility for the work, cannot declare conflicts of interest and cannot enter into licence agreements [@cope2023ai]. This leads to the most important rule for you: you are responsible for what is in your paper – including every sentence, every number and every reference that a tool suggested. Reviewing is additionally subject to strict confidentiality rules (chapter 4).
+
+**Self-check**
+
+1. What exactly should be disclosed according to the DFG statement?
+2. Why, according to COPE, can an AI system not be an author?
+
+**Further learning**
+
+- 📖 [DFG statement on generative models (2023)](https://www.dfg.de/download/pdf/dfg_im_profil/geschaeftsstelle/publikationen/stellungnahmen_papiere/2023/230921_statement_executive_committee_ki_ai.pdf) – three pages, free
+- 🌐 [COPE: Authorship and AI tools](https://publicationethics.org/cope-position-statements/ai-author) – position statement
+:::
+
+## What publishers and conferences require {#sec-richtlinien}
+
+| | Language editing | AI-generated content | Reviewing |
+|---|---|---|---|
+| **IEEE** | disclosure recommended | in the acknowledgments: system, sections, extent | no upload to public services |
+| **Springer Nature** | no disclosure needed | in the methods; AI images generally not allowed | no upload |
+| **Elsevier** | – | disclosure statement at submission | no upload, no AI assistance |
+| **NeurIPS 2025** | no disclosure needed | if part of the method: describe it | share the paper with no one and no LLM |
+
+: {.striped}
+
+::: {.quelle}
+after @ieee2025ai, @springer2026ai, @elsevier2026ai, @neurips2025llm (as of Dec 2026)
+:::
+
+::: {.vertiefung}
+The policies differ in detail but follow a common pattern. **IEEE** allows AI-generated content – text, figures, code – but requires a statement in the acknowledgments naming the system, the sections concerned and the extent; pure language and grammar editing need not be disclosed, although disclosure is recommended [@ieee2025ai]. **Springer Nature** requires the use of language models to be documented in the methods section, exempts AI-assisted copy editing and generally does not permit AI-generated images [@springer2026ai]. **Elsevier** requires a disclosure statement at submission [@elsevier2026ai].
+
+Conferences in the AI community have similar rules: at **NeurIPS 2025**, language models must be described if they are an important or non-standard part of the method; spell checkers, grammar tools and programming aids need not be reported. At the same time the policy stresses that authors are responsible for the entire content, including references [@neurips2025llm]. **ICLR** requires every use of language models to be disclosed [@iclr2025llm]. Because these rules keep changing: read the current policy of the target venue before every submission.
+
+**Self-check**
+
+1. Where, and with what information, do you disclose AI-generated text at IEEE?
+2. What do all the policies listed have in common regarding reviewing?
+
+**Further learning**
+
+- 🌐 [Springer Nature: Editorial policy AI](https://www.springer.com/de/editorial-policies/artificial-intelligence--ai-/25428500)
+- 🌐 [NeurIPS 2025 LLM Policy](https://neurips.cc/Conferences/2025/LLM)
+:::
+
+## Interactive: the AI traffic light {#sec-ampel}
+
+::: {.nl-aufgabe}
+**Task:** Classify the eight cases: allowed without disclosure, allowed with disclosure, or not allowed. Read the explanation for each case – and ask the AI tutor (key **K**) about borderline cases.
+:::
+
+::: {.nn-widget data-widget="kiampel"}
+:::
+
+::: {.vertiefung}
+The cases are based on the policies of IEEE, Springer Nature, Elsevier, COPE, NeurIPS and the DFG. Two cases are deliberately borderline: for AI-generated images and for programming aids, the rules differ by publisher or conference. This suggests a general strategy: if in doubt, disclose – disclosure never hurts, whereas undisclosed use can be judged as misconduct.
+
+Note also the difference between *allowed* and *useful*: the fact that an LLM may formulate two paragraphs of your introduction does not mean the result is good. Chapter 3 shows what AI actually helps with in writing.
+
+**Self-check**
+
+1. In which cases do the rules differ by venue?
+2. Which general strategy helps when you are unsure?
+:::
+
+## Where AI helps in the research process {#sec-kiwo}
+
+| Step | Opportunity | Risk | Chapter |
+|---|---|---|---|
+| Topic & question | collect ideas, clarify terms | spurious knowledge | 2 |
+| Search | semantic search, summaries | fabricated sources, gaps | 2 |
+| Reading | explanations, questions to a paper | misinterpretation | 2 |
+| Writing | language polishing, feedback on structure | others' ideas, errors | 3 |
+| Reviewing | feedback on your own critique | breach of confidentiality | 4 |
+
+: {.striped}
+
+::: {.vertiefung}
+Generative AI can help in almost every step – but can do harm in every step in a different way. When starting a topic, a language model explains technical terms and suggests search terms; but it can also deliver plausible-sounding false knowledge. In literature search, AI search services find work that is hard to find with keywords; plain chatbots, by contrast, demonstrably fabricate sources (chapter 2). In writing, tools improve language and structure; in reviewing, they can make your own critique clearer – as long as no confidential content ends up in third-party systems.
+
+A useful mental model is to treat AI like a very fast, well-read but unreliable assistant: you give it clearly defined tasks, check every result, and the responsibility stays with you. The following chapters add exactly this perspective to every classic step.
+
+**Self-check**
+
+1. Name one opportunity and one risk of AI each for literature search and for writing.
+2. What does the mental model "fast but unreliable assistant" mean in practice?
+:::
+
+## Chapter 1 at a glance
+
+- Research = **small, verifiable contributions**, made visible by publication
+- **Conferences** are central in computer science and robotics; choose the venue strategically
+- **Peer review** ensures quality, **open access** makes results freely available
+- **AI** is allowed, but: **disclose, check, take responsibility** – AI is not an author
+
+::: {.vertiefung}
+**Self-check** – can you …
+
+1. name the five contribution types and assign one to your seminar topic?
+2. describe the path of a paper from submission to publication?
+3. distinguish the open-access routes gold, green and diamond?
+4. say for three kinds of AI use whether and how you have to disclose them?
+:::
+
+## References {.quellen .scrollable}
+
+::: {#refs}
+:::

@@ -1,0 +1,409 @@
+```{python}
+from fsfig import *
+L = 'en'
+```
+
+## Learning objectives
+
+::: {.lernziele .zweispaltig}
+In this chapter you will learn:
+
+- [<span class="nr">3.1</span>Structure of a paper](#sec-aufbau)
+- [<span class="nr">3.2</span>Writing clearly](#sec-klar)
+- [<span class="nr">3.3</span>Figures, citing, plagiarism](#sec-abbzit)
+- [<span class="nr">3.4</span>Writing with AI](#sec-kischreiben)
+:::
+
+## 3.1 Structure of a paper {#sec-aufbau .unterkapitel}
+
+A fixed form that guides readers
+
+## IMRaD and the IEEE structure {#sec-imrad}
+
+:::: {.columns}
+::: {.column width="50%"}
+1. Abstract
+2. Introduction
+3. Related Work
+4. Method
+5. Experiments / Results
+6. Discussion
+7. Conclusion
+8. Acknowledgments · References
+:::
+::: {.column width="50%"}
+```{python}
+#| fig-align: center
+sanduhr(L, figsize=(5.6, 4.2))
+```
+:::
+::::
+
+::: {.quelle}
+Structure after @ieeestructure
+:::
+
+::: {.vertiefung}
+Almost all papers in science and engineering follow the **IMRaD** scheme: Introduction, Methods, Results and Discussion. The IEEE Author Center recommends a very similar structure for conference papers with abstract, introduction, related work, method, experiments or results, conclusion and acknowledgments [@ieeestructure]. The same structure also underlies bachelor's and master's theses. The fixed form is not an end in itself: experienced readers know where to find which information and can read a paper selectively (chapter 2).
+
+The image of the **hourglass** describes the flow: the introduction starts broad (why does the topic matter?) and becomes increasingly specific up to your own research question. Method and results are the narrow, precise part. The discussion widens the view again: what do the results mean beyond your own experiment, where are the limits, what follows from them?
+
+**Self-check**
+
+1. What does IMRaD stand for, and which sections does the IEEE structure add?
+2. Explain the image of the hourglass.
+
+**Further learning**
+
+- 🌐 [IEEE Author Center: Structure your paper](https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/structure-your-paper/)
+- 🌐 [IEEE Template Selector](https://template-selector.ieee.org/) – official templates (LaTeX, Word, Overleaf)
+:::
+
+## In which order to write? {#sec-reihenfolge}
+
+1. **Figures and tables** – they carry the story
+2. **Results**
+3. **Method**
+4. **Introduction**
+5. **Discussion** and conclusion
+6. **Abstract** and title – last
+
+Use the template from the start (e.g. IEEE template in Overleaf)
+
+::: {.quelle}
+Order after @sainani
+:::
+
+::: {.vertiefung}
+A paper is read from front to back – but it is better written in a different order. Sainani recommends starting with the **figures and tables** because they tell the actual story: many readers and reviewers look at the figures first after title and abstract [@sainani]. The **results** follow from them, then you describe the **method** you used to get there. Only when it is clear what you have shown do you write the **introduction**, which leads exactly to this contribution, and the **discussion**. The **abstract** and title come last, once the paper is in place.
+
+Work in the venue's template from the start, for example the IEEE conference template in LaTeX or Overleaf. That way you notice early whether you meet the page limit and avoid tedious reformatting just before the deadline. In the seminar you work in a group – divide up sections, but decide together which figures carry the story.
+
+**Self-check**
+
+1. Why do you start with the figures rather than the introduction?
+2. What are the advantages of writing in the venue's template early on?
+:::
+
+## The abstract {#sec-abstract}
+
+- **Most important part**: most people read only this
+- Understandable **on its own**, no unexplained abbreviations
+- Structure in a few sentences:
+  - **context** · **gap** · **approach** · **result** (with a number) · **significance**
+- Write it last – but do **not** copy it together from the text
+- Length as required (often 150–250 words)
+
+::: {.vertiefung}
+The abstract is the most important section of your paper: most people read only the abstract to decide whether the whole paper is worth it. It must therefore be understandable on its own – without references to figures, without unexplained abbreviations – and make readers want more. A good abstract makes clear after the first sentence what it is about, names the gap or problem after the second, then describes your approach, states the main result, ideally with a number compared to the state of the art, and ends with its significance.
+
+Write the abstract last, but do not simply copy sentences from the text – that rarely produces a fluent, self-contained text. A bad abstract, by contrast, only describes what "is discussed in this paper" without stating a result. In the seminar you submit your abstract early and revise it several times based on feedback.
+
+**Self-check**
+
+1. Which five building blocks make up a good abstract?
+2. How do you recognise a bad abstract?
+:::
+
+## Interactive: abstract builder {#sec-baukasten}
+
+::: {.nl-aufgabe}
+**Task:** Assign each sentence its role and check your solution. Then read the abstract in the right order: which sentence carries the most important information?
+:::
+
+::: {.nn-widget data-widget="abstract"}
+:::
+
+::: {.vertiefung}
+The abstract in the widget is fictional but follows the typical pattern: one sentence of context, one sentence on the gap, one or two sentences on the approach, one result sentence with a concrete number and comparison, one sentence on significance. The result sentence usually carries the most information – so it should be as concrete as possible: what was measured, under which conditions, compared with what?
+
+Use this pattern as a checklist for your own abstract: mark the sentences by their role. If a role is missing – usually the gap or a concrete result – you know where to improve.
+
+**Self-check**
+
+1. Which role is most often missing in abstracts?
+2. Check your own draft abstract with the checklist.
+:::
+
+## The introduction as a funnel {#sec-einleitung}
+
+:::: {.columns}
+::: {.column width="50%"}
+```{python}
+#| fig-align: center
+trichter(L, figsize=(5.8, 4.2))
+```
+:::
+::: {.column width="50%"}
+- Be clear first: **what is my result?**
+- Start broad, **narrow down** quickly
+- Name the **gap** explicitly
+- Contributions as a **list** – stated verifiably
+:::
+::::
+
+::: {.vertiefung}
+Before you write the introduction, you must know what your research and your results are – otherwise the introduction leads nowhere. Its structure resembles a funnel: you start with the motivation (why does the topic matter, for example for more sustainable agriculture?), give a brief overview of the state of research, name the gap your paper closes, describe your approach and announce your contributions.
+
+In many computer science papers, the contributions appear as a short list at the end of the introduction ("Our contributions are: …"). State them verifiably – not "we investigate weed detection" but "we compare three detectors on a public dataset and show …". Reviewers later compare this list with what the paper actually shows.
+
+**Self-check**
+
+1. Which five steps make up the funnel of an introduction?
+2. Formulate a verifiable contribution for your seminar paper.
+:::
+
+## Related work {#sec-related}
+
+What counts as related work?
+
+- **a different method** for the same problem
+- **the same method** for a different problem
+- **a similar method** for a similar problem
+
+How to write the section:
+
+- organise by **concepts or methods**, not by authors
+- name the **limitations** of previous work
+- position **your own work** within it
+
+::: {.vertiefung}
+The related work section shows that you know the field and the state of the art – including the influential work. Related work solves the same problem with a different method, applies your method to a different problem, or tackles a similar problem with a similar method. Organise the work by concepts or methods – the concept matrix from chapter 2 provides the structure.
+
+Avoid pure enumerations ("Müller et al. did X. Chen et al. did Y."). Instead summarise, compare and assess: which approaches exist, what do they achieve, where do they reach their limits? At the end of each paragraph or of the section, make clear how your work differs and why a new approach is needed.
+
+**Self-check**
+
+1. Name the three kinds of related work.
+2. Why is a pure list of papers weak?
+:::
+
+## Method, results, discussion, conclusion {#sec-mrdf}
+
+| Section | Key question | Typical mistake |
+|---|---|---|
+| Method | Can someone **repeat** the work? | important parameters missing |
+| Results | What was **measured**? | interpretation mixed with data |
+| Discussion | What does it **mean**, where are the **limits**? | results exaggerated |
+| Conclusion | What is the **key message**, what comes next? | new results in the conclusion |
+| Acknowledgments | Who helped, who **funded**? | grant number forgotten |
+
+: {.striped}
+
+::: {.vertiefung}
+The **method** describes the research question, procedure, terms and equations precisely enough for others to repeat the work: datasets, parameters, hardware, software versions. The **results** show what you achieved – factually, with figures and tables. In the **discussion** you interpret the results, compare them with the literature, acknowledge limitations and avoid exaggeration. Whether results and discussion are separate sections depends on the venue; what matters is that readers can tell what was measured and what is interpretation.
+
+The **conclusion** summarises the key findings, names implications for the field as well as strengths and weaknesses and suggests future work – without introducing new results. In the **acknowledgments** you name people who helped but are not authors, and the funding with grant number; at IEEE this is also where the statement on AI-generated content goes (chapter 1). The **references** contain only work that directly supports yours.
+
+**Self-check**
+
+1. How do you know whether a method section is detailed enough?
+2. Why do new results not belong in the conclusion?
+:::
+
+## 3.2 Writing clearly {#sec-klar .unterkapitel}
+
+Good writing can be learned
+
+## Clarity before elegance {#sec-klarheit}
+
+| before | after |
+|---|---|
+| It is important to note that the robot was able to successfully complete the task in a majority of cases. | The robot completed the task in most runs. |
+| An evaluation of the system was performed by us. | We evaluated the system. |
+| The camera provides an improvement of the detection. | The camera improves detection. |
+
+: {.striped}
+
+**Cut clutter · active voice · strong verbs instead of nominalisations**
+
+::: {.quelle}
+Principles after @sainani, own examples
+:::
+
+::: {.vertiefung}
+Good scientific writing is not a matter of talent but of having something to say, clear thinking and a few learnable rules [@sainani]. The most important: **cut clutter** and empty phrases ("it is important to note that", "in order to", "a majority of"). **Write in the active voice** where possible: "We evaluated the system" is shorter and clearer than "An evaluation of the system was performed" – and "we" is common in computer science. **Use strong verbs** instead of nominalisations: "improves" instead of "provides an improvement of".
+
+Consciously let go of "academic" writing habits that only make texts sound complicated. A good test: read the sentence aloud. Would you explain it to a colleague like that? Sainani also recommends talking about your research before writing about it and not waiting for inspiration – writing is hard for everyone and becomes good through revision.
+
+**Self-check**
+
+1. Shorten: "Due to the fact that the sensor is sensitive to light, it is the case that results vary."
+2. Why is the active voice usually better in technical texts?
+
+**Further learning**
+
+- ▶ [Sainani: Writing in the Sciences (Coursera)](https://www.coursera.org/learn/sciwrite) – free online course, about 8 modules
+:::
+
+## Paragraphs and transitions {#sec-absaetze}
+
+- **One paragraph = one point**, introduced by a **topic sentence**
+- **Known first, new last** in the sentence [@gopen1990]
+- Create **transitions**:
+  - repeat words or synonyms
+  - pointer words (*this*, *these results*)
+  - sequence (*first*, *second*) and connectives (*however*, *therefore*)
+
+::: {.vertiefung}
+Readers understand a text more easily when each paragraph has exactly one point, announced by its first sentence (topic sentence); the following sentences justify, support or illustrate it. Gopen and Swan show that readers expect certain information in certain places in a sentence: the beginning holds what is already known and establishes the link, the end holds the new, important information – the "stress position" [@gopen1990]. Taking this into account produces texts that read logically.
+
+You create transitions between sentences by repeating a word or a synonym from the previous sentence, using pointer words such as *this approach*, marking sequences or using connectives for contrast (*however*), consequence (*therefore*) and addition (*moreover*). Used sparingly, they guide readers through the argument; too many connectives seem forced.
+
+**Self-check**
+
+1. What belongs at the beginning of a sentence, and what at the end?
+2. Name three ways to link two sentences.
+:::
+
+## Typical errors in academic English {#sec-fehler}
+
+| Error type | wrong | right |
+|---|---|---|
+| Word form | robust and reliability | robust and reliable |
+| Tense | Since 2015 many groups developed … | Since 2015, many groups have developed … |
+| Singular/plural | one of the most common sensor | one of the most common sensors |
+| Article | results show that robot … | results show that the robot … |
+| Word order | In the field drives the robot … | The robot drives … in the field |
+| False friends | actual (= German "aktuell"), eventually (= "eventuell") | current, possibly |
+
+: {.striped}
+
+::: {.quelle}
+Error types after @bailey2015, own examples
+:::
+
+::: {.vertiefung}
+Bailey groups the most common errors in student writing by type: word form, punctuation, tense, vocabulary, spelling, singular and plural, style, missing words and word order [@bailey2015]. German speakers add typical patterns: the present perfect for periods up to now ("since 2015 … have developed"), missing articles, German verb position and "false friends" such as *actual* (means "real", not German "aktuell" = current) or *eventually* ("in the end", not German "eventuell" = possibly).
+
+Scientific English is more standardised than everyday language and has fixed word combinations (collocations: *conduct an experiment*, *draw a conclusion*). The best way to learn them is to read many good papers in your field and collect phrases. Bilingual example sentences in dictionaries such as Linguee show how an expression is used in context; spelling and grammar checkers help with mechanical errors – more on AI tools in section 3.4.
+
+**Self-check**
+
+1. Why is it "since 2015 … have developed" and not "developed"?
+2. How do you learn the typical collocations of your field?
+
+**Further learning**
+
+- 🌐 [Linguee](https://www.linguee.com/) – bilingual example sentences from real texts
+:::
+
+## 3.3 Figures, citing, plagiarism {#sec-abbzit .unterkapitel}
+
+What others see – and who owns what
+
+## Figures and tables {#sec-abbildungen}
+
+```{python}
+#| fig-align: center
+diagramm_vorher_nachher(L, figsize=(11, 3.6))
+```
+
+Understandable on their own · as few as necessary · no duplicate data · **vector graphics** (PDF, SVG, TikZ)
+
+::: {.quelle}
+Example values
+:::
+
+::: {.vertiefung}
+Figures and tables are the foundation of your story: editors, reviewers and readers often look first – and sometimes only – at the title, abstract and figures. Every figure must therefore be understandable on its own: informative caption, labelled axes with units, legible font. Use as few figures as necessary and do not show the same data both as a figure and as a table [@sainani].
+
+The example shows the same example values twice. Left: garish colours without meaning, hatching, a dense grid, an axis starting at 0.75 that makes small differences look huge, no axis label, a superfluous legend. Right: axis from zero, unit, values on the bars, colour only to highlight your own approach. Include graphics as vector graphics (PDF or SVG) or create them directly in LaTeX with TikZ – then they stay sharp at any magnification.
+
+**Self-check**
+
+1. Name four weaknesses of the left figure.
+2. When is a table better than a figure?
+:::
+
+## Citing and plagiarism {#sec-plagiat}
+
+- **Cite** whenever you use other people's ideas, data or figures
+- **Paraphrasing** means: understand and rewrite **in your own words**
+- **Mark** verbatim quotations
+- **Self-plagiarism**: do not present your own published text/data as new
+- **Duplicate submission** is not allowed
+- Plagiarism is **scientific misconduct**
+
+::: {.vertiefung}
+Plagiarism means presenting other people's texts, ideas, data or figures as your own. This includes not only copying whole paragraphs but also slightly rewording or rearranging other people's sentences without citing the source. Real paraphrasing only works if you have understood the content: write from memory, draw your own conclusions and do not adopt the sentence structure of the original [@sainani]. Even then you cite the source.
+
+**Self-plagiarism** occurs when you reuse your own previously published text or data without saying so, or submit the same work to several venues; publishers such as IEEE require you to disclose earlier similar publications [@ieee2025ai]. Publishers routinely check submissions for text overlap with software. Plagiarism counts as scientific misconduct and can lead to rejection, retraction of an article or revocation of a degree.
+
+**Self-check**
+
+1. Why is slight rewording without citation still plagiarism?
+2. What is self-plagiarism, and how do you avoid it?
+
+**Further learning**
+
+- 🌐 [DFG Code of Conduct "Guidelines for Safeguarding Good Research Practice"](https://wissenschaftliche-integritaet.de/) – binding framework in Germany
+:::
+
+## 3.4 Writing with AI {#sec-kischreiben .unterkapitel}
+
+A tool for language and feedback – not for thinking
+
+## What AI is good for in writing {#sec-kinutzen}
+
+- **Language polishing** of your own texts: grammar, style, brevity
+- **Feedback** like a critical reader: where is the gap unclear?
+- **Translating** your own drafts – then check yourself
+- Creating **LaTeX, tables, figure code** faster
+- **Proofreading** for consistent terms and abbreviations
+
+::: {.vertiefung}
+Language models are powerful tools for revision: they correct grammar and spelling, suggest shorter phrasings and help non-native speakers in particular to write fluent scientific English. Often even more useful is **feedback**: have a model read your introduction like a critical reviewer – is the gap clear, do the contributions match the results, where does the text lose the reader? Such hints do not replace human feedback, but they quickly provide a first round.
+
+Good instructions are narrow and verifiable, for example: "Improve the grammar and clarity of this paragraph, do not change any technical statements and list every change." Or: "Read this introduction as a reviewer and name the three biggest ambiguities without rewriting the text." For LaTeX, tables and plotting code, tools save a lot of time. Observe the rules from chapter 1 throughout: pure language editing usually need not be disclosed, AI-generated content must be.
+
+**Self-check**
+
+1. Formulate a narrow instruction with which a model improves the language of your abstract.
+2. Why is feedback often more useful than having AI rewrite the text?
+:::
+
+## Limits and obligations {#sec-kigrenzen}
+
+- **The content is yours**: question, argument, results, assessment
+- AI **fabricates** facts and sources – check everything
+- **Disclose** according to the venue's rules or examination regulations
+- **AI detectors** are unreliable [@weberwulff2023] – honesty instead of disguise
+- Generic **AI style** stands out and weakens the text [@liang2024]
+
+::: {.vertiefung}
+The line runs where AI takes over the actual scientific work: the research question, the argument, the selection and assessment of the literature, the interpretation of the results. This work is what is assessed in seminar papers and theses, and you are responsible for it. Language models also fabricate facts and sources and can introduce subtle technical errors – so you check every sentence you adopt. How to disclose their use is governed for publications by the venue's policies (chapter 1) and for examinations by your examination regulations or your university's declaration of independent work.
+
+Do not try to conceal AI use. Detectors for AI text are demonstrably neither accurate nor reliable [@weberwulff2023] – and what matters is not detection but your honesty. There is also a content argument: Liang et al. found a sudden increase in typical model adjectives such as *commendable* or *meticulous* in reviews at major AI conferences after 2023 [@liang2024]. Such generic style makes texts interchangeable. Your paper gains when it says precisely what you have shown.
+
+**Self-check**
+
+1. Which parts of a paper should you not hand over to AI, and why?
+2. Why is it pointless to try to hide AI use from detectors?
+
+**Further learning**
+
+- 📖 [Weber-Wulff et al. (2023): Testing of detection tools for AI-generated text](https://doi.org/10.1007/s40979-023-00146-z) – open access
+:::
+
+## Chapter 3 at a glance
+
+- **IMRaD** as an hourglass; figures first, **abstract last**
+- **Abstract** = context · gap · approach · result · significance
+- Write **clearly**: cut, active voice, strong verbs; one paragraph – one point
+- **Cite** instead of plagiarising; figures understandable on their own
+- **AI** for language and feedback – content, checking and disclosure remain yours
+
+::: {.vertiefung}
+**Self-check** – can you …
+
+1. name the sections of a paper and their key questions?
+2. check an abstract against the five building blocks?
+3. shorten a convoluted sentence using Sainani's rules?
+4. explain what you may use AI for in writing and where the line is?
+:::
+
+## References {.quellen .scrollable}
+
+::: {#refs}
+:::

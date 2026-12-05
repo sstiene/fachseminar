@@ -1,0 +1,388 @@
+```{python}
+from fsfig import *
+L = 'de'
+```
+
+## Lernziele
+
+::: {.lernziele .zweispaltig}
+In diesem Kapitel lernen Sie:
+
+- [<span class="nr">1.1</span>Wie Wissenschaft Wissen schafft](#sec-wissenschaft)
+- [<span class="nr">1.2</span>Wo und wie veröffentlicht wird](#sec-publizieren)
+- [<span class="nr">1.3</span>Qualitätssicherung und offener Zugang](#sec-qualitaet)
+- [<span class="nr">1.4</span>KI im Forschungsprozess: Regeln und Verantwortung](#sec-kiregeln)
+:::
+
+## Was Sie im Fachseminar lernen {#sec-ziele}
+
+Nach dem Seminar können Sie …
+
+- sich **schnell in ein neues Thema** einarbeiten
+- **systematisch Literatur recherchieren** und bewerten
+- eine **wissenschaftliche Publikation** schreiben
+- die **Qualität** von Papers beurteilen und ein **Gutachten** verfassen
+- auf Gutachten antworten und Ihre Arbeit **präsentieren**
+- **KI-Werkzeuge** dabei verantwortungsvoll einsetzen
+
+::: {.vertiefung}
+Das Fachseminar ist wie eine kleine wissenschaftliche Konferenz aufgebaut: Sie formulieren ein Thema, recherchieren Literatur, reichen einen Abstract und ein Paper ein, begutachten die Papers Ihrer Kommilitoninnen und Kommilitonen, beantworten die Gutachten zu Ihrem eigenen Paper und stellen die Ergebnisse vor. Die vier Kapitel dieser Veranstaltung folgen genau diesem Weg: Kapitel 1 erklärt, wie wissenschaftliches Publizieren funktioniert, Kapitel 2 die Literaturrecherche, Kapitel 3 das Schreiben und Kapitel 4 das Begutachten.
+
+Warum dieser Aufwand? Gerade in der Künstlichen Intelligenz verändert sich der Stand der Technik in wenigen Jahren grundlegend. Wer sich selbstständig in ein neues Teilgebiet einarbeiten, Quellen bewerten und die eigenen Ergebnisse überzeugend darstellen kann, bleibt auch dann handlungsfähig, wenn die heutigen Werkzeuge längst überholt sind. Seit 2023 gehören dazu auch generative KI-Werkzeuge – deshalb endet jedes Kapitel mit einem Unterkapitel dazu, was KI in diesem Arbeitsschritt leisten kann und welche Regeln gelten.
+
+**Zur Selbstkontrolle**
+
+1. Welche Schritte einer wissenschaftlichen Konferenz durchlaufen Sie im Seminar?
+2. Warum ist die Fähigkeit, sich in neue Themen einzuarbeiten, in der KI besonders wichtig?
+:::
+
+## 1.1 Wie Wissenschaft Wissen schafft {#sec-wissenschaft .unterkapitel}
+
+Forschung als Gespräch über Publikationen
+
+## Auf den Schultern von Riesen {#sec-riesen}
+
+- Forschung = **kleine, überprüfbare Beiträge** zum vorhandenen Wissen
+- Wissen entsteht erst, wenn es **veröffentlicht, geprüft und zitiert** wird
+- Jede Arbeit **knüpft an Vorarbeiten an** – und macht das sichtbar
+- Publikationen sind zugleich **Leistungsnachweis** für Forschende
+
+::: {.vertiefung}
+„Auf den Schultern von Riesen stehen“ beschreibt, wie Wissenschaft wächst: Niemand erfindet ein Fachgebiet neu. Ein Forschungsbeitrag erweitert das vorhandene Wissen an einer kleinen, genau benannten Stelle – etwa eine bessere Methode zur Lokalisierung eines Feldroboters, ein neuer Datensatz oder ein fairer Vergleich bestehender Verfahren. Damit dieser Beitrag Teil des gemeinsamen Wissens wird, muss er veröffentlicht werden, andere müssen ihn prüfen, nachvollziehen und darauf aufbauen können.
+
+Daraus folgen die Grundregeln, die Sie im ganzen Seminar begleiten: Sie zeigen, worauf Sie aufbauen (Zitieren), Sie beschreiben Ihre Arbeit so genau, dass andere sie wiederholen können (Nachvollziehbarkeit), und Sie benennen, was neu ist (Beitrag). Publikationen dienen außerdem als Leistungsnachweis: Bei Bewerbungen, Berufungen und Förderanträgen zählt, wo und wie oft jemand veröffentlicht hat und wie oft diese Arbeiten zitiert werden.
+
+**Zur Selbstkontrolle**
+
+1. Warum gilt ein Ergebnis erst nach seiner Veröffentlichung als Teil des wissenschaftlichen Wissens?
+2. Welche drei Grundregeln ergeben sich daraus für Ihr eigenes Paper?
+:::
+
+## Welche Art von Beitrag? {#sec-beitrag}
+
+| Typ | Ziel | Beispiel aus der Agrarrobotik |
+|---|---|---|
+| Methode | neues Verfahren für ein bekanntes Problem | robustere Reihenerkennung im Mais |
+| Anwendung | bekannte Methode in neuem Umfeld | SLAM im Obstbau statt im Büro |
+| Benchmark | zwei oder mehr Ansätze fair vergleichen | drei Unkrautdetektoren auf einem Datensatz |
+| Übersicht (Survey) | Forschungsstand ordnen | KI für autonome Landmaschinen |
+| „Blind Spot“ | vernachlässigtes Thema aufzeigen | Sicherheit gemischter Mensch-Roboter-Teams |
+
+: {.striped}
+
+::: {.vertiefung}
+Bevor Sie schreiben, sollten Sie wissen, welche Art von Beitrag Ihr Paper leisten soll – davon hängen Aufbau, Experimente und Bewertungsmaßstab ab. Ein **Methodenpaper** muss zeigen, dass das neue Verfahren besser oder in einer wichtigen Hinsicht anders ist als der Stand der Technik. Ein **Anwendungspaper** überträgt eine bekannte Methode in ein neues Umfeld und zeigt, welche Anpassungen nötig waren. Ein **Benchmark** vergleicht mehrere Ansätze unter gleichen Bedingungen – entscheidend sind faire Versuchsbedingungen und offene Daten.
+
+Im Fachseminar entstehen meist **Übersichts-, Benchmark- oder Blind-Spot-Papers**, weil sie mit vertretbarem Aufwand neue Erkenntnisse liefern: Eine gute Übersicht ordnet die Literatur nach Themen oder Methoden und zeigt Trends und Lücken auf; ein Blind-Spot-Paper argumentiert, dass ein Thema bisher zu wenig erforscht wurde. Formulieren Sie Ihr Ziel früh in einem Satz („Ziel dieses Papers ist …“) und legen Sie vier bis sechs Schlüsselwörter fest – beides schärfen Sie im Lauf der Recherche nach.
+
+**Zur Selbstkontrolle**
+
+1. Woran wird ein Methodenpaper gemessen, woran ein Benchmark?
+2. Formulieren Sie für Ihr Seminarthema einen Satz „Ziel dieses Papers ist …“.
+:::
+
+## Die Publikationsflut {#sec-flut}
+
+- Jedes Jahr erscheinen **Millionen** begutachteter Artikel
+- Die Zahl wächst um **etwa 5–6,5 % pro Jahr** (2015–2020) [@stm2022]
+- Niemand kann alles lesen → **Strategie** statt Zufall:
+  - gezielt suchen (Kapitel 2)
+  - effizient lesen (Kapitel 2)
+  - so schreiben, dass andere Ihr Paper **finden und verstehen** (Kapitel 3)
+
+::: {.vertiefung}
+Laut dem Branchenverband der Wissenschaftsverlage wuchs die Zahl der veröffentlichten Artikel zwischen 2015 und 2020 im Mittel um 5 bis 6,5 Prozent pro Jahr [@stm2022]; seit Jahren erscheinen jährlich mehrere Millionen begutachteter Artikel. Für ein einzelnes Teilgebiet wie die Agrarrobotik bedeutet das: Auch dort erscheinen jedes Jahr mehr relevante Arbeiten, als ein Mensch vollständig lesen kann.
+
+Die Konsequenz ist nicht Resignation, sondern Methode. Sie brauchen eine Suchstrategie, die die wichtigen Arbeiten zuverlässig findet, eine Lesetechnik, mit der Sie in Minuten entscheiden, ob ein Paper relevant ist, und ein System, um Ihre Funde zu verwalten. Umgekehrt gilt für Ihre eigenen Texte: Titel und Abstract entscheiden darüber, ob jemand Ihr Paper überhaupt öffnet. Generative KI verschärft das Problem übrigens zusätzlich, weil sie das Schreiben von Texten beschleunigt – umso wichtiger wird die Fähigkeit, Qualität zu erkennen.
+
+**Zur Selbstkontrolle**
+
+1. Welche drei Fähigkeiten helfen gegen die Publikationsflut?
+2. Warum sind Titel und Abstract für die Sichtbarkeit Ihres Papers so wichtig?
+:::
+
+## 1.2 Wo und wie veröffentlicht wird {#sec-publizieren .unterkapitel}
+
+Zeitschriften, Konferenzen, Preprints
+
+## Publikationsarten {#sec-arten}
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Zeitschriftenartikel** (Journal): ausführlich, mehrere Begutachtungsrunden, Monate bis Jahre
+- **Konferenzbeitrag** (InProceedings): kürzer, feste Deadline, Vortrag
+- **Workshop-Beitrag**: frühe Ideen, kleinere Community
+- **Buchkapitel**, **Abschlussarbeit**, **Technischer Bericht**
+- **Preprint**: frei vorab veröffentlicht, noch nicht begutachtet
+:::
+::: {.column width="45%"}
+In Informatik und Robotik sind **Konferenzen** oft der wichtigste Ort – Ihr erstes Paper wird wahrscheinlich ein Konferenzbeitrag.
+:::
+::::
+
+::: {.vertiefung}
+Die Publikationsarten unterscheiden sich in Umfang, Tempo und Prüftiefe. **Zeitschriftenartikel** sind meist länger, durchlaufen oft mehrere Begutachtungsrunden mit Überarbeitung und gelten in vielen Fächern als wichtigste Publikationsform. **Konferenzbeiträge** haben eine feste Einreichungsfrist, eine Seitenbegrenzung und eine einzige Begutachtungsrunde, häufig mit kurzer Antwortmöglichkeit (Rebuttal); angenommene Beiträge werden auf der Konferenz vorgestellt und in einem Tagungsband veröffentlicht. In Informatik, Robotik und KI sind große Konferenzen oft mindestens so angesehen wie Zeitschriften. **Workshops** finden meist im Rahmen einer Konferenz statt und eignen sich für frühe Ideen.
+
+Ein häufiger Weg ist: erste Ergebnisse auf einem Workshop, ausgereiftere Arbeit auf einer Konferenz, die vollständige Arbeit als Zeitschriftenartikel. Dabei müssen Sie die Regeln zu Mehrfachveröffentlichungen beachten: Dieselbe Arbeit darf nicht gleichzeitig bei zwei Stellen in Begutachtung sein, und frühere Veröffentlichungen müssen angegeben werden [@ieee2025ai]. In Literaturverwaltungen wie BibTeX entsprechen die Arten den Eintragstypen `@article`, `@inproceedings`, `@incollection`, `@phdthesis`/`@mastersthesis` und `@techreport`.
+
+**Zur Selbstkontrolle**
+
+1. Worin unterscheiden sich Zeitschriftenartikel und Konferenzbeitrag im Begutachtungsablauf?
+2. Was müssen Sie beachten, wenn Sie Ergebnisse erst auf einem Workshop und später in einer Zeitschrift veröffentlichen?
+
+**Weiterlernen**
+
+- 🌐 [IEEE Author Center: Policy on multiple submissions](https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/) – Regeln zu Mehrfacheinreichung und Vorveröffentlichung
+:::
+
+## Den passenden Ort finden {#sec-ort}
+
+- **Thema** passt zum Call for Papers?
+- **Sichtbarkeit**: h5-Index (Google Scholar Metrics), Zitationen, bekannte Keynotes
+- **Selektivität**: Zahl der Einreichungen, Annahmequote
+- **Fristen und Format**: Seitenlimit, anonymisiert?
+- **Vorsicht vor „Predatory“-Angeboten**: Gebühren ohne echte Begutachtung → Checkliste *Think. Check. Submit.* [@thinkchecksubmit]
+
+::: {.vertiefung}
+Den richtigen Veröffentlichungsort zu wählen, ist eine strategische Entscheidung. Ein guter erster Schritt ist die Frage, wo die Arbeiten erschienen sind, die Sie selbst am häufigsten zitieren – dort findet Ihr Paper die passenden Leserinnen und Leser. Google Scholar Metrics listet Zeitschriften und Konferenzen nach dem **h5-Index**: Ein Ort hat h5 = 50, wenn 50 seiner Artikel aus den letzten fünf Jahren jeweils mindestens 50-mal zitiert wurden. Der h-Index geht auf Hirsch zurück, der ihn ursprünglich für einzelne Forschende vorgeschlagen hat [@hirsch2005]. Die **Annahmequote** zeigt, wie selektiv ein Ort ist; Zahl der Einreichungen und die eingeladenen Hauptvortragenden geben Hinweise auf die Größe und das Ansehen der Community.
+
+Achtung bei unaufgeforderten E-Mail-Einladungen: Sogenannte **Raubverlage und -konferenzen** (predatory publishing) imitieren seriöse Angebote, verlangen Gebühren und bieten kaum echte Begutachtung. Die Initiative Think. Check. Submit. stellt Checklisten bereit, mit denen Sie Zeitschriften, Bücher und Konferenzen prüfen können – etwa: Kennen Sie oder Ihre Kolleginnen den Ort? Sind Herausgebergremium und Gebühren transparent? Sind die Artikel in bekannten Datenbanken auffindbar [@thinkchecksubmit]?
+
+**Zur Selbstkontrolle**
+
+1. Was bedeutet ein h5-Index von 50?
+2. Nennen Sie drei Warnzeichen für eine unseriöse Konferenz.
+
+**Weiterlernen**
+
+- 🌐 [Google Scholar Metrics: Top publications](https://scholar.google.com/citations?view_op=top_venues) – Ranglisten nach h5-Index, auch nach Fachgebiet
+- 🌐 [Think. Check. Submit.](https://thinkchecksubmit.org/) – Checklisten gegen unseriöse Angebote
+:::
+
+## Call for Papers und Konferenzsysteme {#sec-cfp}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Call for Papers** enthält:
+
+- Themen der Konferenz
+- wichtige Termine (Abstract, Paper, Camera-ready)
+- Format: Vorlage, Seitenzahl, Anonymisierung
+:::
+::: {.column width="50%"}
+**Konferenzsysteme** (z. B. EasyChair, PaperCept, OpenReview) verwalten:
+
+- Einreichung und Überarbeitung
+- Begutachtung und Diskussion
+- Entscheidung und Anmeldung
+:::
+::::
+
+::: {.vertiefung}
+Jede Konferenz veröffentlicht einen **Call for Papers** (CfP). Er nennt die erwünschten Themen, die Termine – oft eine frühere Abstract-Frist, die Paper-Frist, den Termin der Entscheidung und die Frist für die druckfertige Fassung (camera-ready) – sowie die Formatvorgaben: Vorlage (z. B. IEEE-Konferenzvorlage), Seitenlimit und ob die Einreichung **anonymisiert** sein muss (double-blind). Wer die Formatvorgaben nicht einhält, riskiert eine Ablehnung ohne inhaltliche Prüfung.
+
+Die Einreichung läuft über ein Konferenzsystem wie EasyChair, PaperCept oder OpenReview. Dort laden Sie Ihr Paper hoch, die Gutachterinnen und Gutachter geben ihre Bewertungen ab, und das Programmkomitee trifft die Entscheidung. Bei OpenReview sind die Gutachten mancher Konferenzen (etwa ICLR) später öffentlich einsehbar – eine gute Gelegenheit, echte Gutachten zu lesen, bevor Sie selbst eines schreiben (Kapitel 4). Im Fachseminar spielen wir diesen Ablauf mit einem eigenen kleinen Konferenzsystem nach.
+
+**Zur Selbstkontrolle**
+
+1. Welche Termine stehen typischerweise in einem Call for Papers?
+2. Was bedeutet „double-blind“ für die Gestaltung Ihres Manuskripts?
+
+**Weiterlernen**
+
+- 🌐 [OpenReview](https://openreview.net/) – öffentliche Gutachten z. B. der ICLR ansehen
+:::
+
+## 1.3 Qualitätssicherung und offener Zugang {#sec-qualitaet .unterkapitel}
+
+Peer Review, Open Access, Preprints
+
+## Peer Review im Überblick {#sec-peerreview}
+
+```{python}
+#| fig-align: center
+publikationsweg(L, figsize=(11, 3.6))
+```
+
+Fachleute prüfen Neuheit, Korrektheit und Darstellung – Details in **Kapitel 4**.
+
+::: {.vertiefung}
+Peer Review (Begutachtung durch Fachkolleginnen und -kollegen) ist das zentrale Qualitätssicherungsverfahren der Wissenschaft. Nach der Einreichung prüft die Herausgeberin oder das Programmkomitee zunächst formal, ob das Paper zum Ort passt und die Vorgaben einhält; ist das nicht der Fall, folgt eine Ablehnung ohne Begutachtung (desk reject). Andernfalls bewerten zwei bis vier Fachleute das Paper unabhängig voneinander. Auf dieser Grundlage wird entschieden: Annahme, Annahme nach (kleiner oder großer) Überarbeitung oder Ablehnung.
+
+Bei einer Überarbeitung reichen die Autorinnen und Autoren eine neue Fassung zusammen mit einem Antwortbrief ein, der Punkt für Punkt erklärt, wie sie auf die Kritik reagiert haben. Nach der Annahme folgt die druckfertige Fassung (camera-ready) mit Namen und Affiliationen. Peer Review ist nicht unfehlbar – Kapitel 4 zeigt, wie unterschiedlich unabhängige Gutachtergruppen urteilen können –, aber es filtert grobe Fehler heraus und verbessert die meisten Arbeiten deutlich.
+
+**Zur Selbstkontrolle**
+
+1. Was ist ein „desk reject“, und wie vermeiden Sie ihn?
+2. Welche Entscheidungen kann ein Komitee nach der Begutachtung treffen?
+:::
+
+## Open Access: Wer zahlt, wer liest? {#sec-openaccess}
+
+| Weg | Wo erscheint der Artikel? | Wer zahlt? |
+|---|---|---|
+| **Gold** | Open-Access-Zeitschrift | meist Publikationsgebühr (APC) |
+| **Hybrid** | Abo-Zeitschrift, einzelner Artikel frei | APC zusätzlich zum Abo |
+| **Grün** | Abo-Zeitschrift + Kopie im Repositorium | niemand extra |
+| **Diamant** | frei, ohne Gebühren | Träger (Fachgesellschaft, Hochschule) |
+| Closed | nur mit Abonnement | Leserinnen über Bibliotheken |
+
+: {.striped}
+
+::: {.vertiefung}
+Wissenschaftliches Publizieren ist auch ein Geschäft: Lange zahlten Bibliotheken hohe Abogebühren, damit Forschende die Ergebnisse lesen konnten, die öffentlich finanziert entstanden waren. **Open Access** (offener Zugang) kehrt das um: Artikel sind für alle frei lesbar. Beim **goldenen Weg** erscheint der Artikel in einer Open-Access-Zeitschrift, finanziert meist über eine Publikationsgebühr (article processing charge, APC), die schnell mehrere tausend Euro betragen kann. Beim **grünen Weg** stellen Sie eine Fassung Ihres Artikels zusätzlich in ein Repositorium (etwa das Ihrer Hochschule oder arXiv) – erlaubt ist das je nach Verlagsvertrag. **Diamant-Open-Access** verlangt weder von Lesenden noch von Autorinnen Geld; die Kosten trägt eine Institution.
+
+In Deutschland verhandelt das Projekt DEAL bundesweite Verträge mit großen Verlagen; mit Elsevier wurde 2023 ein Vertrag bis Ende 2028 geschlossen, mit Wiley und Springer Nature gibt es solche Verträge bereits seit 2019 bzw. 2020 [@deal]. Für Sie heißt das praktisch: Fragen Sie vor einer Einreichung bei der Bibliothek nach, ob die Gebühren über einen solchen Vertrag oder einen Publikationsfonds übernommen werden.
+
+**Zur Selbstkontrolle**
+
+1. Erklären Sie den Unterschied zwischen goldenem und grünem Open Access.
+2. Warum ist Open Access auch eine Frage der Finanzierung von Forschung?
+:::
+
+## Preprints und Sichtbarkeit {#sec-preprints}
+
+- **Preprint-Server** (z. B. arXiv): sofort sichtbar, aber **nicht begutachtet**
+- Vorher prüfen: **erlaubt der Zielort** eine Vorveröffentlichung?
+- Bei double-blind: Anonymität nicht gefährden
+- **ORCID**: eindeutige Kennung für Forschende
+- **Abschlussarbeit veröffentlichen?** – Rechte, Sperrvermerk, NDA klären
+
+::: {.vertiefung}
+Auf **Preprint-Servern** wie arXiv stellen Forschende ihre Manuskripte vor oder parallel zur Begutachtung frei zur Verfügung. Das beschleunigt den Austausch enorm – gerade in der KI erscheinen viele Arbeiten zuerst dort. Für Leserinnen und Leser bedeutet es aber: Ein Preprint ist **nicht begutachtet**. Behandeln Sie ihn als vorläufig und prüfen Sie, ob später eine begutachtete Fassung erschienen ist. Als Autorin oder Autor prüfen Sie vor dem Hochladen, ob der Zielort Vorveröffentlichungen erlaubt und wie er mit Anonymität umgeht.
+
+Eine **ORCID-iD** ordnet Ihnen Ihre Publikationen eindeutig zu, auch bei Namensgleichheit oder Namenswechsel; viele Verlage verlangen sie bei der Einreichung. Und: Auch eine gute Abschlussarbeit kann zu einem Paper werden – die Masterarbeit des Dozenten ist bis heute einer seiner meistzitierten Beiträge. Klären Sie aber vorher, ob Sie die Ergebnisse veröffentlichen dürfen, etwa wenn die Arbeit in einem Unternehmen mit Geheimhaltungsvereinbarung entstanden ist.
+
+**Zur Selbstkontrolle**
+
+1. Warum sollten Sie einen Preprint vorsichtiger zitieren als einen begutachteten Artikel?
+2. Was müssen Sie klären, bevor Sie Ergebnisse Ihrer Abschlussarbeit veröffentlichen?
+
+**Weiterlernen**
+
+- 🌐 [arXiv](https://arxiv.org/) – Preprint-Server für Informatik, Physik, Mathematik u. a.
+- 🌐 [ORCID](https://orcid.org/) – kostenlose Forschenden-Kennung anlegen
+:::
+
+## 1.4 KI im Forschungsprozess: Regeln und Verantwortung {#sec-kiregeln .unterkapitel}
+
+Was erlaubt ist, was offengelegt werden muss
+
+## Gute wissenschaftliche Praxis gilt auch mit KI {#sec-gwp}
+
+- KI-Einsatz ist **nicht ausgeschlossen** – er eröffnet Chancen [@dfg2023ki]
+- **Offenlegen**: welches Modell, wozu, in welchem Umfang [@dfg2023ki]
+- **KI ist kein Autor** – sie kann keine Verantwortung übernehmen [@cope2023ai]
+- Die **Verantwortung** für Inhalt, Daten und Quellen bleibt bei Ihnen
+- **Vertraulichkeit**: fremde Manuskripte und Anträge gehören nicht in öffentliche KI-Dienste
+
+::: {.vertiefung}
+Die Deutsche Forschungsgemeinschaft (DFG) hat im September 2023 Leitlinien zum Umgang mit generativen Modellen formuliert. Ihr Grundsatz: Der Einsatz solcher Werkzeuge soll nicht ausgeschlossen werden, weil er erhebliche Chancen bietet – aber die Regeln guter wissenschaftlicher Praxis gelten weiter. Forschende sollen offenlegen, ob und welche generativen Modelle sie zu welchem Zweck und in welchem Umfang eingesetzt haben, auch in Förderanträgen [@dfg2023ki].
+
+Das Committee on Publication Ethics (COPE), dem die meisten Verlage angehören, stellt klar, dass KI-Werkzeuge nicht als Autor genannt werden können, weil sie keine Verantwortung für die Arbeit übernehmen, keine Interessenkonflikte erklären und keine Lizenzverträge schließen können [@cope2023ai]. Daraus folgt die wichtigste Regel für Sie: Was in Ihrem Paper steht, verantworten Sie – auch jeden Satz, jede Zahl und jede Referenz, die ein Werkzeug vorgeschlagen hat. Für Begutachtungen gelten zusätzlich strenge Vertraulichkeitsregeln (Kapitel 4).
+
+**Zur Selbstkontrolle**
+
+1. Was genau soll nach der DFG-Stellungnahme offengelegt werden?
+2. Warum kann ein KI-System nach Auffassung von COPE kein Autor sein?
+
+**Weiterlernen**
+
+- 📖 [DFG-Stellungnahme zu generativen Modellen (2023, engl.)](https://www.dfg.de/download/pdf/dfg_im_profil/geschaeftsstelle/publikationen/stellungnahmen_papiere/2023/230921_statement_executive_committee_ki_ai.pdf) – drei Seiten, frei
+- 🌐 [COPE: Authorship and AI tools](https://publicationethics.org/cope-position-statements/ai-author) – Positionspapier
+:::
+
+## Was Verlage und Konferenzen verlangen {#sec-richtlinien}
+
+| | Sprachkorrektur | KI-erzeugte Inhalte | Begutachtung |
+|---|---|---|---|
+| **IEEE** | Angabe empfohlen | in den Acknowledgments: System, Abschnitte, Umfang | kein Upload in öffentliche Dienste |
+| **Springer Nature** | keine Angabe nötig | im Methodenteil; KI-Bilder i. d. R. unzulässig | kein Upload |
+| **Elsevier** | – | Offenlegungserklärung bei Einreichung | kein Upload, keine KI-Unterstützung |
+| **NeurIPS 2025** | keine Angabe nötig | wenn Teil der Methode: beschreiben | Paper mit niemandem und keinem LLM teilen |
+
+: {.striped}
+
+::: {.quelle}
+nach @ieee2025ai, @springer2026ai, @elsevier2026ai, @neurips2025llm (Stand Dez. 2026)
+:::
+
+::: {.vertiefung}
+Die Richtlinien unterscheiden sich im Detail, folgen aber einem gemeinsamen Muster. **IEEE** erlaubt KI-erzeugte Inhalte – Text, Abbildungen, Code –, verlangt aber eine Angabe in den Acknowledgments, die das System, die betroffenen Abschnitte und den Umfang nennt; reine Sprach- und Grammatikkorrektur muss nicht angegeben werden, die Angabe wird aber empfohlen [@ieee2025ai]. **Springer Nature** verlangt, den Einsatz von Sprachmodellen im Methodenteil zu dokumentieren, nimmt KI-gestützte Sprachkorrektur davon aus und erlaubt KI-generierte Bilder grundsätzlich nicht [@springer2026ai]. **Elsevier** fordert bei der Einreichung eine Offenlegungserklärung [@elsevier2026ai].
+
+Konferenzen der KI-Community regeln ähnlich: Bei **NeurIPS 2025** müssen Sprachmodelle beschrieben werden, wenn sie ein wichtiger oder unüblicher Teil der Methode sind; Rechtschreib-, Grammatik- und Programmierhilfen müssen nicht angegeben werden. Zugleich betont die Richtlinie, dass die Autorinnen und Autoren für den gesamten Inhalt einschließlich der Referenzen verantwortlich sind [@neurips2025llm]. **ICLR** verlangt, jede Nutzung von Sprachmodellen offenzulegen [@iclr2025llm]. Weil sich diese Regeln laufend ändern, gilt: Lesen Sie vor jeder Einreichung die aktuelle Richtlinie des Zielorts.
+
+**Zur Selbstkontrolle**
+
+1. Wo und mit welchen Angaben legen Sie bei IEEE KI-erzeugten Text offen?
+2. Welche Gemeinsamkeit haben alle genannten Richtlinien bei der Begutachtung?
+
+**Weiterlernen**
+
+- 🌐 [Springer Nature: Editorial policy AI](https://www.springer.com/de/editorial-policies/artificial-intelligence--ai-/25428500)
+- 🌐 [NeurIPS 2025 LLM Policy](https://neurips.cc/Conferences/2025/LLM)
+:::
+
+## Interaktiv: Die KI-Ampel {#sec-ampel}
+
+::: {.nl-aufgabe}
+**Aufgabe:** Ordnen Sie die acht Fälle ein: ohne Angabe erlaubt, erlaubt mit Offenlegung oder unzulässig. Lesen Sie zu jedem Fall die Begründung – und fragen Sie den KI-Tutor (Taste **K**) bei Grenzfällen nach.
+:::
+
+::: {.nn-widget data-widget="kiampel"}
+:::
+
+::: {.vertiefung}
+Die Fälle beruhen auf den Richtlinien von IEEE, Springer Nature, Elsevier, COPE, NeurIPS und der DFG. Zwei Fälle sind bewusst Grenzfälle: Bei KI-generierten Bildern und bei Programmierhilfen unterscheiden sich die Regeln je nach Verlag oder Konferenz. Daraus folgt eine allgemeine Strategie: Wenn Sie unsicher sind, legen Sie den Einsatz offen – eine Offenlegung schadet nie, eine verschwiegene Nutzung kann als Fehlverhalten gewertet werden.
+
+Beachten Sie auch den Unterschied zwischen *erlaubt* und *sinnvoll*: Dass ein LLM zwei Absätze Ihrer Einleitung formulieren darf, heißt nicht, dass das Ergebnis gut ist. Kapitel 3 zeigt, wofür KI beim Schreiben tatsächlich hilft.
+
+**Zur Selbstkontrolle**
+
+1. Bei welchen Fällen unterscheiden sich die Regeln je nach Zielort?
+2. Welche allgemeine Strategie hilft bei Unsicherheit?
+:::
+
+## Wo KI im Forschungsprozess hilft {#sec-kiwo}
+
+| Arbeitsschritt | Chance | Risiko | Kapitel |
+|---|---|---|---|
+| Thema & Frage | Ideen sammeln, Begriffe klären | Scheinwissen | 2 |
+| Recherche | semantische Suche, Zusammenfassungen | erfundene Quellen, Lücken | 2 |
+| Lesen | Erklärungen, Fragen an ein Paper | Fehlinterpretation | 2 |
+| Schreiben | Sprachpolitur, Feedback zur Struktur | fremde Gedanken, Fehler | 3 |
+| Begutachten | Feedback zur eigenen Kritik | Vertraulichkeitsbruch | 4 |
+
+: {.striped}
+
+::: {.vertiefung}
+Generative KI kann in fast jedem Arbeitsschritt helfen – aber in jedem Schritt auf andere Weise schaden. Beim Einstieg in ein Thema erklärt ein Sprachmodell Fachbegriffe und schlägt Suchwörter vor; es kann aber auch plausibel klingendes, falsches Wissen liefern. Bei der Recherche finden KI-Suchdienste Arbeiten, die mit Stichwörtern schwer zu finden sind; reine Chatbots erfinden dagegen nachweislich Quellen (Kapitel 2). Beim Schreiben verbessern Werkzeuge Sprache und Struktur, beim Begutachten können sie eine eigene Kritik verständlicher machen – solange keine vertraulichen Inhalte in fremde Systeme gelangen.
+
+Ein nützliches Leitbild ist, KI wie eine sehr schnelle, belesene, aber unzuverlässige Hilfskraft zu behandeln: Sie geben ihr klar umrissene Aufgaben, prüfen jedes Ergebnis, und die Verantwortung bleibt bei Ihnen. Die folgenden Kapitel ergänzen jeden klassischen Arbeitsschritt um genau diese Perspektive.
+
+**Zur Selbstkontrolle**
+
+1. Nennen Sie für Recherche und Schreiben jeweils eine Chance und ein Risiko von KI.
+2. Was bedeutet das Leitbild „schnelle, aber unzuverlässige Hilfskraft“ praktisch?
+:::
+
+## Kapitel 1 auf einen Blick
+
+- Forschung = **kleine, überprüfbare Beiträge**, sichtbar durch Publikation
+- **Konferenzen** sind in Informatik und Robotik zentral; Ort strategisch wählen
+- **Peer Review** sichert Qualität, **Open Access** macht Ergebnisse frei zugänglich
+- **KI** ist erlaubt, aber: **offenlegen, prüfen, verantworten** – KI ist kein Autor
+
+::: {.vertiefung}
+**Zur Selbstkontrolle** – können Sie …
+
+1. die fünf Beitragstypen nennen und Ihrem Seminarthema einen zuordnen?
+2. den Weg eines Papers von der Einreichung bis zur Veröffentlichung beschreiben?
+3. die Open-Access-Wege Gold, Grün und Diamant unterscheiden?
+4. für drei Arten des KI-Einsatzes sagen, ob und wie Sie ihn offenlegen müssen?
+:::
+
+## Quellen {.quellen .scrollable}
+
+::: {#refs}
+:::

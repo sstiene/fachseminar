@@ -1,0 +1,403 @@
+```{python}
+from fsfig import *
+L = 'de'
+```
+
+## Lernziele
+
+::: {.lernziele .zweispaltig}
+In diesem Kapitel lernen Sie:
+
+- [<span class="nr">4.1</span>Wie Peer Review funktioniert](#sec-review)
+- [<span class="nr">4.2</span>Ein Gutachten schreiben](#sec-gutachten)
+- [<span class="nr">4.3</span>Auf Gutachten antworten](#sec-rebuttal)
+- [<span class="nr">4.4</span>KI in der Begutachtung](#sec-kireview)
+:::
+
+## 4.1 Wie Peer Review funktioniert {#sec-review .unterkapitel}
+
+Rollen, Formen, Grenzen
+
+## Ablauf und Rollen {#sec-ablauf}
+
+```{python}
+#| fig-align: center
+review_zeitplan(L, figsize=(11, 2.9))
+```
+
+- **Programmkomitee** bzw. Herausgeber: wählen Gutachter, entscheiden
+- **Area Chair** / Meta-Reviewer: fasst zusammen, moderiert Diskussion
+- **Gutachter**: bewerten unabhängig, mit **Score** und **Konfidenz**
+
+::: {.vertiefung}
+Bei einer Konferenz wird nach der Einreichungsfrist jedes Paper mehreren Gutachterinnen und Gutachtern zugeteilt – oft nachdem diese angegeben haben, welche Papers sie gern begutachten würden (Bidding). Sie haben einige Wochen Zeit für ihr Gutachten, das neben dem Text meist einen **Score** (etwa von −3 bis +3 oder von „strong reject“ bis „strong accept“) und eine **Konfidenz** enthält: Wie gut kennt sich die Person mit dem Thema aus? Bei vielen Konferenzen folgt eine kurze Rebuttal-Phase, in der die Autorinnen und Autoren auf die Gutachten antworten, danach diskutiert das Programmkomitee.
+
+Größere Konferenzen setzen zusätzlich **Area Chairs** ein, die die Gutachten zu einem Paper zusammenfassen, Widersprüche klären und eine Empfehlung (Meta-Review) abgeben. Bei Zeitschriften übernimmt die Herausgeberin diese Rolle; dort sind mehrere Überarbeitungsrunden üblich. Der dargestellte Zeitplan ist schematisch, aber typisch für große Konferenzen der Informatik.
+
+**Zur Selbstkontrolle**
+
+1. Wozu dient die Angabe der Konfidenz in einem Gutachten?
+2. Welche Aufgabe hat ein Area Chair?
+:::
+
+## Formen des Peer Review {#sec-formen}
+
+| Form | Wer kennt wen? | Vorteil | Nachteil |
+|---|---|---|---|
+| Single-blind | Autoren kennen Gutachter nicht | verbreitet, einfach | Vorurteile gegenüber Autoren möglich |
+| Double-blind | gegenseitig anonym | weniger Voreingenommenheit | Anonymität oft schwer zu wahren |
+| Open | Namen und/oder Gutachten öffentlich | Transparenz, Verantwortung | Gutachter evtl. zurückhaltender |
+| Post-Publication | Kommentare nach Veröffentlichung | laufende Prüfung | unsystematisch |
+
+: {.striped}
+
+::: {.vertiefung}
+Beim **Single-blind**-Verfahren kennen die Gutachter die Namen der Autorinnen, aber nicht umgekehrt – das ist bei vielen Zeitschriften üblich. Beim **Double-blind**-Verfahren sind beide Seiten anonym; das soll Voreingenommenheit gegenüber bekannten oder unbekannten Gruppen verringern und ist bei vielen Informatik-Konferenzen Standard. Für Sie als Autorin heißt das: keine Namen, keine Danksagung mit Förderkennzeichen und keine Selbstzitate in der ersten Person in der Einreichung.
+
+Beim **offenen** Peer Review werden Namen und/oder Gutachten veröffentlicht – auf OpenReview sind etwa die Gutachten der ICLR öffentlich einsehbar. Das schafft Transparenz und macht Gutachter verantwortlich für ihren Ton, kann aber dazu führen, dass Kritik vorsichtiger formuliert wird. **Post-Publication Review** bezeichnet Kommentare und Diskussionen nach der Veröffentlichung, etwa in Foren oder Kommentarfunktionen von Zeitschriften [@sainani].
+
+**Zur Selbstkontrolle**
+
+1. Was müssen Sie bei einer double-blind Einreichung beachten?
+2. Nennen Sie je einen Vor- und Nachteil des offenen Peer Review.
+:::
+
+## Wie verlässlich ist Peer Review? {#sec-verlaesslich}
+
+:::: {.columns}
+::: {.column width="50%"}
+```{python}
+#| fig-align: center
+neurips_konsistenz(L, figsize=(6.4, 3.6))
+```
+:::
+::: {.column width="50%"}
+NeurIPS 2014: 10 % der Papers von **zwei unabhängigen Komitees** begutachtet
+
+- gut darin, **schwache Papers** zu erkennen
+- schwach darin, **die besten** zu erkennen
+- etwa **50 %** der Streuung der Scores subjektiv [@cortes2021]
+:::
+::::
+
+::: {.quelle}
+Werte nach @pineau2020 und @cortes2021
+:::
+
+::: {.vertiefung}
+Bei der NeurIPS-Konferenz 2014 wurden zehn Prozent der Einreichungen zufällig ausgewählt und von zwei unabhängigen Programmkomitees begutachtet. Die Komitees waren sich bei 25,9 Prozent dieser Papers uneinig; von der Liste der angenommenen Papers wäre bei einer Wiederholung mehr als die Hälfte (57 Prozent) anders ausgefallen [@pineau2020]. Cortes und Lawrence kamen bei der Nachuntersuchung zu dem Schluss, dass etwa die Hälfte der Streuung der Gutachterbewertungen subjektiv war und dass das Verfahren gut schwache Papers aussortierte, aber schlecht die besten erkannte [@cortes2021].
+
+Was bedeutet das für Sie? Eine Ablehnung ist kein endgültiges Urteil über die Qualität Ihrer Arbeit – überarbeiten und an anderer Stelle einreichen ist normal. Gleichzeitig zeigt das Experiment, wie wichtig sorgfältige, gut begründete Gutachten sind: Je klarer ein Gutachten argumentiert, desto besser kann das Komitee Widersprüche auflösen.
+
+**Zur Selbstkontrolle**
+
+1. Wie war das NeurIPS-Experiment 2014 aufgebaut, und was kam heraus?
+2. Welche zwei Folgerungen ziehen Sie daraus als Autorin und als Gutachter?
+
+**Weiterlernen**
+
+- 📖 [Cortes & Lawrence (2021): Inconsistency in Conference Peer Review](https://arxiv.org/abs/2109.09774) – frei
+:::
+
+## 4.2 Ein Gutachten schreiben {#sec-gutachten .unterkapitel}
+
+Haltung, Lesedurchgänge, Aufbau
+
+## Die richtige Haltung {#sec-haltung}
+
+**Objektiv · konstruktiv · präzise · höflich · ehrlich**
+
+| statt | besser |
+|---|---|
+| „Tabelle 5 ist völlig irrelevant und zeigt mangelndes Statistikverständnis.“ | „Tabelle 5 enthält Informationen, die für die Aussage nicht nötig sind; zudem ist der Korrelationskoeffizient hier ggf. ungeeignet. Bitte prüfen.“ |
+| „Das Paper ist schlecht geschrieben.“ | „Die Darstellung ließe sich verbessern, z. B. ist in Abschnitt 3 unklar, …“ |
+
+: {.striped}
+
+Die **Arbeit** kritisieren, nicht die Autoren.
+
+::: {.quelle}
+Beispiele frei nach @sainani
+:::
+
+::: {.vertiefung}
+Ein gutes Gutachten ist objektiv, konstruktiv, präzise, höflich und ehrlich. Sainani gibt dafür einen hilfreichen Gedanken mit: Stellen Sie sich vor, am anderen Ende sitzt eine Doktorandin, die die ganze Arbeit gemacht hat und deren Zuversicht und Karriere von Ihrer Kritik abhängen – der Ton zählt [@sainani]. Kritisieren Sie die Arbeit, nicht die Personen. Vermeiden Sie Verallgemeinerungen und nennen Sie konkrete Stellen. Formulieren Sie positiv, wo es geht, und belehren Sie nicht.
+
+Ehrlich heißt aber auch: Schwächen klar benennen. Ein freundliches Gutachten, das gravierende Mängel verschweigt, hilft weder den Autoren noch dem Komitee. Bourne und Korngreen empfehlen außerdem, nur Papers anzunehmen, die Sie fachlich beurteilen können, Interessenkonflikte offenzulegen und Fristen einzuhalten [@bourne2006].
+
+**Zur Selbstkontrolle**
+
+1. Formulieren Sie „Die Experimente sind unzureichend.“ konstruktiv und konkret um.
+2. Warum ist ein zu freundliches Gutachten ebenfalls ein schlechtes Gutachten?
+
+**Weiterlernen**
+
+- 📖 [Bourne & Korngreen (2006): Ten Simple Rules for Reviewers](https://doi.org/10.1371/journal.pcbi.0020110) – frei
+:::
+
+## Erster Lesedurchgang: das große Ganze {#sec-erster}
+
+- Was ist die **Forschungsfrage**? Relevant und interessant?
+- Wie **neu** ist der Beitrag gegenüber der Literatur?
+- Passen die **Schlussfolgerungen** zu den Belegen?
+- Gibt es **gravierende Mängel**? In der KI z. B.:
+  - fehlende oder schwache **Vergleichsverfahren** (Baselines)
+  - **Datenleck** zwischen Trainings- und Testdaten
+  - keine **Ablation**, keine Streuung über mehrere Läufe
+  - Behauptungen **größer als die Belege**
+
+::: {.vertiefung}
+Lesen Sie das Paper zunächst als Ganzes, ähnlich dem zweiten Durchgang aus Kapitel 2. Leitfragen sind: Welche Frage behandelt die Arbeit, und ist sie relevant? Wie originell ist der Beitrag im Vergleich zur veröffentlichten Literatur? Ist das Paper verständlich geschrieben? Folgen die Schlussfolgerungen aus den gezeigten Belegen? Widerspricht die Arbeit dem Stand des Wissens – und wenn ja, sind die Belege stark genug [@wiley_review]?
+
+Vor allem suchen Sie nach **gravierenden Mängeln**, die die Kernaussage gefährden. In KI-Papers sind typisch: fehlende oder unfair eingestellte Vergleichsverfahren, Überschneidungen zwischen Trainings- und Testdaten, fehlende Ablationsstudien (Welcher Teil der Methode bewirkt die Verbesserung?), Ergebnisse aus nur einem Lauf ohne Angabe der Streuung und Behauptungen, die über das Gezeigte hinausgehen. Notieren Sie nach dem ersten Durchgang zwei Absätze: eine Zusammenfassung mit der Forschungsfrage und den Stärken sowie eine Einschätzung der Beiträge mit den größten Mängeln.
+
+**Zur Selbstkontrolle**
+
+1. Nennen Sie vier typische gravierende Mängel in KI-Papers.
+2. Welche zwei Absätze schreiben Sie nach dem ersten Durchgang?
+:::
+
+## Zweiter Lesedurchgang: Details {#sec-zweiter}
+
+Nur nötig, wenn das Paper **keine klare Ablehnung** ist
+
+- Spiegelt der **Titel** den Inhalt?
+- Fasst der **Abstract** die Arbeit zugänglich zusammen?
+- Passt jeder **Abschnitt** zu seiner Aufgabe (Kapitel 3)?
+- Sind **Abbildungen und Tabellen** korrekt, nötig und beschriftet?
+- Stimmen **Zahlen, Einheiten** und **Referenzen**?
+- Ist die **Länge** angemessen, sind die Kernaussagen klar?
+
+::: {.vertiefung}
+Ist das Paper keine klare Ablehnung, folgt ein zweiter, genauerer Durchgang. Jetzt prüfen Sie, ob jeder Abschnitt seine Aufgabe erfüllt – genau die Kriterien aus Kapitel 3: Spiegelt der Titel das Thema, ist der Abstract eigenständig, benennt die Einleitung die Lücke, ist die Methode wiederholbar, trennen die Ergebnisse Messung und Deutung? Sie prüfen Abbildungen und Tabellen, Zahlen und Einheiten sowie die Literaturangaben: Fehlen wichtige Arbeiten, sind Zitate einseitig oder übertrieben?
+
+Notieren Sie Ihre Beobachtungen direkt mit Seitenzahl, Abschnitt oder Zeilennummer. So können die Autorinnen und Autoren jeden Punkt schnell finden – und Sie selbst behalten den Überblick, wenn Sie das Gutachten ausformulieren.
+
+**Zur Selbstkontrolle**
+
+1. Wann können Sie auf den zweiten Durchgang verzichten?
+2. Warum sollten Sie Anmerkungen mit Seiten- oder Zeilenangabe notieren?
+:::
+
+## Aufbau eines Gutachtens {#sec-aufbau-gutachten}
+
+:::: {.columns}
+::: {.column width="50%"}
+**1 · Zusammenfassung**
+
+- worum geht es, was ist der Beitrag?
+- Einordnung in die Literatur
+- **Stärken** zuerst, dann Hauptkritik
+
+**2 · Wesentliche Punkte** (major)
+
+- gravierende Mängel und ihre Folgen
+- fehlende Arbeiten, Ethik
+- was **genau** zu ändern ist
+:::
+::: {.column width="50%"}
+**3 · Kleinere Punkte** (minor)
+
+- Unklarheiten, Zahlen, Einheiten
+- Abbildungen, Referenzen, Sprache
+
+**4 · Empfehlung + Konfidenz**
+
+- Accept / Minor / Major / Reject
+- vertrauliche Hinweise ans Komitee getrennt
+:::
+::::
+
+::: {.vertiefung}
+Oft gibt das Konferenzsystem eine Struktur vor; wenn nicht, bewährt sich diese. In der **Zusammenfassung** zeigen Sie, dass Sie das Paper verstanden haben: Worum geht es, was sind die Ergebnisse, wie ordnet sich die Arbeit in die Literatur ein, ist sie neu oder vor allem bestätigend? Beginnen Sie mit den Stärken – Autoren lesen ein Gutachten eher bis zum Ende, wenn es anerkennt, was gelungen ist –, übertreiben Sie das aber nicht, wenn Sie eine Ablehnung empfehlen.
+
+Unter **wesentlichen Punkten** stehen die gravierenden Mängel mit ihrer Auswirkung auf die Kernaussage, fehlende wichtige Arbeiten, Darstellungsprobleme, die eine Beurteilung erschweren, und mögliche ethische Probleme. Sagen Sie so genau wie möglich, was die Autoren ändern müssten. **Kleinere Punkte** betreffen mehrdeutige Formulierungen, Zahlen- und Einheitenfehler, Abbildungen und Referenzen. Zum Schluss geben Sie Ihre Empfehlung und Ihre Konfidenz an; Bedenken, die nur das Komitee sehen soll (etwa ein Verdacht auf Doppeleinreichung), gehören in die vertraulichen Kommentare [@wiley_review].
+
+**Zur Selbstkontrolle**
+
+1. Warum beginnt die Zusammenfassung mit den Stärken?
+2. Was gehört in die vertraulichen Kommentare an das Komitee?
+:::
+
+## Interaktiv: Im Programmkomitee {#sec-komitee}
+
+::: {.nl-aufgabe}
+**Aufgabe:** Verändern Sie Scores, Konfidenzen und die Annahmeschwelle. Wann wird aus einem Grenzfall eine Annahme? Was sollte das Komitee tun, wenn sich die Gutachten stark widersprechen?
+:::
+
+::: {.nn-widget data-widget="komitee"}
+:::
+
+::: {.vertiefung}
+Das Widget verdichtet drei Gutachten zu einem konfidenzgewichteten Mittelwert und vergleicht ihn mit einer Annahmeschwelle. Das ist bewusst vereinfacht: Echte Komitees rechnen nicht nur, sie lesen die Begründungen, diskutieren und gewichten fundierte Kritik stärker als bloße Zahlen. Trotzdem zeigt das Spiel zwei wichtige Effekte: Ein einzelnes sehr sicheres, stark negatives Gutachten kann eine Annahme blockieren, und weit auseinanderliegende Scores verlangen eine Diskussion.
+
+Für Sie als Gutachter heißt das: Ihr Score allein überzeugt niemanden – Ihre Begründung schon. Und als Autorin sehen Sie, warum ein guter Antwortbrief gerade bei Grenzfällen den Ausschlag geben kann (Abschnitt 4.3). Im Seminar begutachten Sie die Papers Ihrer Kommilitoninnen und Kommilitonen auf genau diese Weise.
+
+**Zur Selbstkontrolle**
+
+1. Warum gewichtet das Komitee Gutachten mit hoher Konfidenz stärker?
+2. Was sollte passieren, wenn ein Gutachten +3 und ein anderes −2 vergibt?
+:::
+
+## 4.3 Auf Gutachten antworten {#sec-rebuttal .unterkapitel}
+
+Überarbeiten und überzeugen
+
+## Gutachten verdichten – in fünf Schritten {#sec-verdichten}
+
+1. Gutachten **offen** lesen
+2. **Abstand** gewinnen – mindestens ein paar Stunden
+3. das eigene Paper im Licht der Gutachten **neu lesen**
+4. Punkt für Punkt **zustimmen oder begründet widersprechen**
+5. Paper **verbessern** und **Antwortbrief** schreiben
+
+Sie müssen nicht alles umsetzen – aber **jede** Ablehnung begründen.
+
+::: {.vertiefung}
+Kritik am eigenen Paper zu lesen, ist unangenehm – auch für erfahrene Forschende. Lesen Sie die Gutachten zunächst offen, ohne sofort zu antworten, und lassen Sie dann einige Stunden vergehen. Mit Abstand lesen Sie Ihr Paper erneut und fragen sich bei jedem Punkt: Hat die Gutachterin recht? Hat sie etwas missverstanden – und wenn ja, warum? Missverständnisse sind oft ein Hinweis, dass der Text an dieser Stelle unklar ist.
+
+Sie müssen nicht jeder Empfehlung folgen – es ist Ihr Paper, vertreten Sie es selbstbewusst. Aber Sie müssen jede Empfehlung ernst nehmen und begründen, warum Sie etwas nicht umsetzen. Aus Sicht des Programmkomitees zählt am Ende, ob die wesentlichen Kritikpunkte überzeugend ausgeräumt wurden.
+
+**Zur Selbstkontrolle**
+
+1. Warum ist ein Missverständnis des Gutachters oft ein Hinweis auf ein Problem im Text?
+2. Was tun Sie mit einer Empfehlung, die Sie nicht umsetzen wollen?
+:::
+
+## Der Antwortbrief {#sec-antwortbrief}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Aufbau**
+
+1. Dank und **Zusammenfassung der Änderungen**
+2. **jeder Kommentar** vollständig zitiert
+3. Antwort: was geändert wurde, **wo** (Seite, Abschnitt)
+4. neuer Text als Zitat
+:::
+::: {.column width="50%"}
+**Ton und Haltung**
+
+- höflich und respektvoll – **immer**
+- auf **alle** Punkte antworten
+- Belege statt Behauptungen
+- Änderungen im Paper **auffindbar** machen
+:::
+::::
+
+::: {.quelle}
+nach @noble2017
+:::
+
+::: {.vertiefung}
+Der Antwortbrief (response letter, rebuttal) ist ein eigenständiges Dokument, das zusammen mit der überarbeiteten Fassung eingereicht wird. Noble empfiehlt, ihn mit einer kurzen Zusammenfassung der wichtigsten Änderungen zu beginnen – neue Analysen, neue Experimente, Punkte, die mehrere Gutachter angesprochen haben – und danach die vollständigen Gutachten mit Ihren Antworten Punkt für Punkt einzufügen [@noble2017]. Zu jeder Antwort gehört, was Sie geändert haben und wo im Paper das zu finden ist, idealerweise mit dem neuen Text als Zitat.
+
+Bleiben Sie in jeder Antwort höflich und respektvoll – auch wenn Sie überzeugt sind, dass ein Gutachter Unrecht hat; Ihr Ziel ist, zu überzeugen, nicht zu gewinnen. Antworten Sie auf alle Punkte, auch die kleinen, und belegen Sie Widerspruch mit Argumenten, Daten oder Literatur. Bei Konferenzen mit kurzer Rebuttal-Phase ist der Platz oft begrenzt: Konzentrieren Sie sich dann auf die Punkte, die über die Entscheidung bestimmen.
+
+**Zur Selbstkontrolle**
+
+1. Womit beginnt ein guter Antwortbrief?
+2. Wie gehen Sie mit einem Kommentar um, den Sie für falsch halten?
+
+**Weiterlernen**
+
+- 📖 [Noble (2017): Ten simple rules for writing a response to reviewers](https://doi.org/10.1371/journal.pcbi.1005730) – frei
+:::
+
+## 4.4 KI in der Begutachtung {#sec-kireview .unterkapitel}
+
+Vertraulichkeit zuerst
+
+## Was in der Begutachtung gilt {#sec-kiregeln-review}
+
+| | erlaubt | nicht erlaubt |
+|---|---|---|
+| **DFG** (Anträge, 2026) | Literatur recherchieren, eigene Notizen ausformulieren, Sprache – mit Offenlegung | maßgebliche Teile erzeugen lassen; Inhalte in speichernde/trainierende Dienste |
+| **IEEE** | – | Inhalte über öffentliche Plattformen verarbeiten |
+| **Elsevier** | – | Manuskript hochladen; KI zur Unterstützung der Begutachtung |
+| **Springer Nature** | – | Manuskript hochladen |
+| **NeurIPS 2025** | Konzepte nachschlagen, eigene Formulierung prüfen | Paper oder Code mit einem LLM teilen |
+
+: {.striped}
+
+::: {.quelle}
+nach @dfg2026begutachtung, @ieee2025ai, @elsevier2026ai, @springer2026ai, @neurips2025llm (Stand Dez. 2026)
+:::
+
+::: {.vertiefung}
+Für die Begutachtung gelten strengere Regeln als für das eigene Schreiben, weil Manuskripte und Anträge **vertraulich** sind. IEEE wertet es als Vertraulichkeitsbruch, Inhalte eines Manuskripts über eine öffentliche Plattform zu verarbeiten, um Text für ein Gutachten zu erzeugen [@ieee2025ai]. Elsevier untersagt Gutachtern, Manuskripte oder Teile davon in KI-Werkzeuge hochzuladen, und schließt KI-Unterstützung bei der Begutachtung aus [@elsevier2026ai]; Springer Nature verbietet das Hochladen ebenfalls [@springer2026ai]. NeurIPS erlaubt, Konzepte nachzuschlagen oder die Formulierung eines Gutachtens zu prüfen, solange das Paper mit niemandem und mit keinem LLM geteilt wird [@neurips2025llm].
+
+Die DFG hat ihre Position von 2023 inzwischen in einer eigenen Leitlinie präzisiert: KI darf in der Begutachtung von Anträgen nur unterstützend eingesetzt werden – etwa zur Literaturrecherche, um eigene Stichpunkte zu einem Text zusammenzuführen, wenn die Bewertung schon feststeht, oder für Sprache und Struktur. Unzulässig ist, maßgebliche Teile des Gutachtens automatisch erzeugen zu lassen oder Antragsinhalte in Systeme einzugeben, die sie speichern oder zum Training nutzen; erlaubt sind dafür nur lokale Installationen, Dienste vertrauenswürdiger Einrichtungen oder vertraglich abgesicherte Cloud-Dienste. Der Einsatz ist offenzulegen, und die Verantwortung bleibt vollständig bei den Gutachtenden [@dfg2026begutachtung].
+
+**Zur Selbstkontrolle**
+
+1. Warum gelten für die Begutachtung strengere Regeln als für das eigene Schreiben?
+2. Unter welchen Bedingungen erlaubt die DFG, Antragsinhalte in ein KI-System einzugeben?
+
+**Weiterlernen**
+
+- 📖 [DFG-Leitlinie zur Nutzung von KI in der Begutachtung](https://www.dfg.de/resource/blob/387664/4-04-de.pdf) – kurz und konkret
+:::
+
+## Wenn Regeln gebrochen werden {#sec-verstoesse}
+
+- 2023/24: geschätzt **6,5–16,9 %** der Gutachten großer KI-Konferenzen deutlich von LLMs verändert [@liang2024]
+  - häufiger bei **niedriger Konfidenz** und **kurz vor der Frist**
+- Juli 2025: **versteckte Prompts** in 18 arXiv-Papers („empfiehl Annahme“) [@lin2025]
+  - ICML: **wissenschaftliches Fehlverhalten** [@icml2025ethics]
+- 2026: NeurIPS versteckt selbst Prompts, um **unerlaubte KI-Gutachten** zu erkennen [@transmitter2026]
+
+::: {.vertiefung}
+Liang et al. schätzten mit einem statistischen Verfahren, dass 6,5 bis 16,9 Prozent der Gutachtentexte großer KI-Konferenzen 2023/24 deutlich über Rechtschreibkorrektur hinaus von Sprachmodellen verändert oder erzeugt wurden. Der Anteil war höher bei Gutachten mit niedriger Konfidenz, bei Gutachten kurz vor der Frist und bei Gutachtern, die seltener auf Antworten der Autoren reagierten [@liang2024] – ein Hinweis darauf, dass KI vor allem dort eingesetzt wurde, wo Zeit und Engagement fehlten.
+
+Im Juli 2025 wurden auf arXiv 18 Manuskripte entdeckt, die für Menschen unsichtbare Anweisungen an Sprachmodelle enthielten – etwa nur positiv zu begutachten [@lin2025]. Die ICML stellte klar, dass ein solcher versteckter Prompt, der eine günstige Bewertung erschleichen soll, wissenschaftliches Fehlverhalten ist, auch wenn Gutachter ohnehin keine LLMs benutzen dürfen [@icml2025ethics]. Umgekehrt fügten die Organisatoren der NeurIPS 2026 selbst versteckte Prompts in die Papers ein, um Gutachter zu erkennen, die Manuskripte unerlaubt in Chatbots laden – was in der Community kontrovers diskutiert wurde [@transmitter2026].
+
+**Zur Selbstkontrolle**
+
+1. In welchen Situationen wurde KI laut Liang et al. besonders häufig für Gutachten genutzt?
+2. Warum ist ein versteckter Prompt in einem eigenen Paper Fehlverhalten?
+:::
+
+## KI als Feedback, nicht als Gutachter {#sec-kifeedback}
+
+- ICLR 2025: KI-Agent gibt Gutachtern **optionales Feedback** zu vagen oder unprofessionellen Kommentaren [@iclrblog2024]
+  - **26,6 %** überarbeiteten ihr Gutachten, im Mittel **+80 Wörter**, informativer [@iclrblog2025; @thakkar2025]
+- Die KI **schreibt keine Gutachten** und entscheidet nicht
+- Für Sie: KI-Feedback zum **eigenen Paper vor der Einreichung** – mit Diensten, deren Datenschutz Sie kennen
+- Fremde Manuskripte: **nur in erlaubten, vertraulichen Umgebungen**
+
+::: {.vertiefung}
+Dass KI die Begutachtung auch verbessern kann, zeigt ein großes Experiment bei der ICLR 2025: Ein System aus mehreren Sprachmodellen gab Gutachtern optionales Feedback, wenn Kommentare vage waren, Inhalte des Papers übersahen oder unprofessionell formuliert waren. Das System schrieb keine Gutachten und veränderte nichts selbst; das Feedback sahen nur die Gutachter und die Programmleitung [@iclrblog2024]. Rund 27 Prozent der Gutachter, die Feedback erhielten, überarbeiteten ihr Gutachten, das im Mittel um etwa 80 Wörter länger und nach Einschätzung unabhängiger Forschender informativer wurde [@iclrblog2025; @thakkar2025].
+
+Für Sie ergibt sich daraus eine klare Linie: KI ist als Feedback-Werkzeug wertvoll – für Ihr eigenes Paper vor der Einreichung („Lies mein Paper wie ein kritischer Gutachter“) und für die Formulierung Ihrer eigenen Kritik, ohne fremde Inhalte preiszugeben. Das Urteil über fremde Arbeit bleibt Ihre Aufgabe. Fremde Manuskripte gehören nur in Umgebungen, die der Veranstalter ausdrücklich erlaubt – im Seminar klären wir, welche das sind.
+
+**Zur Selbstkontrolle**
+
+1. Was tat der Feedback-Agent bei der ICLR 2025, und was tat er ausdrücklich nicht?
+2. Wie können Sie KI-Feedback für Ihr eigenes Paper regelkonform nutzen?
+
+**Weiterlernen**
+
+- 🌐 [ICLR-Blog: Leveraging LLM feedback to enhance review quality](https://blog.iclr.cc/2025/04/15/leveraging-llm-feedback-to-enhance-review-quality/)
+:::
+
+## Kapitel 4 auf einen Blick
+
+- Peer Review: **Rollen**, Score + Konfidenz, single-/double-blind/open – **nicht unfehlbar**
+- Gutachten: **objektiv, konstruktiv, präzise, höflich, ehrlich**; Zusammenfassung · major · minor · Empfehlung
+- Antwortbrief: **jeder Punkt**, Änderungen **auffindbar**, Ablehnungen **begründet**
+- **KI**: fremde Manuskripte sind **vertraulich**; KI als Feedback ja, als Gutachter nein
+
+::: {.vertiefung}
+**Zur Selbstkontrolle** – können Sie …
+
+1. Ablauf und Rollen einer Konferenzbegutachtung beschreiben?
+2. ein Gutachten mit Zusammenfassung, wesentlichen und kleineren Punkten verfassen?
+3. einen Antwortbrief nach den Regeln von Noble aufbauen?
+4. erklären, warum Sie ein fremdes Manuskript nicht in einen öffentlichen Chatbot laden dürfen?
+:::
+
+## Quellen {.quellen .scrollable}
+
+::: {#refs}
+:::

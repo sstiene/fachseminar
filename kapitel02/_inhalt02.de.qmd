@@ -1,0 +1,421 @@
+```{python}
+from fsfig import *
+L = 'de'
+```
+
+## Lernziele
+
+::: {.lernziele .zweispaltig}
+In diesem Kapitel lernen Sie:
+
+- [<span class="nr">2.1</span>Von der Frage zur Suchstrategie](#sec-frage)
+- [<span class="nr">2.2</span>Suchen und Schneeballverfahren](#sec-suchen)
+- [<span class="nr">2.3</span>Lesen, bewerten, verwalten](#sec-lesen)
+- [<span class="nr">2.4</span>KI-gestützte Recherche](#sec-kirecherche)
+:::
+
+## 2.1 Von der Frage zur Suchstrategie {#sec-frage .unterkapitel}
+
+Erst denken, dann suchen
+
+## Warum recherchieren? {#sec-warum}
+
+- den **Stand des Wissens** kennenlernen
+- nicht wiederholen, was **andere schon gemacht** haben
+- **Lücken** und offene Probleme finden
+- **Methode** und theoretischen Rahmen begründen
+- zeigen, wie die eigene Arbeit **sich einordnet** und was sie Neues beiträgt
+
+::: {.vertiefung}
+Literaturrecherche ist das systematische Vorgehen, um die für eine Forschungsfrage relevante Literatur zu finden. Sie steht am Anfang jedes Projekts – und begleitet es bis zum Schluss. Sie lernen den aktuellen Wissensstand kennen, stellen sicher, dass Ihre Idee nicht längst veröffentlicht ist, und entdecken offene Probleme, an denen Ihre Arbeit ansetzen kann. Gleichzeitig liefert die Literatur Methoden, Datensätze und Bewertungsmaßstäbe, die Sie übernehmen oder bewusst anders wählen.
+
+Im fertigen Paper zeigt der Abschnitt zu verwandten Arbeiten (Related Work) Ihren Leserinnen und Lesern, wie Ihre Arbeit mit der bestehenden Forschung zusammenhängt und welche neue Einsicht sie liefert. Gutachterinnen und Gutachter prüfen genau diesen Abschnitt kritisch: Fehlen wichtige Arbeiten, wirkt das ganze Paper weniger glaubwürdig.
+
+**Zur Selbstkontrolle**
+
+1. Nennen Sie drei Gründe, warum eine Recherche am Projektanfang steht.
+2. Warum achten Gutachter besonders auf den Abschnitt zu verwandten Arbeiten?
+:::
+
+## Forschungsfrage und Schlüsselwörter {#sec-frage-kw}
+
+:::: {.columns}
+::: {.column width="52%"}
+1. **Thema eingrenzen**: Gegenstand, Kontext, Ziel
+2. **Ziel in einem Satz**: „Ziel dieses Papers ist …“
+3. **4–6 Schlüsselwörter** festlegen
+4. **Synonyme und Oberbegriffe** sammeln
+5. regelmäßig **nachschärfen**
+:::
+::: {.column width="48%"}
+**Beispiel (Übung aus dem Seminar)**
+
+Welche aktuellen Arbeiten zur Landwirtschaft bauen auf *Probabilistic Robotics* von S. Thrun auf?
+
+→ *probabilistic localization*, *agricultural robot*, *particle filter*, *field robot*, *SLAM*
+:::
+::::
+
+::: {.vertiefung}
+Eine gute Recherche beginnt mit einer klaren Frage. Grenzen Sie das Thema ein: Worum geht es (Gegenstand), wo (Anwendungskontext) und mit welchem Ziel (Übersicht, Vergleich, Lücke)? Halten Sie das Ziel in einem Satz fest und legen Sie vier bis sechs Schlüsselwörter fest. Gut formulierte Ziele sind konkret und überprüfbar – angelehnt an die SMART-Kriterien (spezifisch, messbar, erreichbar, relevant, terminiert).
+
+Zu jedem Schlüsselwort sammeln Sie Synonyme, englische Fachbegriffe und Oberbegriffe – Forschende verschiedener Communities benennen dasselbe oft unterschiedlich („Feldroboter“, *field robot*, *agricultural robot*, *autonomous tractor*). Rechnen Sie damit, Ihre Frage nach den ersten Funden nachzuschärfen; das ist kein Fehler, sondern Teil des Prozesses. Im Beispiel liefert ein klassisches Grundlagenwerk der Robotik den Startpunkt, und die Frage zielt auf neuere Arbeiten, die darauf aufbauen – eine typische Aufgabe für die Vorwärtssuche (Abschnitt 2.2).
+
+**Zur Selbstkontrolle**
+
+1. Formulieren Sie Ziel und Schlüsselwörter für Ihr Seminarthema.
+2. Warum brauchen Sie für jedes Schlüsselwort Synonyme?
+:::
+
+## Suchanfragen bauen {#sec-boolesch}
+
+| Operator | Wirkung | Beispiel |
+|---|---|---|
+| `AND` | beide Begriffe | `weed AND detection` |
+| `OR` | mindestens einer (Synonyme) | `"field robot" OR "agricultural robot"` |
+| `NOT` | ausschließen | `localization NOT indoor` |
+| `"…"` | genaue Phrase | `"particle filter"` |
+| `*` | Wortstamm | `robot*` → robot, robots, robotic |
+
+: {.striped}
+
+**Suchprotokoll** führen: Datenbank, Datum, Suchanfrage, Treffer, Auswahl.
+
+::: {.vertiefung}
+Datenbanken verstehen Boolesche Operatoren: `AND` verengt die Suche, `OR` erweitert sie um Synonyme, `NOT` schließt Begriffe aus. Anführungszeichen erzwingen eine genaue Phrase, das Sternchen sucht nach Wortanfängen. Eine typische Anfrage verknüpft Synonymgruppen mit `AND`: `("field robot" OR "agricultural robot") AND ("particle filter" OR "Monte Carlo localization")`. Viele Datenbanken erlauben zusätzlich, nur in Titel und Abstract zu suchen oder nach Jahr, Dokumenttyp und Fachgebiet zu filtern. Die genaue Syntax unterscheidet sich zwischen Datenbanken – ein Blick in die Hilfeseite lohnt sich.
+
+Führen Sie von Anfang an ein **Suchprotokoll**: In welcher Datenbank haben Sie wann mit welcher Anfrage gesucht, wie viele Treffer gab es, und welche haben Sie ausgewählt? Das macht Ihre Recherche nachvollziehbar, verhindert doppelte Arbeit und ist bei systematischen Übersichtsarbeiten Pflicht. Wenn Sie KI-Werkzeuge nutzen, gehören auch diese ins Protokoll (Abschnitt 2.4).
+
+**Zur Selbstkontrolle**
+
+1. Bauen Sie eine Suchanfrage mit zwei Synonymgruppen für Ihr Thema.
+2. Welche Angaben gehören in ein Suchprotokoll?
+:::
+
+## 2.2 Suchen und Schneeballverfahren {#sec-suchen .unterkapitel}
+
+Datenbanken und der Literaturgraph
+
+## Wo suchen? {#sec-wo}
+
+| Quelle | Stärke | Beachten |
+|---|---|---|
+| **Google Scholar** | sehr breit, findet auch graue Literatur | Auswahl intransparent |
+| **Semantic Scholar** | frei, Zitationsgraph, KI-Kurzfassungen | Lücken bei manchen Verlagen |
+| **IEEE Xplore**, **ACM DL** | Kernquellen für Technik und Informatik | Volltext über Hochschulzugang |
+| **Scopus**, **Web of Science** | kuratiert, gute Filter | Lizenz über die Bibliothek |
+| **dblp** | vollständige Informatik-Bibliographie | nur Metadaten |
+| **arXiv** | neueste Preprints | nicht begutachtet |
+
+: {.striped}
+
+::: {.vertiefung}
+Keine Datenbank ist vollständig, deshalb kombinieren Sie mehrere. **Google Scholar** ist der breiteste Einstieg und findet auch Abschlussarbeiten und technische Berichte, legt aber nicht offen, wie es Treffer auswählt und sortiert. **Semantic Scholar** ist frei, zeigt Zitationsbeziehungen und bietet KI-generierte Einzeiler-Zusammenfassungen. **IEEE Xplore** und die **ACM Digital Library** sind für Technik und Informatik zentral; Volltexte erhalten Sie meist über den Zugang Ihrer Hochschule (im Campusnetz oder per VPN). **Scopus** und **Web of Science** sind kuratierte, lizenzpflichtige Datenbanken mit guten Filtern und Zitationsanalysen.
+
+Für die Informatik ist **dblp** besonders nützlich: eine sorgfältig gepflegte Bibliographie der Informatik-Veröffentlichungen, ideal um alle Arbeiten einer Autorin oder einer Konferenz zu finden und saubere BibTeX-Einträge zu bekommen. **arXiv** liefert die neuesten Arbeiten oft Monate vor der begutachteten Fassung – mit dem Vorbehalt aus Kapitel 1.
+
+**Zur Selbstkontrolle**
+
+1. Warum sollten Sie mindestens zwei verschiedene Datenbanken nutzen?
+2. Wofür eignet sich dblp besonders?
+
+**Weiterlernen**
+
+- 🌐 [dblp](https://dblp.org/) – Informatik-Bibliographie mit BibTeX-Export
+- 🌐 [Semantic Scholar](https://www.semanticscholar.org/) – freie Suchmaschine mit Zitationsgraph
+:::
+
+## Literatur ist ein Graph {#sec-graph}
+
+```{python}
+#| fig-align: center
+schneeball(L, figsize=(10, 4.2))
+```
+
+Schneeballverfahren: **rückwärts** über Referenzen, **vorwärts** über Zitationen [@wohlin2014]
+
+::: {.vertiefung}
+Papers zitieren ältere Papers – zusammen bilden sie einen gerichteten Graphen. Das **Schneeballverfahren** nutzt diese Struktur: Ausgehend von einem oder mehreren guten Startpapers durchsuchen Sie **rückwärts** deren Literaturverzeichnis (ältere Grundlagen) und **vorwärts** die Arbeiten, die das Startpaper zitieren (neuere Weiterentwicklungen). Mit den neu gefundenen relevanten Papers wiederholen Sie den Schritt, bis keine neuen relevanten Arbeiten mehr auftauchen. Wohlin hat dafür Richtlinien formuliert und gezeigt, dass Schneeballsuche als erste Suchstrategie eine gute Alternative zur reinen Datenbanksuche sein kann [@wohlin2014].
+
+Werkzeuge wie Connected Papers, Litmaps, Inciteful oder ResearchRabbit visualisieren diesen Graphen und schlagen verwandte Arbeiten vor; die Vorwärtssuche bieten Google Scholar („Zitiert von“) und Semantic Scholar an. Watson und Webster beschreiben die Literatur ausdrücklich als Graphen aus Konzepten und Arbeiten und empfehlen, Übersichtsarbeiten entlang dieser Struktur aufzubauen [@watson2020].
+
+**Zur Selbstkontrolle**
+
+1. Was finden Sie mit der Rückwärtssuche, was mit der Vorwärtssuche?
+2. Wann können Sie die Schneeballsuche beenden?
+
+**Weiterlernen**
+
+- 🌐 [Connected Papers](https://www.connectedpapers.com/) – Graph ähnlicher Arbeiten zu einem Startpaper
+- 🌐 [Litmaps](https://www.litmaps.com/) – Zitationskarten im Zeitverlauf
+- 🌐 [Inciteful](https://inciteful.xyz/) – freier Zitationsgraph mit Ranking
+:::
+
+## Interaktiv: Ausgewogen recherchieren {#sec-litgraph}
+
+::: {.nl-aufgabe}
+**Aufgabe:** Starten Sie beim markierten Paper. Erweitern Sie die Suche rückwärts und vorwärts, bis alle drei Themenstränge abgedeckt sind. Wann reicht der Graph allein nicht aus?
+:::
+
+::: {.nn-widget data-widget="litgraph"}
+:::
+
+::: {.vertiefung}
+Der Graph enthält 18 fiktive Papers aus drei Themensträngen. Wenn Sie nur vom Startpaper aus der Navigation in der Feldrobotik weitergehen, finden Sie schnell viele Arbeiten aus diesem Strang und etwas Grundlagenliteratur zur Lokalisierung – der Strang zur Deep-Learning-Wahrnehmung bleibt aber lange unsichtbar, weil er kaum mit den anderen verknüpft ist. Genau das ist ein typischer Fehler: eine **unausgewogene Recherche**, die nur einen Teil des relevanten Graphen abdeckt.
+
+Abhilfe schaffen eine zusätzliche **Stichwortsuche** zu dem fehlenden Aspekt oder ein **zweites Startpaper** aus einer anderen Community. Achten Sie in Ihrer eigenen Recherche darauf, dass Ihre Quellen alle Teilaspekte Ihrer Frage abdecken, unterschiedliche Gruppen und Methoden berücksichtigen und sowohl Grundlagen als auch aktuelle Arbeiten enthalten.
+
+**Zur Selbstkontrolle**
+
+1. Warum bleibt ein Themenstrang bei reiner Schneeballsuche unentdeckt?
+2. Mit welchen zwei Maßnahmen gleichen Sie eine unausgewogene Recherche aus?
+:::
+
+## Narrativ oder systematisch? {#sec-systematisch}
+
+:::: {.columns}
+::: {.column width="45%"}
+- **Narrative Übersicht**: Auswahl nach Expertise, schnell, angreifbar
+- **Systematische Übersicht**: vorab festgelegte Suche, Ein- und Ausschlusskriterien, dokumentierte Auswahl [@page2021]
+- Im Seminar: **dokumentierte Suche** mit klaren Kriterien
+:::
+::: {.column width="55%"}
+```{python}
+#| fig-align: center
+prisma_fluss(L, figsize=(7.2, 3.4))
+```
+:::
+::::
+
+::: {.quelle}
+Flussdiagramm angelehnt an PRISMA 2020 [@page2021], Beispielwerte
+:::
+
+::: {.vertiefung}
+Eine **narrative Übersicht** wählt die Literatur nach der Erfahrung der Autorinnen und Autoren aus. Das geht schnell und kann sehr gut lesbar sein, ist aber angreifbar: Leser können nicht nachvollziehen, warum bestimmte Arbeiten fehlen. Eine **systematische Übersicht** legt vorab fest, in welchen Datenbanken mit welchen Anfragen gesucht wird und nach welchen Kriterien Arbeiten ein- oder ausgeschlossen werden; jeder Auswahlschritt wird dokumentiert. Der Berichtsstandard PRISMA 2020 beschreibt, welche Angaben dazu gehören, und enthält ein Flussdiagramm, das die Zahl der Arbeiten in jedem Schritt zeigt [@page2021].
+
+Für eine Seminararbeit ist eine vollständige systematische Übersicht meist zu aufwendig. Ein guter Mittelweg: Sie dokumentieren Ihre Suche (Datenbanken, Anfragen, Datum), formulieren wenige klare Ein- und Ausschlusskriterien (etwa Zeitraum, Anwendungsgebiet, begutachtete Arbeiten) und ergänzen per Schneeballsuche. Die Zahlen im Diagramm sind erfundene Beispielwerte; sie zeigen aber realistisch, dass am Ende nur ein kleiner Teil der Treffer wirklich relevant ist.
+
+**Zur Selbstkontrolle**
+
+1. Was unterscheidet eine systematische von einer narrativen Übersicht?
+2. Welche drei Angaben machen Ihre Seminarrecherche nachvollziehbar?
+
+**Weiterlernen**
+
+- 📖 [Page et al. (2021): The PRISMA 2020 statement](https://doi.org/10.1136/bmj.n71) – frei zugänglich
+:::
+
+## 2.3 Lesen, bewerten, verwalten {#sec-lesen .unterkapitel}
+
+Viele Papers in kurzer Zeit
+
+## Lesen in drei Durchgängen {#sec-dreipass}
+
+```{python}
+#| fig-align: center
+drei_durchgaenge(L, figsize=(11, 3.0))
+```
+
+Nach dem 1. Durchgang beantworten Sie die **fünf C**: Category, Context, Correctness, Contributions, Clarity [@keshav2007]
+
+::: {.vertiefung}
+Keshav empfiehlt, ein Paper nicht von vorn bis hinten durchzuarbeiten, sondern in bis zu drei Durchgängen zu lesen [@keshav2007]. Der **erste Durchgang** dauert fünf bis zehn Minuten: Titel, Abstract und Einleitung sorgfältig lesen, die Überschriften überfliegen, das Fazit lesen und das Literaturverzeichnis auf bekannte Arbeiten durchsehen. Danach sollten Sie die fünf C beantworten können: Um welche Art von Paper handelt es sich (Category)? Auf welche Arbeiten baut es auf (Context)? Wirken die Annahmen plausibel (Correctness)? Was sind die Beiträge (Contributions)? Ist es gut geschrieben (Clarity)?
+
+Viele Papers legen Sie nach dem ersten Durchgang begründet beiseite. Im **zweiten Durchgang** (bis etwa eine Stunde) lesen Sie genauer, betrachten Abbildungen und Tabellen kritisch, notieren Kernaussagen und offene Fragen und markieren Referenzen, die Sie noch lesen müssen. Den **dritten Durchgang** brauchen Sie nur für Arbeiten, die zentral für Ihr Thema sind oder die Sie begutachten: Sie bauen die Arbeit gedanklich nach, hinterfragen jede Annahme und überlegen, wie Sie sie selbst umgesetzt hätten.
+
+**Zur Selbstkontrolle**
+
+1. Was lesen Sie im ersten Durchgang, und wie lange dauert er?
+2. Für welche Papers lohnt sich der dritte Durchgang?
+
+**Weiterlernen**
+
+- 📖 [Keshav (2007): How to Read a Paper](https://doi.org/10.1145/1273445.1273458) – zwei Seiten, Pflichtlektüre
+:::
+
+## Viele Papers in kurzer Zeit {#sec-viele}
+
+:::: {.columns}
+::: {.column width="48%"}
+**Gruppenmethode** (z. B. „18 Papers in 90 Minuten“)
+
+1. Papers aufteilen, jede Person liest im 1. Durchgang
+2. Steckbrief: Frage · Methode · Ergebnis · Relevanz
+3. gemeinsam an einer Tafel **clustern**
+4. Lücken und Schwerpunkte erkennen
+:::
+::: {.column width="52%"}
+**Konzeptmatrix** [@webster2002]
+
+| Paper | Konzept A | Konzept B | Konzept C |
+|---|---|---|---|
+| Müller 2019 | ✓ | | ✓ |
+| Chen 2021 | ✓ | ✓ | |
+| Rossi 2023 | | ✓ | ✓ |
+
+: {.striped}
+:::
+::::
+
+::: {.vertiefung}
+Im Seminar arbeiten Sie sich in kurzer Zeit in ein neues Gebiet ein. Bewährt hat sich eine Gruppenmethode: Die Gruppe teilt eine größere Zahl von Papers auf, jede Person liest ihre Papers im ersten Durchgang und füllt einen kurzen Steckbrief aus – Forschungsfrage, Methode, Hauptergebnis, Relevanz für das eigene Thema. Anschließend ordnet die Gruppe die Steckbriefe gemeinsam an einer (digitalen) Tafel nach Themen. So entsteht in einer Sitzung ein erster Überblick, und es wird sichtbar, wo es viele Arbeiten gibt und wo Lücken sind.
+
+Für die Auswertung empfehlen Webster und Watson eine **Konzeptmatrix**: Zeilen sind Papers, Spalten die zentralen Konzepte Ihres Themas, und Sie markieren, welches Paper welches Konzept behandelt [@webster2002]. Die Matrix hilft, eine Übersicht nach Konzepten statt nach Autoren zu gliedern („Ansatz A wird von … verfolgt“ statt „Müller hat …, Chen hat …“), und zeigt Lücken direkt als leere Spalten. Die Beispielzeilen sind fiktiv.
+
+**Zur Selbstkontrolle**
+
+1. Welche vier Angaben gehören in einen Paper-Steckbrief?
+2. Warum ist eine konzeptzentrierte Gliederung besser als eine autorenzentrierte?
+:::
+
+## Quellen bewerten {#sec-bewerten}
+
+- **Begutachtet?** Zeitschrift/Konferenz oder Preprint, Blog, Firmenseite
+- **Ort**: angesehene Community oder unbekannter Verlag?
+- **Belege**: nachvollziehbare Methode, Vergleich mit dem Stand der Technik
+- **Reproduzierbarkeit**: Code und Daten verfügbar?
+- **Aktualität** und **Zitationen** – Zitationen im Kontext lesen
+- **Zurückgezogen?** (Retraction) · **Interessenkonflikte?**
+
+::: {.vertiefung}
+Nicht jede Quelle ist gleich belastbar. Prüfen Sie zuerst, ob die Arbeit begutachtet ist und an einem seriösen Ort erschienen ist (Kapitel 1). Dann den Inhalt: Ist die Methode so beschrieben, dass man sie nachvollziehen kann? Wird mit dem Stand der Technik verglichen, und sind die Vergleiche fair? Sind Code und Daten verfügbar? Gerade in der KI hängen Ergebnisse oft stark von Details der Implementierung und der Daten ab.
+
+Zitationszahlen zeigen Aufmerksamkeit, nicht automatisch Qualität: Ein Paper kann auch häufig zitiert werden, weil andere ihm widersprechen. Werkzeuge wie scite zeigen, ob eine Arbeit zustimmend oder widersprechend zitiert wird. Prüfen Sie außerdem, ob eine Arbeit zurückgezogen wurde – Verlage kennzeichnen das auf der Artikelseite, und die Datenbank von Retraction Watch sammelt solche Fälle. Achten Sie schließlich auf Interessenkonflikte, etwa wenn ein Hersteller sein eigenes Produkt bewertet.
+
+**Zur Selbstkontrolle**
+
+1. Warum ist eine hohe Zitationszahl allein kein Qualitätsbeweis?
+2. Nennen Sie drei Prüffragen für ein KI-Paper mit sehr guten Ergebnissen.
+
+**Weiterlernen**
+
+- 🌐 [scite](https://scite.ai/) – zeigt, wie Arbeiten zitiert werden (zustimmend/widersprechend)
+- 🌐 [Retraction Watch](https://retractionwatch.com/) – Berichte und Datenbank zu zurückgezogenen Arbeiten
+:::
+
+## Literatur verwalten {#sec-verwalten}
+
+- **Literaturverwaltung** von Anfang an: Zotero, JabRef, Citavi …
+- **BibTeX** für LaTeX/Overleaf – Einträge aus dblp oder per DOI
+- **Notizen** und Steckbriefe direkt beim Eintrag
+- **Gemeinsame Bibliothek** für die Gruppe
+- **Zitierschlüssel** einheitlich: `autorJahrStichwort`
+
+::: {.vertiefung}
+Spätestens nach zwanzig Papers verlieren Sie ohne System den Überblick. Eine Literaturverwaltung wie Zotero (frei), JabRef (frei, BibTeX-nativ) oder Citavi (häufig über Hochschullizenz) speichert Metadaten, PDFs und Notizen und erzeugt Literaturverzeichnisse in jedem Zitierstil. Für LaTeX und Overleaf exportieren Sie eine BibTeX-Datei; saubere Einträge erhalten Sie aus dblp oder über den DOI, statt sie von Hand abzutippen.
+
+Legen Sie für Ihre Seminargruppe eine gemeinsame Bibliothek an, damit alle denselben Stand haben, und schreiben Sie Ihre Steckbriefe als Notiz direkt zum Eintrag. Ein einheitliches Schema für Zitierschlüssel (etwa `keshav2007reading`) erleichtert das Schreiben. Prüfen Sie importierte Einträge stichprobenartig – automatische Metadaten enthalten oft Fehler bei Groß- und Kleinschreibung, Konferenznamen oder Seitenzahlen.
+
+**Zur Selbstkontrolle**
+
+1. Warum sollten Sie BibTeX-Einträge nicht von Hand abtippen?
+2. Welche Vorteile hat eine gemeinsame Bibliothek für die Gruppe?
+
+**Weiterlernen**
+
+- 🌐 [Zotero](https://www.zotero.org/) – freie Literaturverwaltung mit Browser-Erweiterung
+- 🌐 [JabRef](https://www.jabref.org/) – freie Literaturverwaltung für BibTeX
+:::
+
+## 2.4 KI-gestützte Recherche {#sec-kirecherche .unterkapitel}
+
+Schneller finden – aber alles prüfen
+
+## KI-Werkzeuge für die Recherche {#sec-kitools}
+
+| Art | Beispiele | Gut für |
+|---|---|---|
+| Semantische Suche, Fragen an die Literatur | Semantic Scholar, Elicit, Consensus | Einstieg ohne exakte Stichwörter |
+| Recherche-Agenten („Deep Research“) | Undermind, Rechercheagenten der großen Chatbots | breite Suche, Bericht als Startpunkt |
+| Zitationskontext | scite | Wie wird eine Arbeit zitiert? |
+| Literaturkarten | ResearchRabbit, Connected Papers, Litmaps | Graph erkunden |
+
+: {.striped}
+
+::: {.quelle}
+Werkzeuge und Funktionen ändern sich schnell – Stand Dez. 2026
+:::
+
+::: {.vertiefung}
+Für die Recherche gibt es inzwischen spezialisierte KI-Werkzeuge. **Semantische Suchdienste** wie Elicit oder Consensus verstehen Fragen in natürlicher Sprache und finden Arbeiten auch dann, wenn diese andere Begriffe verwenden als Sie; sie stützen sich auf große Literaturdatenbanken wie Semantic Scholar und OpenAlex und können Kernaussagen mehrerer Papers in Tabellen zusammenfassen. **Recherche-Agenten** suchen iterativ – mit Stichwörtern, semantischer Suche und Zitationen – und liefern einen Bericht mit Quellen. **scite** zeigt, in welchem Zusammenhang eine Arbeit zitiert wird, und Werkzeuge für **Literaturkarten** visualisieren den Zitationsgraphen.
+
+Diese Werkzeuge sind besonders nützlich, um ein unbekanntes Gebiet schnell zu kartieren und um Arbeiten zu finden, die eine Stichwortsuche verfehlt. Sie ersetzen aber nicht die eigene dokumentierte Suche: Ihre Datenbasis ist nicht vollständig, ihre Auswahl ist nicht transparent, und Zusammenfassungen können Aussagen verkürzen oder verfälschen. Die Werkzeuglandschaft ändert sich zudem schnell – nennen Sie im Paper deshalb Werkzeug, Version oder Datum.
+
+**Zur Selbstkontrolle**
+
+1. Wobei helfen semantische Suchdienste mehr als eine Stichwortsuche?
+2. Warum ersetzen sie die dokumentierte Suche in Datenbanken nicht?
+
+**Weiterlernen**
+
+- 🌐 [Elicit](https://elicit.com/) – semantische Suche und Extraktion aus Papers
+- 🌐 [OpenAlex](https://openalex.org/) – offene Datenbank wissenschaftlicher Arbeiten
+:::
+
+## Vorsicht: erfundene Quellen {#sec-halluzination}
+
+- Chatbots **erfinden Literaturangaben**, die echt aussehen
+- Studie mit 636 Referenzen: **55 %** (GPT-3.5) bzw. **18 %** (GPT-4) frei erfunden [@walters2023]
+- Neuere Modelle sind besser – **fehlerfrei ist keines**
+- Sie sind für **jede Referenz** verantwortlich [@neurips2025llm]
+- **Jede Quelle** über DOI, Verlag oder Datenbank **öffnen und lesen**
+
+::: {.vertiefung}
+Allgemeine Chatbots erzeugen Text, der plausibel klingt – auch Literaturangaben mit realistischen Autorennamen, Titeln und Zeitschriften, die es nicht gibt. Walters und Wilder ließen ChatGPT kurze Literaturübersichten zu 42 Themen schreiben und prüften alle 636 Referenzen: 55 Prozent der Angaben von GPT-3.5 und 18 Prozent der Angaben von GPT-4 waren vollständig erfunden; auch viele echte Angaben enthielten Fehler [@walters2023]. Spätere Studien zeigen niedrigere, aber je nach Modell und Fachgebiet weiterhin deutliche Fehlerraten.
+
+Die Konsequenz ist einfach: Übernehmen Sie nie eine Referenz, die Sie nicht selbst über DOI, Verlagsseite oder eine Datenbank gefunden und gelesen haben. Konferenzrichtlinien machen klar, dass Autorinnen und Autoren für alle Referenzen verantwortlich sind [@neurips2025llm]; nicht existierende Referenzen können zur sofortigen Ablehnung führen. Spezialisierte Suchwerkzeuge, die nur auf echte Datenbankeinträge verweisen, verringern das Risiko, aber auch dort müssen Sie prüfen, ob das Paper wirklich aussagt, was die Zusammenfassung behauptet.
+
+**Zur Selbstkontrolle**
+
+1. Welche Fehlerraten fanden Walters und Wilder bei GPT-3.5 und GPT-4?
+2. Wie prüfen Sie, ob eine vorgeschlagene Referenz existiert und passt?
+
+**Weiterlernen**
+
+- 📖 [Walters & Wilder (2023)](https://doi.org/10.1038/s41598-023-41032-5) – Studie zu erfundenen Literaturangaben, frei
+:::
+
+## Ein sinnvoller Arbeitsablauf {#sec-kiworkflow}
+
+1. **Einstieg**: KI erklärt Begriffe, schlägt Suchwörter und Startpapers vor
+2. **Suchen**: Datenbanken + Schneeball; KI-Suche als **zusätzliche** Quelle
+3. **Prüfen**: jede Arbeit im Original öffnen, Aussage selbst lesen
+4. **Ordnen**: Konzeptmatrix selbst füllen – KI darf Vorschläge machen
+5. **Dokumentieren**: Werkzeuge, Datum und Anfragen ins Suchprotokoll
+
+::: {.haken}
+- Keine unveröffentlichten Daten oder fremden Manuskripte in Dienste hochladen, deren Nutzungsbedingungen Sie nicht kennen.
+:::
+
+::: {.vertiefung}
+KI-Werkzeuge entfalten ihren Nutzen am besten als Ergänzung eines klassischen, dokumentierten Vorgehens. Zum Einstieg in ein unbekanntes Gebiet kann ein Sprachmodell Fachbegriffe erklären, Synonyme für Ihre Suchanfragen vorschlagen und wichtige Grundlagenarbeiten nennen – die Sie anschließend in einer Datenbank verifizieren. Die eigentliche Suche läuft über Datenbanken und Schneeballverfahren; KI-Suchdienste liefern zusätzliche Kandidaten. Jede Arbeit, die Sie verwenden, öffnen Sie im Original.
+
+Beachten Sie eine weniger offensichtliche Verzerrung: Sprachmodelle schlagen bevorzugt bekannte, häufig zitierte Arbeiten vor. Neue oder randständige Arbeiten, die für eine Lücke besonders interessant wären, gehen dabei leicht unter. Auch das Ordnen und Bewerten sollten Sie selbst übernehmen – denn genau dabei lernen Sie das Gebiet kennen. Und schließlich: Laden Sie keine unveröffentlichten Daten oder fremden Manuskripte in Dienste hoch, deren Nutzungsbedingungen Sie nicht kennen; Hochschulen bieten oft eigene KI-Dienste mit Datenschutzzusagen an.
+
+**Zur Selbstkontrolle**
+
+1. In welchen Schritten des Ablaufs ist KI hilfreich, in welchen sollten Sie selbst arbeiten?
+2. Welche Verzerrung entsteht, wenn Sie sich bei der Auswahl auf ein Sprachmodell verlassen?
+:::
+
+## Kapitel 2 auf einen Blick
+
+- Erst **Frage und Schlüsselwörter**, dann **Boolesche Suche** mit Suchprotokoll
+- **Mehrere Datenbanken** + **Schneeball** rückwärts und vorwärts – auf Ausgewogenheit achten
+- **Drei Durchgänge** beim Lesen; **Konzeptmatrix** statt Autorenliste
+- **KI** findet schneller – aber **jede Quelle selbst prüfen** und Einsatz dokumentieren
+
+::: {.vertiefung}
+**Zur Selbstkontrolle** – können Sie …
+
+1. für Ihr Thema eine Suchanfrage mit Synonymgruppen bauen und protokollieren?
+2. Rückwärts- und Vorwärtssuche erklären und eine unausgewogene Recherche erkennen?
+3. ein Paper im ersten Durchgang lesen und die fünf C beantworten?
+4. erklären, warum Sie keine Referenz aus einem Chatbot ungeprüft übernehmen dürfen?
+:::
+
+## Quellen {.quellen .scrollable}
+
+::: {#refs}
+:::
