@@ -30,6 +30,8 @@
   h1 { margin: 0; font-size: clamp(34px, 5.4vw, 62px); line-height: 1.08; font-weight: 800; letter-spacing: -.01em; max-width: 14em; }
   h1 span { background: linear-gradient(90deg, #7fdcff, #c6b6ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .unter { margin: 18px 0 0; font-size: clamp(16px, 1.6vw, 19px); max-width: 44em; color: #d9eef8; }
+  .unter a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.45); text-underline-offset: 3px; }
+  .unter a:hover { text-decoration-color: #fff; }
   .fakten { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
   .fakten span { font-size: 14px; background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.22); border-radius: 20px; padding: 6px 14px; backdrop-filter: blur(4px); }
 
@@ -202,8 +204,8 @@
     </div>
     <p class="kicker" data-de="Fachseminar · Master" data-en="Specialist seminar · Master">Fachseminar · Master</p>
     <h1 data-de="Wissenschaftliches <span>Arbeiten</span>" data-en="Academic <span>Research and Writing</span>">Wissenschaftliches <span>Arbeiten</span></h1>
-    <p class="unter" data-de="Publizieren, Literaturrecherche, Schreiben und Begutachten – jeweils ergänzt um die Möglichkeiten und Regeln von KI im wissenschaftlichen Arbeiten. Prof. Dr. Stefan Stiene, Hochschule Osnabrück."
-       data-en="Publishing, literature search, writing and reviewing – each complemented by the opportunities and rules of AI in academic work. Prof. Dr. Stefan Stiene, Osnabrück University of Applied Sciences.">Publizieren, Literaturrecherche, Schreiben und Begutachten – jeweils ergänzt um die Möglichkeiten und Regeln von KI im wissenschaftlichen Arbeiten. Prof. Dr. Stefan Stiene, Hochschule Osnabrück.</p>
+    <p class="unter" data-de="Publizieren, Literaturrecherche, Schreiben und Begutachten – jeweils ergänzt um die Möglichkeiten und Regeln von KI im wissenschaftlichen Arbeiten. <a href='https://sstiene.github.io/'>Prof. Dr. Stefan Stiene</a>, Hochschule Osnabrück."
+       data-en="Publishing, literature search, writing and reviewing – each complemented by the opportunities and rules of AI in academic work. <a href='https://sstiene.github.io/'>Prof. Dr. Stefan Stiene</a>, Osnabrück University of Applied Sciences.">Publizieren, Literaturrecherche, Schreiben und Begutachten – jeweils ergänzt um die Möglichkeiten und Regeln von KI im wissenschaftlichen Arbeiten. <a href="https://sstiene.github.io/">Prof. Dr. Stefan Stiene</a>, Hochschule Osnabrück.</p>
     <div class="fakten">
       <span data-de="🌐 Deutsch &amp; English" data-en="🌐 German &amp; English">🌐 Deutsch &amp; English</span>
       <span data-de="🧪 Interaktive Widgets" data-en="🧪 Interactive widgets">🧪 Interaktive Widgets</span>
@@ -369,9 +371,10 @@ const KAP = [
     tde: 'Wie Peer Review funktioniert, ein Gutachten schreiben, auf Gutachten antworten – und warum fremde Manuskripte nicht in öffentliche KI-Dienste gehören.',
     ten: 'How peer review works, writing a review, responding to reviews – and why other people\'s manuscripts do not belong in public AI services.',
     chips: [['4', 'Unterkapitel', 'sections'], ['Widget:', 'Programmkomitee', 'programme committee']] },
-  { nr: 5,  icon: 'ziel',   de: 'Wissenschaftlich präsentieren', en: 'Scientific Presentation', dir: 'kapitel05', fertig: false,
+  { nr: 5,  icon: 'ziel',   de: 'Wissenschaftlich präsentieren', en: 'Scientific Presentation', dir: 'kapitel05', fertig: true,
     tde: 'Einen Vortrag aufbauen, Folien gestalten, vortragen und Fragen beantworten – und Präsentieren mit KI.',
-    ten: 'Structuring a talk, designing slides, presenting and answering questions – and presenting with AI.' },
+    ten: 'Structuring a talk, designing slides, presenting and answering questions – and presenting with AI.',
+    chips: [['4', 'Unterkapitel', 'sections'], ['Stand:', 'Entwurf', 'draft']] },
 ];
 
 let LANG = (navigator.language || 'de').startsWith('de') ? 'de' : 'en';

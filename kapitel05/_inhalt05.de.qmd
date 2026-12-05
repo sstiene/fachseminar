@@ -5,6 +5,8 @@ L = 'de'
 
 <!-- GERÜST: Gliederung von Kapitel 5 mit Platzhaltern. Jede Folie mit „Platzhalter“ wird durch Inhalt ersetzt,
      die englische Fassung (_inhalt05.en.qmd) Folie für Folie gleich halten. Konventionen: AGENTS.md.
+     Grundlage für die Ausarbeitung: Videoreihe „5 Minutes with Cyrill“ von Cyrill Stachniss
+     (https://www.ipb.uni-bonn.de/5min/index.html) – Inhalte mit eigenen Worten wiedergeben und als @stachniss2022 zitieren.
      Geplantes Widget (noch offen): Folien-Check (typische Fehler auf einer Beispielfolie anklicken)
      oder Zeitplaner für einen 15-Minuten-Vortrag – Datei kapitel05/<name>.js, in widgets.html eintragen. -->
 
@@ -35,6 +37,10 @@ Platzhalter: Erklärtext zum Unterschied zwischen geschriebenem Paper und Vortra
 **Zur Selbstkontrolle**
 
 1. Platzhalter-Frage?
+
+**Weiterlernen**
+
+- ▶ [Stachniss: Success Through Presentations](https://www.youtube.com/watch?v=-cI8l3K9dxI) – 5 Minutes with Cyrill, ca. 5 Min.
 :::
 
 ## Aufbau eines Konferenzvortrags {#sec-aufbau-vortrag}
@@ -51,6 +57,12 @@ Platzhalter: Erklärtext zum Aufbau, Bezug zum Trichter der Einleitung aus Kapit
 **Zur Selbstkontrolle**
 
 1. Platzhalter-Frage?
+
+**Weiterlernen**
+
+- ▶ [Stachniss: A Good Structure for Presentations](https://www.youtube.com/watch?v=vakzw15H4_c) – 5 Minutes with Cyrill, ca. 5 Min.
+- ▶ [Stachniss: Six Ways to Start a Presentation](https://www.youtube.com/watch?v=-QTsw68m7C8) – 5 Minutes with Cyrill, ca. 5 Min.
+- ▶ [Stachniss: Tips for Your First Conference Talk](https://www.youtube.com/watch?v=fu4ia9CE5jE) – 5 Minutes with Cyrill, ca. 5 Min.
 :::
 
 ## Ein Paper vorstellen und bewerten {#sec-paper-bewerten}
@@ -83,6 +95,10 @@ Platzhalter: Erklärtext zur Foliengestaltung.
 **Zur Selbstkontrolle**
 
 1. Platzhalter-Frage?
+
+**Weiterlernen**
+
+- ▶ [Stachniss: 4 Rules for Presentations](https://www.youtube.com/watch?v=nU6NPuxkQck) – 5 Minutes with Cyrill, ca. 5 Min.
 :::
 
 ## Abbildungen und Ergebnisse zeigen {#sec-abb-vortrag}
@@ -125,6 +141,10 @@ Platzhalter: Erklärtext zum Vortragen.
 **Zur Selbstkontrolle**
 
 1. Platzhalter-Frage?
+
+**Weiterlernen**
+
+- ▶ [Stachniss: Preparing Your First Talk](https://www.youtube.com/watch?v=WlES19ZpD2c) – 5 Minutes with Cyrill, ca. 5 Min.
 :::
 
 ## Fragen und Diskussion {#sec-fragen}
