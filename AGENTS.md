@@ -12,7 +12,7 @@ the human wins.
 - Audience: master students in the specialist seminar (module 11M0515) who learn academic work: publishing, literature search,
   writing, peer review – each chapter ends with a section on AI in that step. Examples from agriculture/robotics where they fit.
 - AI policies of publishers, conferences and the DFG change often. Content states "as of" dates; re-check the sources in
-  `literatur.bib` before each semester and update slides 1.4, 2.4, 3.4 and 4.4.
+  `literatur.bib` before each semester and update slides 1.4, 2.4, 3.4, 4.4 and 5.4.
 - License: **CC BY 4.0** for texts and own figures. Excluded: third-party content, libraries, the **university logo**.
 - Language: everything GitHub-facing (README, AGENTS.md, issue templates, labels, commit messages) is **English**.
   The course content itself is German and English; file names and CSS classes from the German original
@@ -36,7 +36,7 @@ kapitelNN/            one self-contained Quarto project per chapter
   _inhalt[NN].de.qmd / _inhalt[NN].en.qmd          THE CONTENT – work here
   fsfig.py             Python code for all figures of the seminar (same file in every chapter folder), language via L = 'de'/'en'
   literatur.bib        shared bibliography (same file in every chapter folder)
-  widgets.js (shared engine), widgets.html (loads the chapter's scripts), own widget script (kiampel.js, litgraph.js, abstract.js, komitee.js)
+  widgets.js (shared engine), widgets.html (loads the chapter's scripts), own widget script (kiampel.js, litgraph.js, abstract.js, komitee.js, folienscheck.js)
   hsos.scss, skript.css   layout of slides / study notes
   literatur.bib        references (cite with @key)
   libs/mathjax/        local MathJax (do not replace with a CDN)
@@ -129,10 +129,9 @@ loss_example(L, figsize=(10, 3.1))
   `kiampel` (ch. 1, kiampel.js: classify AI-use cases as no disclosure / disclose / not allowed),
   `litgraph` (ch. 2, litgraph.js: fictitious citation graph, backward/forward snowballing, topic coverage),
   `abstract` (ch. 3, abstract.js: assign sentences of a fictitious abstract to context/gap/approach/result/significance),
-  `komitee` (ch. 4, komitee.js: three reviews with score and confidence → weighted mean and decision).
+  `komitee` (ch. 4, komitee.js: three reviews with score and confidence → weighted mean and decision),
+  `folienscheck` (ch. 5, folienscheck.js: find six typical weaknesses on a fictitious results slide, then show the improved version).
   Built into widgets.js and available too: `aktivierung`, `perceptron`, `optimierer`.
-- Chapter 5 (Scientific Presentation) is a scaffold: every slide marked "Platzhalter"/"Placeholder" still needs content; its widget
-  is not decided yet (ideas: slide check or talk timer). The tile on index.html stays `fertig: false` until the chapter is done.
 - Widget CSS goes into `hsos.scss` (slides) **and**, without the `.reveal` prefix, into `skript.css` (study notes).
 - **YouTube videos** only as two-click embeds (privacy: nothing is loaded from Google before the click):
   `::: {.yt-video data-video="ID" data-title="…" data-kanal="channel, year" data-dauer="3 min" data-inhalt="summary for the AI tutor"}`

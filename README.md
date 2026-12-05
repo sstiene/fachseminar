@@ -16,7 +16,7 @@ The engine (slides layout, AI tutor, learning session, feedback) is shared with
 | 2 Literature search and reading | [German](kapitel02/kapitel02.html) · [English](kapitel02/kapitel02.en.html) | [German](kapitel02/kapitel02-skript.html) · [English](kapitel02/kapitel02.en-skript.html) |
 | 3 Scientific writing | [German](kapitel03/kapitel03.html) · [English](kapitel03/kapitel03.en.html) | [German](kapitel03/kapitel03-skript.html) · [English](kapitel03/kapitel03.en-skript.html) |
 | 4 Reviewing and responding | [German](kapitel04/kapitel04.html) · [English](kapitel04/kapitel04.en.html) | [German](kapitel04/kapitel04-skript.html) · [English](kapitel04/kapitel04.en-skript.html) |
-| 5 Scientific presentation | in preparation (scaffold in `kapitel05/`) | |
+| 5 Scientific presentation | [German](kapitel05/kapitel05.html) · [English](kapitel05/kapitel05.en.html) | [German](kapitel05/kapitel05-skript.html) · [English](kapitel05/kapitel05.en-skript.html) |
 
 ## Using the slides
 

@@ -243,3 +243,29 @@ def neurips_konsistenz(L='de', figsize=(7.5, 3.6)):
     ax.set_xlabel(_de(L, 'Anteil mit abweichender Entscheidung', 'share with a different decision'))
     ax.invert_yaxis()
     fig.tight_layout()
+
+
+# ---------------------------------------------------------------- Kapitel 5
+@_show
+def vortrag_zeitplan(L='de', figsize=(11, 2.6)):
+    """Beispielaufteilung eines 15-Minuten-Konferenzvortrags (Richtwerte, keine Messwerte)."""
+    fig, ax = plt.subplots(figsize=figsize)
+    teile = [(2, _de(L, 'Einstieg &\nMotivation', 'opening &\nmotivation'), LIGHT['blue'], BLUE),
+             (2, _de(L, 'Problem &\nLücke', 'problem &\ngap'), LIGHT['purple'], PURPLE),
+             (4, _de(L, 'Ansatz', 'approach'), LIGHT['cyan'], CYAN),
+             (5, _de(L, 'Ergebnisse', 'results'), LIGHT['green'], GREEN),
+             (2, _de(L, 'Fazit', 'conclusion'), LIGHT['orange'], ORANGE)]
+    x = 0
+    for d, t, fc, ec in teile:
+        ax.add_patch(FancyBboxPatch((x + 0.04, 0.9), d - 0.08, 1.0, boxstyle='round,pad=0,rounding_size=0.12', fc=fc, ec=ec, lw=1.6))
+        ax.text(x + d / 2, 1.4, t, ha='center', va='center', fontsize=12 if d > 2 else 11.5, linespacing=1.2)
+        ax.text(x + d / 2, 0.62, f'{d} min', ha='center', va='center', fontsize=11, color='#5b6874')
+        x += d
+    ax.add_patch(FancyBboxPatch((15.2, 0.9), 4.6, 1.0, boxstyle='round,pad=0,rounding_size=0.12', fc='white', ec=GREY, lw=1.4, ls='--'))
+    ax.text(17.5, 1.4, _de(L, 'Fragen &\nDiskussion', 'questions &\ndiscussion'), ha='center', va='center', fontsize=12, color='#5b6874', linespacing=1.2)
+    ax.text(17.5, 0.62, '+ 5 min', ha='center', va='center', fontsize=11, color='#5b6874')
+    ax.annotate('', xy=(15, 2.25), xytext=(0, 2.25), arrowprops=dict(arrowstyle='<->', color=GREY, lw=1.3))
+    ax.text(7.5, 2.42, _de(L, '15 Minuten Vortrag  ·  etwa 1 Folie pro Minute → 12–15 Folien',
+                           '15-minute talk  ·  about 1 slide per minute → 12–15 slides'), ha='center', va='bottom', fontsize=12)
+    ax.set_xlim(-0.2, 20); ax.set_ylim(0.3, 2.95); ax.axis('off')
+    fig.tight_layout()

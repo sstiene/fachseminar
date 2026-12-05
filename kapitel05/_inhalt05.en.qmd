@@ -3,11 +3,6 @@ from fsfig import *
 L = 'en'
 ```
 
-<!-- SCAFFOLD: outline of chapter 5 with placeholders. Replace every slide marked "Placeholder" with content and
-     keep the German version (_inhalt05.de.qmd) identical slide by slide. Conventions: AGENTS.md.
-     Basis for writing it up: video series "5 Minutes with Cyrill" by Cyrill Stachniss
-     (https://www.ipb.uni-bonn.de/5min/index.html) – paraphrase and cite as @stachniss2022. -->
-
 ## Learning objectives
 
 ::: {.lernziele .zweispaltig}
@@ -25,36 +20,58 @@ One key message, one story
 
 ## A talk is not a paper {#sec-vortrag-paper}
 
-- Placeholder: differences between paper and talk (audience, time, depth)
-- Placeholder: **one key message** the audience takes home
-- Placeholder: what to leave out?
+| | Paper | Talk |
+|---|---|---|
+| Pace | set by the reader | set by **you** |
+| Going back | any time | impossible |
+| Scope | complete, all details | a **selection** |
+| Goal | verifiable and reproducible | **understood and remembered** |
+
+: {.striped}
+
+- A week later, the audience should be able to name **three points** [@bourne2007]
+- Whatever does not serve the key message: leave it out – or move it to the **backup**
 
 ::: {.vertiefung}
-Placeholder: explanation of the difference between a written paper and a talk.
+A paper and a talk about the same work have different jobs. The paper has to be complete: others should be able to check and reproduce your work, and readers decide how fast they read and where they go back. In a talk you set the pace, and nobody can jump back. If you try to tell everything that is in the paper, you lose your audience – too much material buries the message, forces you to rush and eats up the time for questions [@bourne2007].
+
+Bourne suggests a simple test: if listeners can name three points from your talk a week later and these are exactly your key points, you have done a good job [@bourne2007]. So plan backwards: first formulate the one key message and at most two or three supporting points. Proofs, side results and implementation details belong in the paper or on backup slides that you only show when asked.
 
 **Self-check**
 
-1. Placeholder question?
+1. Name two differences between reading a paper and listening to a talk.
+2. State the key message of your own seminar topic in one sentence.
 
 **Further learning**
 
+- 📖 [Bourne (2007): Ten Simple Rules for Making Good Oral Presentations](https://doi.org/10.1371/journal.pcbi.0030077) – free, two pages
 - ▶ [Stachniss: Success Through Presentations](https://www.youtube.com/watch?v=-cI8l3K9dxI) – 5 Minutes with Cyrill, approx. 5 min
 :::
 
 ## Structure of a conference talk {#sec-aufbau-vortrag}
 
-- Placeholder: opening (motivation, problem)
-- Placeholder: gap and contribution
-- Placeholder: approach and results
-- Placeholder: conclusion with key message
-- Placeholder: timing, e.g. for 15 minutes
+```{python}
+#| fig-align: center
+vortrag_zeitplan(L, figsize=(11, 2.6))
+```
+
+- A **story**: the beginning poses the question, the middle develops it, the end delivers the message [@bourne2007]
+- Open like the **funnel** of the introduction (chapter 3): from problem to gap to contribution
+- **Wrap up** in time – do not stop abruptly [@lortie2017]
+
+::: {.quelle}
+Example split; rule of thumb of 1 slide per minute after @naegle2021
+:::
 
 ::: {.vertiefung}
-Placeholder: explanation of the structure, link to the introduction funnel from chapter 3.
+A conference talk follows a simple story: the beginning sets the stage – why does the problem matter, what is missing so far? –, the middle develops your approach and results, and the end delivers the message that should stick [@bourne2007]. This mirrors the funnel of the introduction from chapter 3: from the general problem via the research gap to your contribution. A good opening is a concrete picture from practice, such as a field robot that misses weeds in backlight – not a slide with the outline.
+
+The figure shows one possible split of a 15-minute talk. A rule of thumb is about one slide per minute; if a slide takes much longer, split or shorten it [@naegle2021]. Approach and results get most of the time, but only as much method as is needed to understand the results. Start wrapping up a few slides before the end so the talk does not stop abruptly, and repeat the key message there [@lortie2017].
 
 **Self-check**
 
-1. Placeholder question?
+1. Roughly how many slides do you plan for a 15-minute talk, and why?
+2. Which parts of a paper's introduction reappear in the opening of a talk?
 
 **Further learning**
 
@@ -65,16 +82,36 @@ Placeholder: explanation of the structure, link to the introduction funnel from 
 
 ## Presenting and judging a paper {#sec-paper-bewerten}
 
-- Placeholder: talk about **someone else's** paper (seminar phase)
-- Placeholder: comparing a good and a poor paper – criteria from chapters 2 and 4
-- Placeholder: criticising fairly: the work, not the authors
+:::: {.columns}
+::: {.column width="50%"}
+**Present** – in your own words
+
+- What **question** does the paper ask?
+- What is the **contribution**?
+- How is it **supported**?
+- What is the **key message**?
+:::
+::: {.column width="50%"}
+**Judge** – with criteria
+
+- relevance and **novelty**
+- method, **baselines**, data
+- do the **claims** match the evidence?
+- clarity, figures
+:::
+::::
+
+First summarise fairly, then judge – criticise the **work**, not the authors.
 
 ::: {.vertiefung}
-Placeholder: explanation of the seminar-phase assignment.
+In the seminar phase you present a good and a bad paper on your topic and explain why you judge them that way. Keep two steps clearly apart: first you render the paper fairly – question, contribution, evidence, key message – so that the audience understands it without having read it. Only then do you judge it, with criteria others can follow rather than with taste.
+
+You know the criteria from chapter 2 (quality of sources) and chapter 4 (peer review): is the question relevant and the contribution new? Is the method reproducible, are the baselines fair, are the data suitable? Do the claims go beyond the evidence? A weak paper usually has strengths too, and a strong one has limits – name both. The same rules apply as in a review: concrete, supported, polite, and you criticise the work, not the people.
 
 **Self-check**
 
-1. Placeholder question?
+1. Why do you summarise the paper before judging it?
+2. Name three criteria by which you can identify a bad paper.
 :::
 
 ## 5.2 Designing slides {#sec-folien .unterkapitel}
@@ -83,44 +120,88 @@ Figures instead of walls of text
 
 ## One message per slide {#sec-botschaft}
 
-- Placeholder: slide title as a statement rather than a keyword
-- Placeholder: little text, large font
-- Placeholder: structure and orientation (outline, progress)
+| Topic headline | Assertion headline |
+|---|---|
+| Results | In backlight the model detects considerably fewer weeds |
+| Dataset | Three test fields cover maize and sugar beet |
+| Comparison | Our approach halves the error rate compared with the baseline |
+
+: {.striped}
+
+- **Headline = message** as a sentence, below it the **evidence** (figure instead of text) [@garner2013]
+- **One idea** per slide, few elements [@naegle2021]
+- Test: would a **distracted** listener still get the message?
 
 ::: {.vertiefung}
-Placeholder: explanation of slide design.
+Most slides in science and engineering have a topic headline such as “Results” and a list of bullet points below it – just as the templates of presentation software suggest. The assertion–evidence approach turns this around: the headline is a complete sentence that states the slide's message, and the body supports it, preferably with a figure. Garner and Alley compared both designs with 110 engineering students: the group with assertion headlines and visual evidence understood more, had fewer misconceptions, found the slides less demanding and also remembered better later [@garner2013].
+
+Naegle puts the same idea into rules: only one idea per slide, use the headline for the conclusion, show only what you talk about, and design the slide so that even a distracted person gets the main takeaway [@naegle2021]. Spread complex content over several slides. The examples in the table come from a fictitious weed-detection project.
 
 **Self-check**
 
-1. Placeholder question?
+1. Rewrite the headline “Method” for your own topic as an assertion.
+2. What did the comparison by Garner and Alley show?
 
 **Further learning**
 
+- 📖 [Naegle (2021): Ten simple rules for effective presentation slides](https://doi.org/10.1371/journal.pcbi.1009554) – free, with a before/after example
+- 🌐 [Penn State: The Assertion–Evidence Approach](https://writing.engr.psu.edu/research.html) – research and templates
 - ▶ [Stachniss: 4 Rules for Presentations](https://www.youtube.com/watch?v=nU6NPuxkQck) – 5 Minutes with Cyrill, approx. 5 min
 :::
 
 ## Showing figures and results {#sec-abb-vortrag}
 
-- Placeholder: simplify figures for the talk
-- Placeholder: build them up step by step
-- Placeholder: credit sources of other people's figures
+:::: {.columns}
+::: {.column width="50%"}
+**Figures**
+
+- **Simplify** paper figures, do not reuse them unchanged [@lortie2017]
+- **Split** multi-panel figures, build them up step by step
+- Label the axes, **explain** the result aloud
+:::
+::: {.column width="50%"}
+**Legible for everyone**
+
+- sans-serif, **large** type, high contrast
+- **colour-blind-safe** colours, label directly
+- bold instead of italics, underlining or CAPITALS
+- give **sources** on the slide
+:::
+::::
+
+::: {.quelle}
+after @naegle2021
+:::
 
 ::: {.vertiefung}
-Placeholder: explanation, link to the figure rules from chapter 3.
+Figures in a paper are made for reading: dense, multi-panel, with small type. In a talk they rarely work unchanged. Reduce a figure to what supports your message, use colour deliberately to distinguish groups, and split multi-panel figures over several slides [@lortie2017; @naegle2021]. With a complex chart it helps to build it up step by step: first the axes, then the baseline, then your result. Explain every figure aloud – what is on the axes, where should the audience look?
+
+For legibility, Naegle recommends little text, at most about six elements per slide, sans-serif type in a large size, high contrast, colour palettes that also work with colour vision deficiency, and bold instead of italics, underlining or capitals [@naegle2021]. Red and green as the only distinguishing feature are particularly unfortunate. Third-party figures and results need a source directly on the slide – best add it as soon as you create the slide. The figure rules from chapter 3 still apply.
 
 **Self-check**
 
-1. Placeholder question?
+1. How do you prepare a four-panel figure from your paper for the talk?
+2. Why should you not distinguish groups by red and green alone?
 :::
 
-## Interactive: placeholder for the widget {#sec-widget}
+## Interactive: slide check {#sec-widget}
 
 ::: {.nl-aufgabe}
-**Task:** Placeholder – the widget for this chapter is still open (slide check or talk timer).
+**Task:** This slide has six typical weaknesses. Click the parts you would improve. Then compare with the improved version.
+:::
+
+::: {.nn-widget data-widget="folienscheck"}
 :::
 
 ::: {.vertiefung}
-Placeholder: explanation of the widget.
+The example slide is invented but typical: a topic headline, a paragraph of running text, an unchanged four-panel figure from the paper without axis labels, red and green as the only distinction, a figure number without a source and a footnote with hyperparameters in tiny type. Each of these weaknesses is common on its own; together they make the audience read and puzzle instead of listening.
+
+The improved version applies the rules of this section: the headline states the message, a single simplified chart supports it, the axes are labelled, the colours can be told apart with colour vision deficiency and are labelled directly, and a source line shows where the values come from. Details such as hyperparameters move to a backup slide. Check your own slides against the same list before you show them in the seminar.
+
+**Self-check**
+
+1. Which weaknesses did you spot at once, which not?
+2. Check a slide from one of your own earlier talks against the list of six weaknesses.
 :::
 
 ## 5.3 Presenting and answering questions {#sec-vortragen .unterkapitel}
@@ -129,16 +210,21 @@ Speaking, time, discussion
 
 ## Presenting {#sec-sprechen}
 
-- Placeholder: rehearse, time yourself
-- Placeholder: speak freely, eye contact, pace
-- Placeholder: nervousness
+- **Rehearse aloud** and **time yourself** – several times, with slides [@bourne2007; @naegle2021]
+- **Trial run** in front of fellow students or your research group
+- **Record** yourself and watch it [@bourne2007]
+- Speak to the **audience**, not to the screen – **do not read out**
+- Know the first two minutes **particularly well**
 
 ::: {.vertiefung}
-Placeholder: explanation of presenting.
+No advice is given as often as this: rehearse and time yourself. Give the talk several times aloud and with the slides, not only in your head – only then do you notice which transitions stumble and where you run over time. A trial run in front of fellow students or in your research group shows whether the key points come across [@bourne2007; @naegle2021]. Particularly instructive, if uncomfortable: recording yourself and watching it. This reveals habits such as filler words, speaking too fast or looking at the screen [@bourne2007].
+
+Speak to the audience, not to the screen, and do not read out the slides – what you say complements the slide instead of repeating it. Be yourself: if you are not funny by nature, you do not need to tell jokes [@bourne2007]. Preparation is the best remedy for nerves; many speakers prepare their first sentences carefully because the first minutes are the most stressful and routine sets in afterwards.
 
 **Self-check**
 
-1. Placeholder question?
+1. Why is it not enough to go through the talk in your head?
+2. What can you learn from a recording of your trial run?
 
 **Further learning**
 
@@ -147,93 +233,173 @@ Placeholder: explanation of presenting.
 
 ## Questions and discussion {#sec-fragen}
 
-- Placeholder: prepare for questions (backup slides)
-- Placeholder: listen, repeat, answer briefly
-- Placeholder: role of the session chair (conference day)
+:::: {.columns}
+::: {.column width="50%"}
+**As the speaker**
+
+- **anticipate** questions, prepare **backup slides** [@naegle2021]
+- let people **finish**, briefly **repeat** the question
+- answer **briefly**, then check: “Does that answer your question?”
+- “I don't know” is allowed
+:::
+::: {.column width="50%"}
+**As session chair** (conference day)
+
+- **introduce** the speakers
+- keep **time**, give signals
+- **open** and **moderate** the questions
+- if necessary, ask the **first question**
+:::
+::::
 
 ::: {.vertiefung}
-Placeholder: explanation of questions and discussion.
+Questions are a good sign: they show that the audience is following and interested. Think in advance about which questions might come – about baselines, limitations, transferability, the dataset – and prepare backup slides for them that you only show when needed [@naegle2021]. Let the person asking finish, repeat the question briefly so that everyone has heard it, and answer concisely. If you do not know something, say so and offer to come back to it later; evasive answers are noticed. Move longer discussions to the break.
+
+At conferences a session chair leads each session: they introduce the speakers, watch the time, give signals in good time, open the questions and ask a question themselves if the audience stays silent. On the seminar's conference day you take on this role yourself. Prepare by reading the abstracts of the talks in your session beforehand and noting one question for each.
 
 **Self-check**
 
-1. Placeholder question?
+1. How do you deal with a question you cannot answer?
+2. What are the tasks of a session chair?
 :::
 
 ## Pitch and poster {#sec-pitch}
 
-- Placeholder: three-minute pitch (halfway mark)
-- Placeholder: poster as an alternative to a talk
+:::: {.columns}
+::: {.column width="50%"}
+**Pitch** (e.g. 3 minutes)
+
+- **one** message, no detours
+- few slides, little text
+- rehearse with a **time limit**
+
+:::
+::: {.column width="50%"}
+**Poster**
+
+- clarify the **purpose**: feedback, contacts, result?
+- rules for good papers apply here too
+- the poster is a **conversation starter** – prepare a short walkthrough
+
+:::
+::::
+
+::: {.quelle}
+after @lortie2017 and @erren2007
+:::
 
 ::: {.vertiefung}
-Placeholder: explanation of short formats.
+Short formats such as a pitch or a lightning talk are not shortened long talks. Lortie recommends focusing the story on one main message, showing only one step per slide, strongly limiting text, reducing figures to their key message and rehearsing with automatic timing [@lortie2017]. For a short talk in the middle of the writing phase – for example at the halfway meeting – this means: topic, question, planned outline, open points, nothing more.
+
+At conferences a poster is an equal form of presentation. Erren and Bourne advise first clarifying the purpose – do you want feedback on ongoing work, to make contacts or to show a result? – and stress that many rules for good papers also apply to posters: know your audience, adapt scope and depth [@erren2007]. Above all, the poster is an occasion for conversations; prepare a short walkthrough of your poster that you can give in a few minutes.
 
 **Self-check**
 
-1. Placeholder question?
+1. Why is a pitch not a shortened conference talk?
+2. What purposes can a poster serve?
+
+**Further learning**
+
+- 📖 [Erren & Bourne (2007): Ten Simple Rules for a Good Poster Presentation](https://doi.org/10.1371/journal.pcbi.0030102) – free
+- 📖 [Lortie (2017): Ten simple rules for short and swift presentations](https://doi.org/10.1371/journal.pcbi.1005373) – free
 :::
 
 ## Giving and receiving feedback {#sec-feedback}
 
-- Placeholder: feedback form of the seminar phase (content · slides · delivery)
-- Placeholder: specific, descriptive, constructive
+:::: {.columns}
+::: {.column width="50%"}
+**Giving** – three perspectives
+
+| | Guiding question |
+|---|---|
+| Content | key message clear? supported? |
+| Slides | legible? one message per slide? |
+| Delivery | time, language, contact, questions |
+
+: {.striped}
+
+**concrete · descriptive · constructive**
+:::
+::: {.column width="50%"}
+**Receiving**
+
+- listen, **do not justify**
+- **ask** if something is unclear
+- **decide** afterwards what to adopt
+:::
+::::
 
 ::: {.vertiefung}
-Placeholder: explanation of peer feedback.
+In the seminar phase you give each other feedback on the talks. To make it useful, look at three perspectives separately: the content (is the key message clear and supported?), the slides (are they legible, does each have one message?) and the delivery (time, language, eye contact, handling of questions). The same rules for tone apply as for reviews in chapter 4: describe concretely what you observed (“On slide 6 I could not read the axes”) instead of judging (“The slides were bad”), and make a suggestion.
+
+Receiving feedback is at least as hard as giving it. Listen without justifying yourself, ask if you do not understand a point, and decide calmly afterwards what to adopt. As with responding to reviews: a misunderstanding in the audience is often a sign that a part of the talk was unclear.
 
 **Self-check**
 
-1. Placeholder question?
+1. Rewrite “The talk was too fast” as concrete, descriptive feedback.
+2. Why should you not justify yourself immediately when receiving feedback?
 :::
 
 ## 5.4 Presenting with AI {#sec-kipraes .unterkapitel}
 
-Drafts, rehearsal, limits
+Drafts, trial run, limits
 
 ## What AI is good for in presenting {#sec-kinutzen-praes}
 
-- Placeholder: outline and slide drafts from your own paper
-- Placeholder: rehearsal with AI feedback on timing and clarity
-- Placeholder: having likely audience questions predicted
+- Have it suggest an **outline** from your **own** paper
+- Have it rephrase **slide headlines** as assertions
+- Transcribe your **trial run**, get feedback on length, filler words, clarity
+- Predict audience **questions** → backup slides
+- Research on automatic slides and posters [@zheng2025; @pang2025]:
+  - GPT-4o posters **look good** but convey the content poorly [@pang2025]
 
 ::: {.vertiefung}
-Placeholder: explanation with example instructions.
+AI is a good sparring partner for preparation. Ask for a 15-minute outline of your own paper and compare it with yours: which key message does the model recognise? Have topic headlines rephrased as assertion headlines, or ask: “Which three questions would a critical audience ask about this talk?” – the answers are good candidates for backup slides. If you record and transcribe a trial run, a language model can give you feedback on length, filler words and unclear transitions.
+
+Research is working on systems that generate slides and posters entirely from documents, such as PPTAgent, which creates slides based on reference presentations [@zheng2025], and PosterAgent with the Paper2Poster benchmark [@pang2025]. The Paper2Poster authors observe, however, that posters by GPT-4o look appealing at first glance but often contain noisy text and convey the core of the paper poorly [@pang2025]. That is exactly the limit: choosing the key message and checking every number remain your job.
 
 **Self-check**
 
-1. Placeholder question?
+1. Name three tasks in preparing a talk where AI can help sensibly.
+2. Which weakness of automatically generated posters do Pang et al. describe?
 :::
 
 ## Limits and obligations {#sec-kigrenzen-praes}
 
-- Placeholder: you are responsible for content and claims
-- Placeholder: AI-generated images – rules from chapter 1
-- Placeholder: figures from papers need a source
-- Placeholder: do not upload other people's unpublished content
+- You are **responsible** for content, numbers and statements (chapter 1)
+- **AI images**: check the organiser's rules, label them – publishers are often strict [@springer2026ai]
+- Figures from papers need a **source** – redrawn ones too
+- **Confidential**: do not upload others' unpublished work (chapter 4)
+- Where AI shapes content: **disclose** it
 
 ::: {.vertiefung}
-Placeholder: explanation of limits; check current policies before writing.
+There are fewer explicit AI rules for talks than for papers, but the principles from chapter 1 apply just the same: you are responsible for every statement, every number and every figure on your slides, even if a tool suggested it. Some publishers are strict about AI-generated images – Springer Nature generally does not allow them in publications [@springer2026ai]. So check the rules of the conference or organiser and label AI images; they are unsuitable for results and charts anyway, because they only pretend to show data.
+
+Figures from other people's papers need a source on the slide – even if you redrew or simplified them, with or without AI. And as in peer review, confidentiality applies: your fellow students' unpublished seminar papers or data from projects do not belong in public AI services. If AI substantially shaped the content of your talk, say so openly. The rules change quickly; check the current state before the seminar (here: December 2026).
 
 **Self-check**
 
-1. Placeholder question?
+1. Why are AI-generated images unsuitable for presenting results?
+2. May you upload a fellow student's paper to a public chatbot to prepare questions for the discussion? Explain.
 :::
 
 ## Chapter 5 at a glance
 
-- Placeholder: one key message, a clear story
-- Placeholder: one message per slide
-- Placeholder: rehearse, keep time, prepare for questions
-- Placeholder: AI for drafts and feedback – responsibility stays with you
+- A talk is not a paper: **one key message**, one story, about **1 slide per minute**
+- Slides: **assertion headline + evidence**, one idea per slide, legible for everyone, give sources
+- Presenting: **rehearse, time yourself**, anticipate questions, backup slides
+- **AI** for outline, headlines, trial run and questions – responsibility and confidentiality stay with you
 
 ::: {.vertiefung}
 **Self-check** – can you …
 
-1. Placeholder question?
+1. plan a 15-minute talk with opening, gap, approach, results and conclusion?
+2. turn a slide with a topic headline into an assertion–evidence slide?
+3. prepare for questions and chair a session?
+4. explain what you may and may not use AI for when preparing a talk?
 :::
 
 ## References {.quellen .scrollable}
 
 ::: {#refs}
 :::
-
-Placeholder: add sources for chapter 5 to `literatur.bib` and cite them with `@key`.

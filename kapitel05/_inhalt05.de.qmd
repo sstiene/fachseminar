@@ -3,13 +3,6 @@ from fsfig import *
 L = 'de'
 ```
 
-<!-- GERÜST: Gliederung von Kapitel 5 mit Platzhaltern. Jede Folie mit „Platzhalter“ wird durch Inhalt ersetzt,
-     die englische Fassung (_inhalt05.en.qmd) Folie für Folie gleich halten. Konventionen: AGENTS.md.
-     Grundlage für die Ausarbeitung: Videoreihe „5 Minutes with Cyrill“ von Cyrill Stachniss
-     (https://www.ipb.uni-bonn.de/5min/index.html) – Inhalte mit eigenen Worten wiedergeben und als @stachniss2022 zitieren.
-     Geplantes Widget (noch offen): Folien-Check (typische Fehler auf einer Beispielfolie anklicken)
-     oder Zeitplaner für einen 15-Minuten-Vortrag – Datei kapitel05/<name>.js, in widgets.html eintragen. -->
-
 ## Lernziele
 
 ::: {.lernziele .zweispaltig}
@@ -27,36 +20,58 @@ Eine Kernaussage, eine Geschichte
 
 ## Vortrag ist nicht Paper {#sec-vortrag-paper}
 
-- Platzhalter: Unterschiede zwischen Paper und Vortrag (Publikum, Zeit, Tiefe)
-- Platzhalter: **eine Kernaussage**, die das Publikum mitnimmt
-- Platzhalter: Was weglassen?
+| | Paper | Vortrag |
+|---|---|---|
+| Tempo | bestimmt die Leserin | bestimmen **Sie** |
+| Zurückblättern | jederzeit | nicht möglich |
+| Umfang | vollständig, alle Details | **Auswahl** |
+| Ziel | prüfbar und wiederholbar | **verstanden und behalten** |
+
+: {.striped}
+
+- Eine Woche später sollte das Publikum **drei Punkte** nennen können [@bourne2007]
+- Was nicht zur Kernaussage beiträgt: weglassen – oder ins **Backup**
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zum Unterschied zwischen geschriebenem Paper und Vortrag.
+Ein Paper und ein Vortrag über dieselbe Arbeit haben verschiedene Aufgaben. Das Paper muss vollständig sein: Andere sollen Ihre Arbeit prüfen und wiederholen können, und Leserinnen bestimmen selbst, wie schnell sie lesen und wohin sie zurückblättern. Im Vortrag bestimmen Sie das Tempo, und niemand kann zurückspringen. Wer hier alles erzählen will, was im Paper steht, verliert sein Publikum – zu viel Material verdeckt die Botschaft, zwingt zum Hetzen und frisst die Zeit für Fragen [@bourne2007].
+
+Bourne schlägt einen einfachen Test vor: Wenn Zuhörende eine Woche nach Ihrem Vortrag drei Punkte daraus nennen können und das genau Ihre Kernpunkte sind, haben Sie Ihr Ziel erreicht [@bourne2007]. Planen Sie deshalb rückwärts: Formulieren Sie zuerst die eine Kernaussage und höchstens zwei, drei unterstützende Punkte. Beweise, Nebenergebnisse und Implementierungsdetails gehören ins Paper oder auf Backup-Folien, die Sie nur bei Nachfragen zeigen.
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Nennen Sie zwei Unterschiede zwischen dem Lesen eines Papers und dem Zuhören bei einem Vortrag.
+2. Formulieren Sie die Kernaussage Ihres eigenen Seminarthemas in einem Satz.
 
 **Weiterlernen**
 
+- 📖 [Bourne (2007): Ten Simple Rules for Making Good Oral Presentations](https://doi.org/10.1371/journal.pcbi.0030077) – frei, zwei Seiten
 - ▶ [Stachniss: Success Through Presentations](https://www.youtube.com/watch?v=-cI8l3K9dxI) – 5 Minutes with Cyrill, ca. 5 Min.
 :::
 
 ## Aufbau eines Konferenzvortrags {#sec-aufbau-vortrag}
 
-- Platzhalter: Einstieg (Motivation, Problem)
-- Platzhalter: Lücke und Beitrag
-- Platzhalter: Ansatz und Ergebnisse
-- Platzhalter: Fazit mit Kernaussage
-- Platzhalter: Zeitplanung, z. B. für 15 Minuten
+```{python}
+#| fig-align: center
+vortrag_zeitplan(L, figsize=(11, 2.6))
+```
+
+- Eine **Geschichte**: Anfang stellt die Frage, Mitte entwickelt sie, Ende liefert die Botschaft [@bourne2007]
+- Einstieg wie der **Trichter** der Einleitung (Kapitel 3): vom Problem zur Lücke zum Beitrag
+- Rechtzeitig **zum Ende kommen** – nicht abrupt aufhören [@lortie2017]
+
+::: {.quelle}
+Beispielaufteilung; Richtwert 1 Folie pro Minute nach @naegle2021
+:::
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zum Aufbau, Bezug zum Trichter der Einleitung aus Kapitel 3.
+Ein Konferenzvortrag folgt einer einfachen Geschichte: Der Anfang stellt die Bühne auf – Warum ist das Problem wichtig? Was fehlt bisher? –, der Mittelteil entwickelt Ihren Ansatz und Ihre Ergebnisse, und das Ende liefert die Botschaft, die bleiben soll [@bourne2007]. Das entspricht dem Trichter der Einleitung aus Kapitel 3: vom allgemeinen Problem über die Forschungslücke zu Ihrem Beitrag. Ein guter Einstieg ist ein konkretes Bild aus der Praxis, etwa ein Feldroboter, der bei Gegenlicht Unkraut übersieht – nicht eine Folie mit der Gliederung.
+
+Die Abbildung zeigt eine mögliche Aufteilung eines 15-Minuten-Vortrags. Als Richtwert gilt etwa eine Folie pro Minute; braucht eine Folie deutlich länger, teilen oder kürzen Sie sie [@naegle2021]. Den meisten Raum bekommen Ansatz und Ergebnisse, aber nur so viel Methode, wie zum Verständnis der Ergebnisse nötig ist. Beginnen Sie den Schluss schon einige Folien vor dem Ende, damit der Vortrag nicht abrupt abbricht, und wiederholen Sie dort die Kernaussage [@lortie2017].
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Wie viele Folien planen Sie ungefähr für einen 15-Minuten-Vortrag, und warum?
+2. Welche Teile der Einleitung eines Papers finden Sie im Einstieg eines Vortrags wieder?
 
 **Weiterlernen**
 
@@ -67,16 +82,36 @@ Platzhalter: Erklärtext zum Aufbau, Bezug zum Trichter der Einleitung aus Kapit
 
 ## Ein Paper vorstellen und bewerten {#sec-paper-bewerten}
 
-- Platzhalter: Vortrag über ein **fremdes** Paper (Seminarphase)
-- Platzhalter: gutes und schlechtes Paper vergleichen – Kriterien aus Kapitel 2 und 4
-- Platzhalter: fair kritisieren: die Arbeit, nicht die Autoren
+:::: {.columns}
+::: {.column width="50%"}
+**Vorstellen** – in eigenen Worten
+
+- Welche **Frage** stellt das Paper?
+- Was ist der **Beitrag**?
+- Wie wird er **belegt**?
+- Was ist die **Kernaussage**?
+:::
+::: {.column width="50%"}
+**Bewerten** – mit Kriterien
+
+- Relevanz und **Neuheit**
+- Methode, **Baselines**, Daten
+- passen **Behauptungen** zu den Belegen?
+- Verständlichkeit, Abbildungen
+:::
+::::
+
+Zuerst fair zusammenfassen, dann bewerten – die **Arbeit** kritisieren, nicht die Autoren.
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zur Aufgabe der Seminarphase.
+In der Seminarphase stellen Sie ein gutes und ein schlechtes Paper zu Ihrem Thema vor und begründen, warum Sie sie so einschätzen. Trennen Sie dabei zwei Schritte klar: Zuerst geben Sie das Paper fair wieder – Frage, Beitrag, Belege, Kernaussage –, so dass das Publikum es auch ohne Lektüre versteht. Erst danach bewerten Sie, und zwar mit nachvollziehbaren Kriterien statt mit Geschmack.
+
+Die Kriterien kennen Sie aus Kapitel 2 (Qualität von Quellen) und Kapitel 4 (Begutachtung): Ist die Frage relevant und der Beitrag neu? Ist die Methode wiederholbar, sind die Vergleichsverfahren fair, sind die Daten geeignet? Gehen die Behauptungen über die Belege hinaus? Auch ein schwaches Paper hat meist Stärken, und auch ein starkes hat Grenzen – nennen Sie beides. Es gelten dieselben Regeln wie im Gutachten: konkret, belegt, höflich, und kritisiert wird die Arbeit, nicht die Personen.
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Warum fassen Sie das Paper zusammen, bevor Sie es bewerten?
+2. Nennen Sie drei Kriterien, an denen Sie ein schlechtes Paper festmachen können.
 :::
 
 ## 5.2 Folien gestalten {#sec-folien .unterkapitel}
@@ -85,44 +120,88 @@ Abbildungen statt Textwüsten
 
 ## Eine Botschaft pro Folie {#sec-botschaft}
 
-- Platzhalter: Folientitel als Aussage statt als Stichwort
-- Platzhalter: wenig Text, große Schrift
-- Platzhalter: Struktur und Orientierung (Gliederung, Fortschritt)
+| Stichwort-Titel | Aussage-Titel |
+|---|---|
+| Ergebnisse | Bei Gegenlicht erkennt das Modell deutlich weniger Unkraut |
+| Datensatz | Drei Testfelder decken Mais und Zuckerrüben ab |
+| Vergleich | Unser Ansatz halbiert die Fehlerrate gegenüber der Baseline |
+
+: {.striped}
+
+- **Titel = Aussage** als Satz, darunter der **Beleg** (Abbildung statt Text) [@garner2013]
+- **Eine Idee** pro Folie, wenige Elemente [@naegle2021]
+- Test: Versteht ein **abgelenkter** Zuhörer die Botschaft trotzdem?
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zur Foliengestaltung.
+Die meisten Folien in Naturwissenschaft und Technik haben einen Stichwort-Titel wie „Ergebnisse“ und darunter eine Liste von Spiegelstrichen – so, wie es die Vorlagen der Präsentationsprogramme nahelegen. Der Assertion-Evidence-Ansatz dreht das um: Der Titel ist ein vollständiger Satz, der die Aussage der Folie nennt, und der Folienkörper belegt sie, möglichst mit einer Abbildung. Garner und Alley verglichen beide Gestaltungen mit 110 Ingenieurstudierenden: Die Gruppe mit Aussage-Titeln und visuellen Belegen verstand mehr, hatte weniger Fehlvorstellungen, empfand die Folien als weniger belastend und erinnerte sich auch später besser [@garner2013].
+
+Naegle fasst dieselbe Idee in Regeln: nur eine Idee pro Folie, den Titel für die Schlussfolgerung nutzen, nur zeigen, worüber Sie sprechen, und die Folie so gestalten, dass auch eine abgelenkte Person die Hauptbotschaft mitnimmt [@naegle2021]. Komplexe Inhalte verteilen Sie auf mehrere Folien. Die Beispiele in der Tabelle stammen aus einem fiktiven Projekt zur Unkrauterkennung.
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Formulieren Sie den Titel „Methode“ für Ihr eigenes Thema als Aussage um.
+2. Was ergab der Vergleich von Garner und Alley?
 
 **Weiterlernen**
 
+- 📖 [Naegle (2021): Ten simple rules for effective presentation slides](https://doi.org/10.1371/journal.pcbi.1009554) – frei, mit Vorher-Nachher-Beispiel
+- 🌐 [Penn State: The Assertion–Evidence Approach](https://writing.engr.psu.edu/research.html) – Forschung und Vorlagen
 - ▶ [Stachniss: 4 Rules for Presentations](https://www.youtube.com/watch?v=nU6NPuxkQck) – 5 Minutes with Cyrill, ca. 5 Min.
 :::
 
 ## Abbildungen und Ergebnisse zeigen {#sec-abb-vortrag}
 
-- Platzhalter: Abbildungen für den Vortrag vereinfachen
-- Platzhalter: schrittweise aufbauen
-- Platzhalter: Quellen fremder Abbildungen angeben
+:::: {.columns}
+::: {.column width="50%"}
+**Abbildungen**
+
+- Paper-Abbildungen **vereinfachen**, nicht unverändert übernehmen [@lortie2017]
+- Mehrteilige Abbildungen **aufteilen**, schrittweise aufbauen
+- Achsen beschriften, Ergebnis **mündlich erklären**
+:::
+::: {.column width="50%"}
+**Lesbar für alle**
+
+- serifenlose, **große** Schrift, hoher Kontrast
+- **farbenblind-taugliche** Farben, direkt beschriften
+- fett statt kursiv, unterstrichen oder GROSS
+- **Quellen** auf der Folie angeben
+:::
+::::
+
+::: {.quelle}
+nach @naegle2021
+:::
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext, Bezug zu den Abbildungsregeln aus Kapitel 3.
+Abbildungen aus einem Paper sind für die Lektüre gemacht: dicht, mehrteilig, mit kleiner Schrift. Im Vortrag funktionieren sie selten unverändert. Reduzieren Sie eine Abbildung auf das, was Ihre Aussage belegt, nutzen Sie Farbe gezielt zur Unterscheidung von Gruppen und teilen Sie mehrteilige Abbildungen auf mehrere Folien auf [@lortie2017; @naegle2021]. Bei einem komplexen Diagramm hilft es, es schrittweise aufzubauen: zuerst die Achsen, dann die Baseline, dann Ihr Ergebnis. Erklären Sie jede Abbildung mündlich – was ist auf den Achsen, worauf soll das Publikum schauen?
+
+Für die Lesbarkeit empfiehlt Naegle wenig Text, höchstens etwa sechs Elemente pro Folie, serifenlose Schrift in großer Schriftgröße, hohen Kontrast, Farbpaletten, die auch bei Farbsehschwäche funktionieren, und Fettdruck statt Kursivschrift, Unterstreichung oder Großbuchstaben [@naegle2021]. Rot und Grün als einziges Unterscheidungsmerkmal sind besonders ungünstig. Fremde Abbildungen und Ergebnisse brauchen eine Quellenangabe direkt auf der Folie – am besten tragen Sie sie gleich beim Erstellen der Folie ein. Die Abbildungsregeln aus Kapitel 3 gelten weiter.
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Wie bereiten Sie eine vierteilige Abbildung aus Ihrem Paper für den Vortrag auf?
+2. Warum sollten Sie Gruppen nicht nur über Rot und Grün unterscheiden?
 :::
 
-## Interaktiv: Platzhalter für das Widget {#sec-widget}
+## Interaktiv: Folien-Check {#sec-widget}
 
 ::: {.nl-aufgabe}
-**Aufgabe:** Platzhalter – das Widget zu diesem Kapitel ist noch offen (Folien-Check oder Zeitplaner).
+**Aufgabe:** Diese Folie hat sechs typische Schwächen. Klicken Sie auf die Stellen, die Sie verbessern würden. Vergleichen Sie danach mit der verbesserten Fassung.
+:::
+
+::: {.nn-widget data-widget="folienscheck"}
 :::
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zum Widget.
+Die Beispielfolie ist erfunden, aber typisch: Ein Stichwort-Titel, ein Absatz Fließtext, eine unveränderte vierteilige Abbildung aus dem Paper ohne Achsenbeschriftung, Rot und Grün als einzige Unterscheidung, eine Abbildungsnummer ohne Quelle und eine Fußnote mit Hyperparametern in winziger Schrift. Jede dieser Schwächen allein ist verbreitet; zusammen führen sie dazu, dass das Publikum liest und rätselt, statt zuzuhören.
+
+Die verbesserte Fassung setzt die Regeln dieses Abschnitts um: Der Titel nennt die Aussage, eine einzige vereinfachte Abbildung belegt sie, die Achsen sind beschriftet, die Farben sind auch bei Farbsehschwäche unterscheidbar und direkt beschriftet, und eine Quellenzeile zeigt, woher die Werte stammen. Details wie Hyperparameter wandern auf eine Backup-Folie. Prüfen Sie Ihre eigenen Folien mit derselben Liste, bevor Sie sie im Seminar zeigen.
+
+**Zur Selbstkontrolle**
+
+1. Welche Schwächen haben Sie auf Anhieb gefunden, welche nicht?
+2. Prüfen Sie eine Folie aus einem eigenen früheren Vortrag mit der Liste der sechs Schwächen.
 :::
 
 ## 5.3 Vortragen und Fragen beantworten {#sec-vortragen .unterkapitel}
@@ -131,16 +210,21 @@ Sprechen, Zeit, Diskussion
 
 ## Vortragen {#sec-sprechen}
 
-- Platzhalter: üben, Zeit messen
-- Platzhalter: frei sprechen, Blickkontakt, Tempo
-- Platzhalter: Nervosität
+- **Laut üben** und **Zeit messen** – mehrmals, mit Folien [@bourne2007; @naegle2021]
+- **Probevortrag** vor Kommilitoninnen oder in der Arbeitsgruppe
+- Sich selbst **aufnehmen** und ansehen [@bourne2007]
+- Zum **Publikum** sprechen, nicht zur Leinwand – **nicht ablesen**
+- Die ersten zwei Minuten **besonders sicher** können
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zum Vortragen.
+Kein Rat wird so oft gegeben wie dieser: üben und die Zeit messen. Halten Sie den Vortrag mehrmals laut und mit den Folien, nicht nur im Kopf – erst dabei merken Sie, welche Übergänge holpern und wo Sie die Zeit überziehen. Ein Probevortrag vor Kommilitoninnen oder in der Arbeitsgruppe zeigt, ob die Kernpunkte ankommen [@bourne2007; @naegle2021]. Besonders lehrreich, wenn auch unangenehm: sich selbst aufzunehmen und anzusehen. So erkennen Sie Angewohnheiten wie Füllwörter, zu schnelles Sprechen oder den Blick zur Leinwand [@bourne2007].
+
+Sprechen Sie zum Publikum, nicht zur Leinwand, und lesen Sie die Folien nicht vor – was Sie sagen, ergänzt die Folie, statt sie zu wiederholen. Seien Sie dabei Sie selbst: Wer nicht von Natur aus witzig ist, muss keine Witze erzählen [@bourne2007]. Gegen Nervosität hilft vor allem Vorbereitung; viele Vortragende legen sich die ersten Sätze genau zurecht, weil die ersten Minuten am aufregendsten sind und danach Routine einsetzt.
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Warum reicht es nicht, den Vortrag nur im Kopf durchzugehen?
+2. Was können Sie aus einer Aufnahme Ihres Probevortrags lernen?
 
 **Weiterlernen**
 
@@ -149,42 +233,111 @@ Platzhalter: Erklärtext zum Vortragen.
 
 ## Fragen und Diskussion {#sec-fragen}
 
-- Platzhalter: Fragen vorbereiten (Backup-Folien)
-- Platzhalter: zuhören, wiederholen, kurz antworten
-- Platzhalter: Rolle des Session Chairs (Konferenztag)
+:::: {.columns}
+::: {.column width="50%"}
+**Als Vortragende**
+
+- Fragen **vorhersehen**, **Backup-Folien** vorbereiten [@naegle2021]
+- **ausreden lassen**, Frage kurz **wiederholen**
+- **knapp** antworten, dann nachfragen: „Beantwortet das Ihre Frage?“
+- „Das weiß ich nicht“ ist erlaubt
+:::
+::: {.column width="50%"}
+**Als Session Chair** (Konferenztag)
+
+- Vortragende **vorstellen**
+- **Zeit** halten, Zeichen geben
+- Fragerunde **eröffnen** und **moderieren**
+- notfalls die **erste Frage** stellen
+:::
+::::
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zu Fragen und Diskussion.
+Fragen sind ein gutes Zeichen: Sie zeigen, dass das Publikum folgt und sich interessiert. Überlegen Sie vorab, welche Fragen kommen könnten – nach Vergleichsverfahren, Grenzen, Übertragbarkeit, Datensatz –, und bereiten Sie dafür Backup-Folien vor, die Sie nur bei Bedarf zeigen [@naegle2021]. Lassen Sie die fragende Person ausreden, wiederholen Sie die Frage kurz, damit alle sie gehört haben, und antworten Sie knapp. Wenn Sie etwas nicht wissen, sagen Sie es und bieten Sie an, später darauf zurückzukommen; ausweichende Antworten fallen auf. Längere Diskussionen verlagern Sie in die Pause.
+
+Auf Konferenzen leitet eine Session Chair jede Sitzung: Sie stellt die Vortragenden vor, achtet auf die Zeit, gibt rechtzeitig Zeichen, eröffnet die Fragerunde und stellt selbst eine Frage, wenn das Publikum schweigt. Am Konferenztag des Seminars übernehmen Sie diese Rolle selbst. Bereiten Sie sich darauf vor, indem Sie die Abstracts der Vorträge Ihrer Session vorher lesen und zu jedem eine Frage notieren.
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Wie gehen Sie mit einer Frage um, die Sie nicht beantworten können?
+2. Welche Aufgaben hat eine Session Chair?
 :::
 
 ## Pitch und Poster {#sec-pitch}
 
-- Platzhalter: Pitch in drei Minuten (Bergfest)
-- Platzhalter: Poster als Alternative zum Vortrag
+:::: {.columns}
+::: {.column width="50%"}
+**Pitch** (z. B. 3 Minuten)
+
+- **eine** Botschaft, keine Nebenwege
+- wenige Folien, wenig Text
+- mit **Zeitvorgabe** üben
+
+:::
+::: {.column width="50%"}
+**Poster**
+
+- **Zweck** klären: Feedback, Kontakte, Ergebnis?
+- Regeln für gute Papers gelten auch hier
+- Poster ist **Gesprächsanlass** – kurze Führung vorbereiten
+
+:::
+::::
+
+::: {.quelle}
+nach @lortie2017 und @erren2007
+:::
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zu Kurzformaten.
+Kurzformate wie ein Pitch oder ein Lightning Talk sind keine gekürzten langen Vorträge. Lortie empfiehlt, die Geschichte auf eine Hauptbotschaft zu konzentrieren, pro Folie nur einen Schritt zu zeigen, Text stark zu begrenzen, Abbildungen auf ihre Kernaussage zu reduzieren und mit automatischer Zeitvorgabe zu üben [@lortie2017]. Bei einem Kurzvortrag zur Mitte der Schreibphase – etwa beim Bergfest – heißt das: Thema, Frage, geplante Gliederung, offene Punkte, mehr nicht.
+
+Ein Poster ist auf Konferenzen eine gleichwertige Form der Präsentation. Erren und Bourne raten, zuerst den Zweck zu klären – wollen Sie Rückmeldung zu laufender Arbeit, Kontakte knüpfen oder ein Ergebnis zeigen? –, und betonen, dass viele Regeln für gute Papers auch für Poster gelten: Publikum kennen, Umfang und Tiefe anpassen [@erren2007]. Das Poster ist vor allem ein Anlass für Gespräche; bereiten Sie eine kurze Führung durch Ihr Poster vor, die Sie in wenigen Minuten halten können.
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Warum ist ein Pitch kein gekürzter Konferenzvortrag?
+2. Welche Zwecke kann ein Poster haben?
+
+**Weiterlernen**
+
+- 📖 [Erren & Bourne (2007): Ten Simple Rules for a Good Poster Presentation](https://doi.org/10.1371/journal.pcbi.0030102) – frei
+- 📖 [Lortie (2017): Ten simple rules for short and swift presentations](https://doi.org/10.1371/journal.pcbi.1005373) – frei
 :::
 
 ## Feedback geben und nehmen {#sec-feedback}
 
-- Platzhalter: Feedbackbogen der Seminarphase (Inhalt · Folien · Vortrag)
-- Platzhalter: konkret, beschreibend, konstruktiv
+:::: {.columns}
+::: {.column width="50%"}
+**Geben** – drei Blickwinkel
+
+| | Leitfrage |
+|---|---|
+| Inhalt | Kernaussage klar? belegt? |
+| Folien | lesbar? eine Botschaft je Folie? |
+| Vortrag | Zeit, Sprache, Kontakt, Fragen |
+
+: {.striped}
+
+**konkret · beschreibend · konstruktiv**
+:::
+::: {.column width="50%"}
+**Nehmen**
+
+- zuhören, **nicht rechtfertigen**
+- **nachfragen**, wenn etwas unklar ist
+- danach **entscheiden**, was Sie übernehmen
+:::
+::::
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zum Peer-Feedback.
+In der Seminarphase geben Sie einander Rückmeldung zu den Vorträgen. Damit sie hilft, betrachten Sie drei Blickwinkel getrennt: den Inhalt (Ist die Kernaussage klar und belegt?), die Folien (Sind sie lesbar, hat jede eine Botschaft?) und den Vortrag (Zeit, Sprache, Blickkontakt, Umgang mit Fragen). Für den Ton gelten dieselben Regeln wie für Gutachten in Kapitel 4: Beschreiben Sie konkret, was Sie beobachtet haben („Auf Folie 6 konnte ich die Achsen nicht lesen“), statt zu urteilen („Die Folien waren schlecht“), und machen Sie einen Vorschlag.
+
+Feedback anzunehmen, ist mindestens so schwer, wie es zu geben. Hören Sie zu, ohne sich zu rechtfertigen, fragen Sie nach, wenn Sie einen Punkt nicht verstehen, und entscheiden Sie danach in Ruhe, was Sie übernehmen. Wie bei der Antwort auf Gutachten gilt: Ein Missverständnis im Publikum ist oft ein Hinweis darauf, dass eine Stelle im Vortrag unklar war.
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Formulieren Sie „Der Vortrag war zu schnell“ als konkretes, beschreibendes Feedback um.
+2. Warum sollten Sie sich bei Feedback nicht sofort rechtfertigen?
 :::
 
 ## 5.4 Präsentieren mit KI {#sec-kipraes .unterkapitel}
@@ -193,49 +346,60 @@ Entwürfe, Probevortrag, Grenzen
 
 ## Wofür KI beim Präsentieren taugt {#sec-kinutzen-praes}
 
-- Platzhalter: Gliederung und Folienentwürfe aus dem eigenen Paper
-- Platzhalter: Probevortrag mit KI-Feedback zu Zeit und Verständlichkeit
-- Platzhalter: mögliche Fragen aus dem Publikum vorhersagen lassen
+- **Gliederung** aus dem **eigenen** Paper vorschlagen lassen
+- **Folientitel** als Aussagen umformulieren lassen
+- **Probevortrag** transkribieren, Feedback zu Länge, Füllwörtern, Verständlichkeit
+- **Fragen** aus dem Publikum vorhersagen → Backup-Folien
+- Forschung zu automatischen Folien und Postern [@zheng2025; @pang2025]:
+  - GPT-4o-Poster **sehen gut aus**, vermitteln den Inhalt aber schlecht [@pang2025]
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext mit Beispielaufträgen.
+KI eignet sich gut als Sparringspartner für die Vorbereitung. Lassen Sie sich aus Ihrem eigenen Paper eine Gliederung für 15 Minuten vorschlagen und vergleichen Sie sie mit Ihrer eigenen: Welche Kernaussage erkennt das Modell? Lassen Sie Stichwort-Titel in Aussage-Titel umformulieren oder fragen Sie: „Welche drei Fragen würde ein kritisches Publikum zu diesem Vortrag stellen?“ – die Antworten sind gute Kandidaten für Backup-Folien. Wenn Sie einen Probevortrag aufnehmen und transkribieren, kann ein Sprachmodell Ihnen Rückmeldung zu Länge, Füllwörtern und unklaren Übergängen geben.
+
+Die Forschung arbeitet an Systemen, die Folien und Poster vollständig aus Dokumenten erzeugen, etwa PPTAgent, das Folien anhand von Referenzpräsentationen erstellt [@zheng2025], und PosterAgent mit dem Benchmark Paper2Poster [@pang2025]. Die Autoren von Paper2Poster beobachten aber, dass Poster von GPT-4o auf den ersten Blick ansprechend wirken, jedoch oft fehlerhaften Text enthalten und den Kern des Papers schlecht vermitteln [@pang2025]. Genau darin liegt die Grenze: Die Auswahl der Kernaussage und die Prüfung jeder Zahl bleiben Ihre Aufgabe.
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Nennen Sie drei Aufgaben der Vortragsvorbereitung, bei denen KI sinnvoll helfen kann.
+2. Welche Schwäche automatisch erzeugter Poster beschreiben Pang et al.?
 :::
 
 ## Grenzen und Pflichten {#sec-kigrenzen-praes}
 
-- Platzhalter: Inhalt und Aussagen verantworten Sie
-- Platzhalter: KI-generierte Bilder – Regeln aus Kapitel 1
-- Platzhalter: Abbildungen aus Papers brauchen eine Quelle
-- Platzhalter: keine fremden, unveröffentlichten Inhalte hochladen
+- Inhalt, Zahlen und Aussagen **verantworten Sie** (Kapitel 1)
+- **KI-Bilder**: Regeln des Veranstalters prüfen, kennzeichnen – Verlage oft streng [@springer2026ai]
+- Abbildungen aus Papers brauchen eine **Quelle** – auch nachgezeichnete
+- **Vertraulich**: fremde, unveröffentlichte Arbeiten nicht hochladen (Kapitel 4)
+- Wo KI Inhalte prägt: **offenlegen**
 
 ::: {.vertiefung}
-Platzhalter: Erklärtext zu Grenzen; aktuelle Richtlinien vor dem Ausformulieren prüfen.
+Für Vorträge gibt es seltener ausdrückliche KI-Regeln als für Papers, die Grundsätze aus Kapitel 1 gelten aber genauso: Sie verantworten jede Aussage, jede Zahl und jede Abbildung auf Ihren Folien, auch wenn ein Werkzeug sie vorgeschlagen hat. Bei KI-generierten Bildern sind manche Verlage streng – Springer Nature lässt sie in Veröffentlichungen grundsätzlich nicht zu [@springer2026ai]. Prüfen Sie deshalb die Regeln der Konferenz oder des Veranstalters und kennzeichnen Sie KI-Bilder; für Ergebnisse und Diagramme sind sie ohnehin ungeeignet, weil sie Daten nur vortäuschen.
+
+Abbildungen aus fremden Papers brauchen auf der Folie eine Quellenangabe – auch dann, wenn Sie sie mit oder ohne KI nachgezeichnet oder vereinfacht haben. Und wie in der Begutachtung gilt Vertraulichkeit: Die unveröffentlichten Seminararbeiten Ihrer Kommilitoninnen und Kommilitonen oder Daten aus Projekten gehören nicht in öffentliche KI-Dienste. Wenn KI Inhalte Ihres Vortrags wesentlich geprägt hat, sagen Sie das offen. Die Regeln ändern sich schnell; prüfen Sie vor dem Seminar den aktuellen Stand (hier: Dezember 2026).
 
 **Zur Selbstkontrolle**
 
-1. Platzhalter-Frage?
+1. Warum sind KI-generierte Bilder für die Darstellung von Ergebnissen ungeeignet?
+2. Dürfen Sie das Paper einer Kommilitonin in einen öffentlichen Chatbot laden, um Fragen für die Diskussion vorzubereiten? Begründen Sie.
 :::
 
 ## Kapitel 5 auf einen Blick
 
-- Platzhalter: eine Kernaussage, klare Geschichte
-- Platzhalter: eine Botschaft pro Folie
-- Platzhalter: üben, Zeit einhalten, Fragen vorbereiten
-- Platzhalter: KI für Entwürfe und Feedback – Verantwortung bleibt bei Ihnen
+- Vortrag ist nicht Paper: **eine Kernaussage**, eine Geschichte, ca. **1 Folie pro Minute**
+- Folien: **Aussage-Titel + Beleg**, eine Idee pro Folie, lesbar für alle, Quellen angeben
+- Vortragen: **üben, Zeit messen**, Fragen vorhersehen, Backup-Folien
+- **KI** für Gliederung, Titel, Probevortrag und Fragen – Verantwortung und Vertraulichkeit bleiben bei Ihnen
 
 ::: {.vertiefung}
 **Zur Selbstkontrolle** – können Sie …
 
-1. Platzhalter-Frage?
+1. einen 15-Minuten-Vortrag mit Einstieg, Lücke, Ansatz, Ergebnissen und Fazit planen?
+2. eine Folie mit Stichwort-Titel in eine Aussage-Beleg-Folie umbauen?
+3. sich auf Fragen vorbereiten und eine Session als Chair leiten?
+4. erklären, wofür Sie KI bei der Vortragsvorbereitung nutzen dürfen und wofür nicht?
 :::
 
 ## Quellen {.quellen .scrollable}
 
 ::: {#refs}
 :::
-
-Platzhalter: Quellen zu Kapitel 5 in `literatur.bib` ergänzen und mit `@key` zitieren.
